@@ -9,6 +9,7 @@ exports.strings = {
     "zh_CN": "荣誉证书",
     "zh_TW": "榮譽證書",
     "id_ID": "Sertifikat Penyelesaian",
+    "ko": "수료증",
   },
   "certificate-headline": {
     "__desc__": "Headline inside the certificate modal, celebrating finishing every level",
@@ -20,6 +21,7 @@ exports.strings = {
     "zh_CN": "你完成了所有关卡！",
     "zh_TW": "你完成了所有關卡！",
     "id_ID": "Kamu berhasil menyelesaikan semua level!",
+    "ko": "모든 레벨을 끝까지 해냈습니다!",
   },
   "certificate-subhead": {
     "__desc__": "Sub-headline inside the certificate modal. {levels} is the total number of levels",
@@ -31,6 +33,7 @@ exports.strings = {
     "zh_CN": "整整 {levels} 个关卡。签下你的名字，收下它吧。",
     "zh_TW": "整整 {levels} 個關卡。簽下你的名字，收下它吧。",
     "id_ID": "Semua {levels} level tuntas! Tulis namamu di sini dan simpan sertifikatnya.",
+    "ko": "{levels}개 레벨을 모두 마쳤어요. 이름을 적고 수료증을 간직하세요.",
   },
   "certificate-name-label": {
     "__desc__": "Label for the text field where you type the name that appears on the certificate",
@@ -42,6 +45,7 @@ exports.strings = {
     "zh_CN": "签名",
     "zh_TW": "簽名",
     "id_ID": "Namamu",
+    "ko": "이름",
   },
   "certificate-name-placeholder": {
     "__desc__": "Placeholder for the certificate name text field",
@@ -53,6 +57,7 @@ exports.strings = {
     "zh_CN": "在此输入你的名字",
     "zh_TW": "在此輸入你的名字",
     "id_ID": "Ketik namamu di sini",
+    "ko": "여기에 이름을 입력하세요",
   },
   "certificate-copy": {
     "__desc__": "Button that copies the certificate image to the clipboard",
@@ -64,6 +69,7 @@ exports.strings = {
     "zh_CN": "复制图片",
     "zh_TW": "複製圖片",
     "id_ID": "Salin gambar",
+    "ko": "이미지 복사",
   },
   "certificate-copied": {
     "__desc__": "Status message after the certificate image is copied to the clipboard",
@@ -75,6 +81,7 @@ exports.strings = {
     "zh_CN": "已复制！快去粘贴分享吧。",
     "zh_TW": "已複製！快去貼上分享吧。",
     "id_ID": "Berhasil disalin! Tempelkan di mana pun kamu mau.",
+    "ko": "복사했습니다! 원하는 곳에 붙여 넣으세요.",
   },
   "certificate-copy-failed": {
     "__desc__": "Status message when copying the certificate image to the clipboard fails",
@@ -86,6 +93,7 @@ exports.strings = {
     "zh_CN": "复制失败，请尝试下载。",
     "zh_TW": "複製失敗，請嘗試下載。",
     "id_ID": "Gagal menyalin. Coba unduh gambarnya saja.",
+    "ko": "복사하지 못했습니다. 대신 내려받아 보세요.",
   },
   "certificate-copy-unsupported": {
     "__desc__": "Status message when the browser cannot copy images to the clipboard at all",
@@ -97,6 +105,7 @@ exports.strings = {
     "zh_CN": "当前浏览器不支持复制图片，试试下载吧。",
     "zh_TW": "目前瀏覽器不支援複製圖片，試試下載吧。",
     "id_ID": "Browser ini tidak mendukung penyalinan gambar. Coba unduh saja.",
+    "ko": "이 브라우저에서는 이미지를 복사할 수 없습니다. 대신 내려받아 보세요.",
   },
   "certificate-download": {
     "__desc__": "Button that downloads the certificate as a PNG file",
@@ -108,6 +117,7 @@ exports.strings = {
     "zh_CN": "下载 PNG",
     "zh_TW": "下載 PNG",
     "id_ID": "Unduh PNG",
+    "ko": "PNG 내려받기",
   },
   "certificate-downloaded": {
     "__desc__": "Status message after the certificate PNG has been downloaded",
@@ -119,6 +129,7 @@ exports.strings = {
     "zh_CN": "已保存到下载目录。",
     "zh_TW": "已儲存到下載目錄。",
     "id_ID": "Tersimpan di folder unduhanmu.",
+    "ko": "다운로드 폴더에 저장했습니다.",
   },
   "certificate-download-failed": {
     "__desc__": "Status message when downloading the certificate PNG fails",
@@ -130,6 +141,7 @@ exports.strings = {
     "zh_CN": "下载失败，非常抱歉。",
     "zh_TW": "下載失敗，非常抱歉。",
     "id_ID": "Maaf, gagal mengunduh gambar.",
+    "ko": "죄송합니다. 내려받지 못했습니다.",
   },
   "certificate-close": {
     "__desc__": "Button that closes the completion certificate modal",
@@ -141,6 +153,7 @@ exports.strings = {
     "zh_CN": "关闭",
     "zh_TW": "關閉",
     "id_ID": "Tutup",
+    "ko": "닫기",
   },
   "certificate-cta": {
     "__desc__": "Button in the level-complete dialog that opens the completion certificate",
@@ -152,6 +165,7 @@ exports.strings = {
     "zh_CN": "🏆 领取你的荣誉证书",
     "zh_TW": "🏆 領取你的榮譽證書",
     "id_ID": "🏆  Lihat sertifikatmu",
+    "ko": "🏆  수료증 보기",
   },
   "certificate-share": {
     "__desc__": "Heading above the social share buttons in the certificate modal",
@@ -163,6 +177,7 @@ exports.strings = {
     "zh_CN": "分享这个好消息",
     "zh_TW": "分享這個好消息",
     "id_ID": "Bagikan pencapaianmu",
+    "ko": "소식 공유하기",
   },
   "certificate-svg-title": {
     "__desc__": "Large title printed on the certificate itself. Shown in capital letters",
@@ -174,6 +189,7 @@ exports.strings = {
     "zh_CN": "通关证书",
     "zh_TW": "通關證書",
     "id_ID": "SERTIFIKAT PENYELESAIAN",
+    "ko": "수료증",
   },
   "certificate-svg-name-placeholder": {
     "__desc__": "Faded placeholder printed on the certificate before a name is entered",
@@ -185,6 +201,7 @@ exports.strings = {
     "zh_CN": "签名",
     "zh_TW": "簽名",
     "id_ID": "NAMA KAMU DI SINI",
+    "ko": "이름을 적어 주세요",
   },
   "certificate-svg-achievement": {
     "__desc__": "Line printed on the certificate below the name. {levels} is the total number of levels",
@@ -196,6 +213,7 @@ exports.strings = {
     "zh_CN": "已完成 Learn Git Branching 所有关卡，共计 {levels} 个",
     "zh_TW": "已完成 Learn Git Branching 所有關卡，共計 {levels} 個",
     "id_ID": "telah menyelesaikan semua {levels} level di Learn Git Branching",
+    "ko": "위 사람은 Learn Git Branching의 {levels}개 레벨을 모두 마쳤습니다",
   },
   "certificate-svg-topics-label": {
     "__desc__": "Label above the compact list of Git topics on the certificate. Shown in capital letters",
@@ -207,6 +225,7 @@ exports.strings = {
     "zh_CN": "涵盖主题",
     "zh_TW": "涵蓋主題",
     "id_ID": "TOPIK YANG DIPELAJARI",
+    "ko": "학습한 내용",
   },
   "certificate-svg-topics-first": {
     "__desc__": "First row of the main Git concepts taught by Learn Git Branching",
@@ -218,6 +237,7 @@ exports.strings = {
     "zh_CN": "提交与分支  •  合并与变基  •  Cherry-pick 与相对引用",
     "zh_TW": "提交與分支  •  合併與變基  •  Cherry-pick 與相對引用",
     "id_ID": "Commit & Branch  •  Merge & Rebase  •  Cherry-pick & Relative Ref",
+    "ko": "커밋과 브랜치  •  병합과 리베이스  •  체리픽과 상대 참조",
   },
   "certificate-svg-topics-second": {
     "__desc__": "Second row of the main Git concepts taught by Learn Git Branching",
@@ -229,6 +249,7 @@ exports.strings = {
     "zh_CN": "撤销改动  •  标签与历史  •  Fetch、Pull 与 Push",
     "zh_TW": "撤銷改動  •  標籤與歷史  •  Fetch、Pull 與 Push",
     "id_ID": "Membatalkan Perubahan  •  Tag & Riwayat  •  Fetch, Pull & Push",
+    "ko": "변경 되돌리기  •  태그와 기록  •  Fetch, Pull, Push",
   },
   "certificate-svg-issued": {
     "__desc__": "Label before the issue date in the certificate footer. Shown in capital letters",
@@ -240,6 +261,7 @@ exports.strings = {
     "zh_CN": "已签发",
     "zh_TW": "已簽發",
     "id_ID": "DITERBITKAN",
+    "ko": "발급일",
   },
   "finish-dialog-finished": {
     "__desc__": "One of the lines in the next level dialog",
@@ -1937,18 +1959,21 @@ exports.strings = {
     "en_US": "The option \"{option}\" requires a value!",
     "bn_BD": "\"{option}\" অপশনের জন্য একটি মান দিতে হবে!",
     "id_ID": "Opsi \"{option}\" membutuhkan sebuah nilai!",
+    "ko": "\"{option}\" 옵션에는 값이 필요합니다!",
   },
   "option-takes-no-value": {
     "__desc__": "When the user gives a value to an option that does not take one (like --force=yes)",
     "en_US": "The option \"{option}\" does not take a value!",
     "bn_BD": "\"{option}\" অপশন কোনো মান নেয় না!",
     "id_ID": "Opsi \"{option}\" tidak menerima nilai!",
+    "ko": "\"{option}\" 옵션은 값을 받지 않습니다!",
   },
   "command-unterminated-quote": {
     "__desc__": "When the user opens a quote in a command but never closes it",
     "en_US": "This command has a quote that is never closed: {command}",
     "bn_BD": "এই কমান্ডে একটি উদ্ধৃতি-চিহ্ন (quote) খোলা হয়েছে কিন্তু কখনো বন্ধ করা হয়নি: {command}",
     "id_ID": "Perintah ini memiliki tanda kutip yang belum ditutup: {command}",
+    "ko": "이 명령어에 닫히지 않은 따옴표가 있습니다: {command}",
   },
   "option-not-supported": {
     "__desc__": "When the user specifies an option that is not supported by our demo",
@@ -2600,6 +2625,7 @@ exports.strings = {
     "zh_CN": "无法加载关卡 \"{id}\"。请检查网络连接后重试。",
     "zh_TW": "無法載入關卡 \"{id}\"。請檢查網路連線後重試。",
     "id_ID": "Gagal memuat level \"{id}\". Periksa koneksi kamu lalu coba lagi.",
+    "ko": "레벨 \"{id}\"을(를) 불러오지 못했습니다. 인터넷 연결을 확인하고 다시 시도하세요.",
   },
   "level-loading": {
     "__desc__": "Shown in the level picker while a selected level is loading",
@@ -2611,6 +2637,7 @@ exports.strings = {
     "zh_CN": "正在加载关卡 \"{id}\"…",
     "zh_TW": "正在載入關卡 \"{id}\"…",
     "id_ID": "Memuat level \"{id}\"…",
+    "ko": "레벨 \"{id}\" 불러오는 중…",
   },
   "level-no-id": {
     "__desc__": "When you say an id but that level doesn't exist",
@@ -3866,6 +3893,7 @@ exports.strings = {
     "hi": "Commands दिखाएँ",
     "te_IN": "కమాండ్స్ చూపించు",
     "id_ID": "Tampilkan perintah",
+    "ko": "명령어 보기",
   },
   "main-helper-bar-languages": {
     "__desc__": "Tooltip for the button that shows the available languages",
@@ -3880,6 +3908,7 @@ exports.strings = {
     "hi": "उपलब्ध भाषाएँ दिखाएँ",
     "te_IN": "అందుబాటులో ఉన్న భాషలు చూపించు",
     "id_ID": "Tampilkan bahasa yang tersedia",
+    "ko": "사용 가능한 언어 보기",
   },
   "main-helper-bar-threads": {
     "__desc__": "Tooltip for the link to the author's Threads profile",
@@ -3894,6 +3923,7 @@ exports.strings = {
     "hi": "मुझे Threads पर फॉलो करें",
     "te_IN": "Threads లో నన్ను ఫాలో అవ్వండి",
     "id_ID": "Ikuti saya di Threads",
+    "ko": "Threads에서 팔로우하기",
   },
   "command-helper-bar-export-progress": {
     "__desc__": "Export progress command label in the bottom command helper bar.",
@@ -3905,6 +3935,7 @@ exports.strings = {
     "zh_CN": "导出",
     "zh_TW": "匯出",
     "id_ID": "Ekspor progres",
+    "ko": "진행 상황 내보내기",
   },
   "command-helper-bar-import-progress": {
     "__desc__": "Import progress command label in the bottom command helper bar.",
@@ -3916,6 +3947,7 @@ exports.strings = {
     "zh_CN": "导入",
     "zh_TW": "匯入",
     "id_ID": "Impor progres",
+    "ko": "진행 상황 가져오기",
   },
   "progress-export-copied": {
     "__desc__": "Shown in the terminal after the user exports their progress to the clipboard",
@@ -3927,6 +3959,7 @@ exports.strings = {
     "zh_CN": "进度已复制到剪贴板！请将其粘贴到安全的地方保存。恢复时运行 `load` 并粘贴即可。",
     "zh_TW": "進度已複製到剪貼簿！請將其貼到安全的地方保存。恢復時執行 `load` 並貼上即可。",
     "id_ID": "Progres disalin ke clipboard! Tempel di tempat aman sebagai cadangan. Untuk memulihkan nanti, jalankan `load` lalu tempelkan isinya.",
+    "ko": "진행 상황을 클립보드에 복사했습니다! 백업할 수 있도록 안전한 곳에 붙여 넣어 두세요. 나중에 복원하려면 `load`를 실행하고 붙여 넣으면 됩니다.",
   },
   "progress-import-prompt": {
     "__desc__": "Prompt shown above the text input when importing saved progress",
@@ -3938,6 +3971,7 @@ exports.strings = {
     "zh_CN": "请在下方粘贴您保存的进度文本！",
     "zh_TW": "請在下方貼上您保存的進度文字！",
     "id_ID": "Tempelkan teks progres tersimpanmu di bawah ini!",
+    "ko": "저장해 둔 진행 상황 텍스트를 아래에 붙여 넣으세요!",
   },
   "progress-import-success": {
     "__desc__": "Shown in the terminal after progress is successfully imported",
@@ -3949,6 +3983,7 @@ exports.strings = {
     "zh_CN": "进度导入成功！",
     "zh_TW": "進度匯入成功！",
     "id_ID": "Progres berhasil diimpor!",
+    "ko": "진행 상황을 가져왔습니다!",
   },
   "progress-import-error": {
     "__desc__": "Shown in the terminal when importing progress fails",
@@ -3960,6 +3995,7 @@ exports.strings = {
     "zh_CN": "无法导入进度：{error}",
     "zh_TW": "無法匯入進度：{error}",
     "id_ID": "Tidak dapat mengimpor progres: {error}",
+    "ko": "진행 상황을 가져오지 못했습니다: {error}",
   },
   "progress-export-copy-failed": {
     "__desc__": "Shown in the terminal when the progress could not be copied to the clipboard",
@@ -3971,6 +4007,7 @@ exports.strings = {
     "zh_CN": "无法将进度复制到剪贴板：{error}",
     "zh_TW": "無法將進度複製到剪貼簿：{error}",
     "id_ID": "Tidak dapat menyalin progres ke clipboard: {error}",
+    "ko": "진행 상황을 클립보드에 복사하지 못했습니다: {error}",
   },
   "git-error-bad-numeric-argument": {
     "__desc__": "Error when a command argument that should be a number is not",
@@ -3985,6 +4022,7 @@ exports.strings = {
     "hi": "गलत numeric argument: {arg}",
     "te_IN": "సంఖ్యా ఆర్గ్యుమెంట్ తప్పు: {arg}",
     "id_ID": "Argumen angka tidak valid: {arg}",
+    "ko": "잘못된 숫자 인자입니다: {arg}",
   },
   "reset-solved-confirm": {
     "__desc__": "Warning shown when \"reset solved\" is run without --confirm",
@@ -3999,6 +4037,7 @@ exports.strings = {
     "hi": "Reset solved हर level को अभी solve न किया हुआ mark कर देगा; यह destructive command है, इसलिए चलाने के लिए --confirm दें",
     "te_IN": "Reset solved చేస్తే ప్రతి స్థాయి ఇంకా solve చేయనిదిగా మారుతుంది; ఇది destructive కమాండ్ కాబట్టి, అమలు చేయడానికి --confirm ఇవ్వండి",
     "id_ID": "Reset solved akan menandai semua level sebagai belum selesai; karena perintah ini bersifat menghapus progres, tambahkan --confirm untuk menjalankannya",
+    "ko": "reset solved는 모든 레벨을 아직 해결하지 않은 상태로 되돌립니다. 되돌릴 수 없는 명령이므로 실행하려면 --confirm을 함께 입력하세요.",
   },
   "sandbox-error-something-went-wrong": {
     "__desc__": "Generic error when opening a level fails, {error} is the exception text",
@@ -4013,6 +4052,7 @@ exports.strings = {
     "hi": "कुछ गड़बड़ हो गई {error}",
     "te_IN": "ఏదో తప్పు జరిగింది {error}",
     "id_ID": "Terjadi kesalahan {error}",
+    "ko": "문제가 발생했습니다 {error}",
   },
   "sandbox-alias-set": {
     "__desc__": "Confirmation that a command alias was created",
@@ -4027,6 +4067,7 @@ exports.strings = {
     "hi": "Alias \"{alias}\" को \"{expansion}\" पर सेट किया",
     "te_IN": "alias \"{alias}\" ని \"{expansion}\" కి సెట్ చేశారు",
     "id_ID": "Alias \"{alias}\" diatur menjadi \"{expansion}\"",
+    "ko": "\"{alias}\" 별칭을 \"{expansion}\"(으)로 설정했습니다",
   },
   "sandbox-alias-removed": {
     "__desc__": "Confirmation that a command alias was removed",
@@ -4041,6 +4082,7 @@ exports.strings = {
     "hi": "Alias \"{alias}\" हटा दिया",
     "te_IN": "alias \"{alias}\" ని తీసేశారు",
     "id_ID": "Alias \"{alias}\" dihapus",
+    "ko": "\"{alias}\" 별칭을 삭제했습니다",
   },
   "sandbox-rollup-done": {
     "__desc__": "Confirmation that previous commands were combined into one",
@@ -4055,6 +4097,7 @@ exports.strings = {
     "hi": "Commands जोड़ दिए गए!",
     "te_IN": "కమాండ్స్ కలిపేశారు!",
     "id_ID": "Perintah berhasil digabung!",
+    "ko": "명령어를 하나로 합쳤습니다!",
   },
   "git-error-fetch-checked-out": {
     "__desc__": "Error when fetching into the branch that is currently checked out",
@@ -4069,6 +4112,7 @@ exports.strings = {
     "hi": "{ref} पर checked out होने पर {ref} में fetch नहीं कर सकते",
     "te_IN": "{ref} పై checkout లో ఉన్నప్పుడు {ref} కి fetch చేయలేరు",
     "id_ID": "tidak dapat melakukan fetch ke {ref} saat sedang berada di {ref}",
+    "ko": "{ref}에 체크아웃된 상태에서는 {ref}(으)로 fetch할 수 없습니다",
   },
   "git-error-not-a-branch": {
     "__desc__": "Error when a ref that must be a branch is not one",
@@ -4083,6 +4127,7 @@ exports.strings = {
     "hi": "{ref} कोई branch नहीं है",
     "te_IN": "{ref} ఒక branch కాదు",
     "id_ID": "{ref} bukan sebuah branch",
+    "ko": "{ref}은(는) 브랜치가 아닙니다",
   },
   "git-error-not-a-remote-branch": {
     "__desc__": "Error when a ref that must be a remote branch is not one",
@@ -4097,6 +4142,7 @@ exports.strings = {
     "hi": "{ref} कोई remote branch नहीं है",
     "te_IN": "{ref} ఒక రిమోట్ branch కాదు",
     "id_ID": "{ref} bukan sebuah remote branch",
+    "ko": "{ref}은(는) 원격 브랜치가 아닙니다",
   },
   "git-error-not-a-remote": {
     "__desc__": "Error when the named remote does not exist in the repository",
@@ -4111,6 +4157,7 @@ exports.strings = {
     "hi": "{remote} आपकी repository में कोई remote नहीं है! उस argument में origin जोड़कर try करें",
     "te_IN": "{remote} మీ రిపోజిటరీలో రిమోట్ కాదు! ఆ ఆర్గ్యుమెంట్ కి origin జోడించి ట్రై చేయి",
     "id_ID": "{remote} bukan remote di repository kamu! coba tambahkan origin pada argumen itu",
+    "ko": "{remote}은(는) 저장소에 있는 원격이 아닙니다! 인자에 origin을 붙여 보세요",
   },
   "git-error-branch-bang": {
     "__desc__": "Error when the named branch does not exist",
@@ -4125,6 +4172,7 @@ exports.strings = {
     "hi": "{branch} कोई branch नहीं है!",
     "te_IN": "{branch} ఒక branch కాదు!",
     "id_ID": "{branch} bukan sebuah branch!",
+    "ko": "{branch}은(는) 브랜치가 아닙니다!",
   },
   "git-error-not-remote-tracking": {
     "__desc__": "Error when pushing a branch that tracks no remote branch",
@@ -4139,6 +4187,7 @@ exports.strings = {
     "hi": "{branch} कोई remote tracking branch नहीं है! मुझे नहीं पता कहाँ push करना है",
     "te_IN": "{branch} ఒక రిమోట్-ట్రాకింగ్ branch కాదు! ఎక్కడికి push చేయాలో తెలియడం లేదు",
     "id_ID": "{branch} bukan remote tracking branch! Saya tidak tahu harus push ke mana",
+    "ko": "{branch}은(는) 원격 추적 브랜치가 아닙니다! 어디로 푸시해야 할지 모르겠습니다",
   },
   "git-error-pull-detached": {
     "__desc__": "Error when pulling in detached HEAD without naming a remote branch",
@@ -4153,6 +4202,7 @@ exports.strings = {
     "hi": "Detached HEAD mode में बिना remote branch बताए git pull नहीं चला सकते!",
     "te_IN": "రిమోట్ branch పేర్కొనకపోతే, detached HEAD మోడ్ లో `git pull` అమలు చేయలేరు!",
     "id_ID": "Git pull tidak bisa dijalankan dalam mode detached HEAD jika tidak ada remote branch yang ditentukan!",
+    "ko": "원격 브랜치를 지정하지 않으면 분리된 HEAD 상태에서 git pull을 실행할 수 없습니다!",
   },
   "git-error-head-not-branch": {
     "__desc__": "Error when HEAD is detached but a branch is required",
@@ -4167,6 +4217,7 @@ exports.strings = {
     "hi": "fatal: HEAD किसी branch को point नहीं कर रहा",
     "te_IN": "fatal: HEAD ఒక branch ని పాయింట్ చేయడం లేదు",
     "id_ID": "fatal: HEAD tidak menunjuk ke sebuah branch",
+    "ko": "fatal: HEAD가 브랜치를 가리키고 있지 않습니다",
   },
   "git-error-delete-no-refs": {
     "__desc__": "Error when push --delete is given no refs",
@@ -4181,6 +4232,7 @@ exports.strings = {
     "hi": "बिना किसी refs के --delete का कोई मतलब नहीं",
     "te_IN": "refs లేకుండా --delete అర్థం కాదు",
     "id_ID": "--delete tidak masuk akal tanpa menyebutkan ref apa pun",
+    "ko": "참조 없이 --delete를 쓰는 것은 의미가 없습니다",
   },
   "git-error-delete-plain-refs": {
     "__desc__": "Error when push --delete is given a source:destination refspec",
@@ -4195,6 +4247,7 @@ exports.strings = {
     "hi": "--delete सिर्फ plain target ref नाम accept करता है",
     "te_IN": "--delete సింపుల్ target ref పేర్లను మాత్రమే అంగీకరిస్తుంది",
     "id_ID": "--delete hanya menerima nama target ref biasa",
+    "ko": "--delete에는 대상 참조 이름만 쓸 수 있습니다",
   },
   "git-error-delete-nonexistent": {
     "__desc__": "Error when deleting a branch that does not exist",
@@ -4209,6 +4262,7 @@ exports.strings = {
     "hi": "Branch {branch} मौजूद नहीं है, इसलिए delete नहीं कर सकते",
     "te_IN": "ఉనికిలో లేని {branch} branch ని డిలీట్ చేయలేరు",
     "id_ID": "tidak dapat menghapus branch {branch} karena tidak ada",
+    "ko": "존재하지 않는 브랜치 {branch}은(는) 삭제할 수 없습니다",
   },
   "git-error-describe-no-tags": {
     "__desc__": "Error from git describe when the repository has no tags",
@@ -4223,6 +4277,7 @@ exports.strings = {
     "hi": "fatal: कोई tag नहीं मिला, describe कुछ नहीं कर सकते।",
     "te_IN": "fatal: ట్యాగ్లు ఏవీ కనబడలేదు, describe చేయడం సాధ్యం కాదు.",
     "id_ID": "fatal: Tidak ditemukan tag, tidak ada yang bisa dideskripsikan.",
+    "ko": "fatal: 태그를 찾을 수 없어 describe할 대상이 없습니다.",
   },
   "git-error-no-tag-to-remove": {
     "__desc__": "Error when removing a tag that does not exist",
@@ -4237,6 +4292,7 @@ exports.strings = {
     "hi": "कोई tag नहीं मिला, हटाने को कुछ नहीं",
     "te_IN": "ట్యాగ్ కనబడలేదు, తీసేయడానికి ఏమీ లేదు",
     "id_ID": "Tidak ada tag yang ditemukan, tidak ada yang dihapus",
+    "ko": "태그가 없어 삭제할 것이 없습니다",
   },
   "git-error-nothing-to-clone": {
     "__desc__": "Error when cloning with no remote available",
@@ -4251,6 +4307,7 @@ exports.strings = {
     "hi": "Clone करने के लिए कुछ नहीं!",
     "te_IN": "క్లోన్ చేయడానికి ఏమీ లేదు!",
     "id_ID": "Tidak ada remote yang bisa di-clone!",
+    "ko": "복제할 대상이 없습니다!",
   },
   "git-warning-tracking": {
     "__desc__": "Warning shown when a local branch starts tracking a remote branch",
@@ -4265,6 +4322,7 @@ exports.strings = {
     "hi": "Local branch \"{localBranch}\" अब remote branch \"{remoteBranch}\" को track करेगी",
     "te_IN": "లోకల్ branch \"{localBranch}\" ఇప్పుడు రిమోట్ branch \"{remoteBranch}\" ని ట్రాక్ చేస్తుంది",
     "id_ID": "branch lokal \"{localBranch}\" diatur untuk melacak remote branch \"{remoteBranch}\"",
+    "ko": "로컬 브랜치 \"{localBranch}\"이(가) 원격 브랜치 \"{remoteBranch}\"을(를) 추적하도록 설정되었습니다",
   },
   "git-error-push-tag-source": {
     "__desc__": "Error when pushing a tag as the source of a refspec",
@@ -4279,6 +4337,7 @@ exports.strings = {
     "hi": "Push के source के तौर पर tags allowed नहीं हैं",
     "te_IN": "ట్యాగ్లను push చేయడానికి సోర్స్ గా అనుమతించరు",
     "id_ID": "Tag tidak diperbolehkan sebagai sumber untuk push",
+    "ko": "태그는 push의 소스로 쓸 수 없습니다",
   },
   "git-error-delete-main-remote": {
     "__desc__": "Error when deleting the main branch on the remote",
@@ -4293,6 +4352,7 @@ exports.strings = {
     "hi": "आप remote पर main branch delete नहीं कर सकते!",
     "te_IN": "రిమోట్ లోని main branch ని డిలీట్ చేయలేరు!",
     "id_ID": "Kamu tidak boleh menghapus branch main di remote!",
+    "ko": "원격의 main 브랜치는 삭제할 수 없습니다!",
   },
   "git-error-commits-not-in-set": {
     "__desc__": "Error when named commits are not part of the given set",
@@ -4307,6 +4367,7 @@ exports.strings = {
     "hi": "अरे, वे commits set में मौजूद नहीं हैं!",
     "te_IN": "ఆ commits ఆ సెట్ లో లేవు!",
     "id_ID": "Hei, commit-commit tersebut tidak ada di dalam set!",
+    "ko": "저기요, 그 커밋들은 목록에 없습니다!",
   },
   "git-error-no-tags-upstream": {
     "__desc__": "Error when fetching tags but the remote has none",
@@ -4321,6 +4382,7 @@ exports.strings = {
     "hi": "Fatal: upstream में कोई tag नहीं मिला",
     "te_IN": "Fatal: upstream లో ట్యాగ్లు ఏవీ కనబడలేదు",
     "id_ID": "Fatal: tidak ada tag yang ditemukan di upstream",
+    "ko": "Fatal: 업스트림에서 태그를 찾을 수 없습니다",
   },
   "git-error-branch-rename-not-branch": {
     "__desc__": "Error when renaming something that is not a branch",
@@ -4335,6 +4397,7 @@ exports.strings = {
     "hi": "fatal: कोई branch नहीं: {branch}",
     "te_IN": "fatal: అది branch కాదు: {branch}",
     "id_ID": "fatal: bukan sebuah branch: {branch}",
+    "ko": "fatal: 브랜치가 아닙니다: {branch}",
   },
   "git-error-branch-rename-exists": {
     "__desc__": "Error when renaming a branch to a name already taken",
@@ -4349,6 +4412,7 @@ exports.strings = {
     "hi": "fatal: '{branch}' नाम की branch पहले से मौजूद है।",
     "te_IN": "fatal: '{branch}' పేరుతో branch ఇప్పటికే ఉంది.",
     "id_ID": "fatal: Branch bernama '{branch}' sudah ada.",
+    "ko": "fatal: '{branch}'(이)라는 브랜치가 이미 있습니다.",
   },
   "hg-error-m-d-incompatible": {
     "__desc__": "Error when hg is given both -m and -d",
@@ -4363,6 +4427,7 @@ exports.strings = {
     "hi": "-m और -d साथ नहीं चल सकते",
     "te_IN": "-m మరియు -d ఒకదానితో ఒకటి కలిసి రావు",
     "id_ID": "-m dan -d tidak kompatibel",
+    "ko": "-m과 -d는 함께 쓸 수 없습니다",
   },
   "hg-error-r-d-incompatible": {
     "__desc__": "Error when hg is given both -r and -d",
@@ -4377,6 +4442,7 @@ exports.strings = {
     "hi": "-r और -d साथ नहीं चल सकते",
     "te_IN": "-r మరియు -d కలిసి రావు",
     "id_ID": "-r tidak kompatibel dengan -d",
+    "ko": "-r은 -d와 함께 쓸 수 없습니다",
   },
   "hg-error-r-m-incompatible": {
     "__desc__": "Error when hg is given both -r and -m",
@@ -4391,6 +4457,7 @@ exports.strings = {
     "hi": "-r और -m साथ नहीं चल सकते",
     "te_IN": "-r మరియు -m కలిసి రావు",
     "id_ID": "-r tidak kompatibel dengan -m",
+    "ko": "-r은 -m과 함께 쓸 수 없습니다",
   },
   "sandbox-tree-link": {
     "__desc__": "Preamble for the shareable link to the current tree state",
@@ -4405,6 +4472,7 @@ exports.strings = {
     "hi": "यहाँ tree की मौजूदा state का link है: ",
     "te_IN": "ట్రీ యొక్క ప్రస్తుత స్థితికి లింక్ ఇదిగో: ",
     "id_ID": "Ini tautan menuju kondisi tree saat ini: ",
+    "ko": "현재 트리 상태로 연결되는 링크입니다: ",
   },
   "sandbox-instructions-disabled": {
     "__desc__": "Message shown when level instructions have been turned off",
@@ -4419,6 +4487,7 @@ exports.strings = {
     "hi": "Level के निर्देश disabled हैं",
     "te_IN": "స్థాయి సూచనలు ఆఫ్ చేయబడ్డాయి",
     "id_ID": "Instruksi level dinonaktifkan",
+    "ko": "레벨 안내를 껐습니다",
   },
   "sandbox-no-documentation": {
     "__desc__": "Error when `show` is asked about an unknown command",
@@ -4433,6 +4502,7 @@ exports.strings = {
     "hi": "\"{target}\" के लिए कोई documentation नहीं मिली; सभी commands देखने के लिए `show commands` चलाएँ",
     "te_IN": "\"{target}\" కోసం డాక్యుమెంటేషన్ కనబడలేదు; అందుబాటులో ఉన్న కమాండ్స్ చూడాలంటే `show commands` రన్ చేయి",
     "id_ID": "Dokumentasi untuk \"{target}\" tidak ditemukan; jalankan `show commands` untuk melihat semua perintah yang tersedia",
+    "ko": "\"{target}\"에 대한 설명을 찾을 수 없습니다. `show commands`를 실행하면 사용 가능한 모든 명령어를 볼 수 있습니다",
   },
   "check-this-out": {
     "__desc__": "Title of the modal shown when importing a level, importing progress or sharing a level",
@@ -4443,6 +4513,7 @@ exports.strings = {
     "zh_CN": "请在此输入",
     "zh_TW": "請在此輸入",
     "id_ID": "Coba lihat ini...",
+    "ko": "이것 좀 보세요...",
   },
   "command-description-commit": {
     "__desc__": "Description shown in the help dialog for the git commit command",
@@ -4453,6 +4524,7 @@ exports.strings = {
     "zh_CN": "记录对仓库的更改",
     "zh_TW": "記錄對儲存庫的更改",
     "id_ID": "Mencatat perubahan ke repository",
+    "ko": "저장소에 변경 사항 기록",
   },
   "command-description-cherrypick": {
     "__desc__": "Description shown in the help dialog for the git cherrypick command",
@@ -4463,6 +4535,7 @@ exports.strings = {
     "zh_CN": "应用已有提交中的更改",
     "zh_TW": "套用既有提交中的變更",
     "id_ID": "Menerapkan perubahan dari commit yang sudah ada",
+    "ko": "기존 커밋의 변경 사항 적용",
   },
   "command-description-gc": {
     "__desc__": "Description shown in the help dialog for the git gc command",
@@ -4473,6 +4546,7 @@ exports.strings = {
     "zh_CN": "清理不必要的文件并优化仓库",
     "zh_TW": "清理不必要的檔案並最佳化儲存庫",
     "id_ID": "Membersihkan file yang tidak diperlukan dan mengoptimalkan repository",
+    "ko": "불필요한 파일 정리 및 저장소 최적화",
   },
   "command-description-pull": {
     "__desc__": "Description shown in the help dialog for the git pull command",
@@ -4483,6 +4557,7 @@ exports.strings = {
     "zh_CN": "从另一个仓库或分支获取并整合",
     "zh_TW": "從另一個儲存庫或分支擷取並整合",
     "id_ID": "Mengambil (fetch) dan menggabungkan perubahan dari repository atau branch lain",
+    "ko": "다른 저장소나 브랜치에서 가져와 통합",
   },
   "command-description-clone": {
     "__desc__": "Description shown in the help dialog for the git clone command",
@@ -4493,6 +4568,7 @@ exports.strings = {
     "zh_CN": "将仓库克隆到一个新目录",
     "zh_TW": "將儲存庫複製到一個新目錄",
     "id_ID": "Meng-clone repository ke dalam direktori baru",
+    "ko": "저장소를 새 디렉토리에 복제",
   },
   "command-description-fakeCreateRemote": {
     "__desc__": "Description shown in the help dialog for the git fakeCreateRemote command",
@@ -4503,6 +4579,7 @@ exports.strings = {
     "zh_CN": "基于当前本地仓库创建模拟远程仓库",
     "zh_TW": "基於目前的本機儲存庫建立一個模擬遠端儲存庫",
     "id_ID": "Membuat repository remote tiruan dari repository lokal saat ini",
+    "ko": "현재 로컬 저장소로 가짜 원격 저장소 만들기",
   },
   "command-description-remote": {
     "__desc__": "Description shown in the help dialog for the git remote command",
@@ -4513,6 +4590,7 @@ exports.strings = {
     "zh_CN": "管理已跟踪的仓库集合",
     "zh_TW": "管理已追蹤的儲存庫集合",
     "id_ID": "Mengelola daftar repository remote yang dilacak",
+    "ko": "추적하는 저장소 목록 관리",
   },
   "command-description-fetch": {
     "__desc__": "Description shown in the help dialog for the git fetch command",
@@ -4523,6 +4601,7 @@ exports.strings = {
     "zh_CN": "从另一个仓库下载对象与引用",
     "zh_TW": "從另一個儲存庫下載物件與引用",
     "id_ID": "Mengunduh objek dan ref dari repository lain",
+    "ko": "다른 저장소에서 오브젝트와 참조 내려받기",
   },
   "command-description-branch": {
     "__desc__": "Description shown in the help dialog for the git branch command",
@@ -4533,6 +4612,7 @@ exports.strings = {
     "zh_CN": "列出、创建或删除分支",
     "zh_TW": "列出、建立或刪除分支",
     "id_ID": "Menampilkan, membuat, atau menghapus branch",
+    "ko": "브랜치 목록 보기, 만들기, 삭제하기",
   },
   "command-description-add": {
     "__desc__": "Description shown in the help dialog for the git add command",
@@ -4543,6 +4623,7 @@ exports.strings = {
     "zh_CN": "将文件内容添加到暂存区",
     "zh_TW": "將檔案內容加入暫存區",
     "id_ID": "Menambahkan isi perubahan file ke staging area",
+    "ko": "파일 내용을 스테이징 영역에 추가",
   },
   "command-description-restore": {
     "__desc__": "Description shown in the help dialog for the git restore command",
@@ -4553,6 +4634,7 @@ exports.strings = {
     "zh_CN": "还原工作树文件",
     "zh_TW": "還原工作樹檔案",
     "id_ID": "Memulihkan file pada working tree",
+    "ko": "작업 트리 파일 복원",
   },
   "command-description-reset": {
     "__desc__": "Description shown in the help dialog for the git reset command",
@@ -4563,6 +4645,7 @@ exports.strings = {
     "zh_CN": "将当前 HEAD 重置至指定状态",
     "zh_TW": "將目前的 HEAD 重設為指定狀態",
     "id_ID": "Me-reset HEAD saat ini ke posisi tertentu",
+    "ko": "현재 HEAD를 지정한 상태로 재설정",
   },
   "command-description-revert": {
     "__desc__": "Description shown in the help dialog for the git revert command",
@@ -4573,6 +4656,7 @@ exports.strings = {
     "zh_CN": "撤销某些已有提交",
     "zh_TW": "還原一些既有提交",
     "id_ID": "Membuat commit baru untuk membatalkan commit yang sudah ada",
+    "ko": "기존 커밋 되돌리기",
   },
   "command-description-merge": {
     "__desc__": "Description shown in the help dialog for the git merge command",
@@ -4583,6 +4667,7 @@ exports.strings = {
     "zh_CN": "合并两个或多个开发历史",
     "zh_TW": "將兩個或多個開發歷史合併在一起",
     "id_ID": "Menggabungkan dua atau lebih riwayat pengembangan",
+    "ko": "두 개 이상의 개발 기록을 하나로 합치기",
   },
   "command-description-revlist": {
     "__desc__": "Description shown in the help dialog for the git revlist command",
@@ -4593,6 +4678,7 @@ exports.strings = {
     "zh_CN": "列出从指定提交可达的提交",
     "zh_TW": "列出從指定提交可達的提交",
     "id_ID": "Menampilkan daftar commit yang dapat dijangkau dari commit tertentu",
+    "ko": "지정한 커밋에서 도달할 수 있는 커밋 목록 보기",
   },
   "command-description-log": {
     "__desc__": "Description shown in the help dialog for the git log command",
@@ -4603,6 +4689,7 @@ exports.strings = {
     "zh_CN": "显示提交日志",
     "zh_TW": "顯示提交日誌",
     "id_ID": "Menampilkan catatan riwayat commit",
+    "ko": "커밋 로그 보기",
   },
   "command-description-show": {
     "__desc__": "Description shown in the help dialog for the git show command",
@@ -4613,6 +4700,7 @@ exports.strings = {
     "zh_CN": "显示各种类型的对象",
     "zh_TW": "顯示各種類型的物件",
     "id_ID": "Menampilkan berbagai jenis objek Git",
+    "ko": "여러 종류의 오브젝트 보기",
   },
   "command-description-rebase": {
     "__desc__": "Description shown in the help dialog for the git rebase command",
@@ -4623,6 +4711,7 @@ exports.strings = {
     "zh_CN": "在另一个基底上重新应用提交",
     "zh_TW": "在另一個基線上重新套用提交",
     "id_ID": "Menerapkan ulang commit di atas basis commit lain",
+    "ko": "다른 기준 커밋 위에 커밋 다시 적용",
   },
   "command-description-status": {
     "__desc__": "Description shown in the help dialog for the git status command",
@@ -4633,6 +4722,7 @@ exports.strings = {
     "zh_CN": "显示工作树状态",
     "zh_TW": "顯示工作樹狀態",
     "id_ID": "Menampilkan status working tree",
+    "ko": "작업 트리 상태 보기",
   },
   "command-description-checkout": {
     "__desc__": "Description shown in the help dialog for the git checkout command",
@@ -4643,6 +4733,7 @@ exports.strings = {
     "zh_CN": "切换分支或还原工作树文件",
     "zh_TW": "切換分支或還原工作樹檔案",
     "id_ID": "Berpindah branch atau memulihkan file working tree",
+    "ko": "브랜치 전환 또는 작업 트리 파일 복원",
   },
   "command-description-push": {
     "__desc__": "Description shown in the help dialog for the git push command",
@@ -4653,6 +4744,7 @@ exports.strings = {
     "zh_CN": "更新远程引用及相关对象",
     "zh_TW": "更新遠端引用及相關物件",
     "id_ID": "Memperbarui ref di remote beserta objek terkait",
+    "ko": "원격 참조와 관련 오브젝트 업데이트",
   },
   "command-description-describe": {
     "__desc__": "Description shown in the help dialog for the git describe command",
@@ -4663,6 +4755,7 @@ exports.strings = {
     "zh_CN": "为对象指定一个可读名称",
     "zh_TW": "為物件指定一個人類可讀的名稱",
     "id_ID": "Memberikan nama yang mudah dibaca manusia untuk sebuah objek",
+    "ko": "오브젝트에 사람이 읽기 쉬운 이름 붙이기",
   },
   "command-description-tag": {
     "__desc__": "Description shown in the help dialog for the git tag command",
@@ -4673,6 +4766,7 @@ exports.strings = {
     "zh_CN": "创建、列出或删除标签引用",
     "zh_TW": "建立、列出或刪除標籤引用",
     "id_ID": "Membuat, menampilkan, atau menghapus referensi tag",
+    "ko": "태그 참조 목록 보기, 만들기, 삭제하기",
   },
   "command-description-switch": {
     "__desc__": "Description shown in the help dialog for the git switch command",
@@ -4683,5 +4777,6 @@ exports.strings = {
     "zh_CN": "切换分支",
     "zh_TW": "切換分支",
     "id_ID": "Berpindah branch",
+    "ko": "브랜치 전환",
   },
 }
