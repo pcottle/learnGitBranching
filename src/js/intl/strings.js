@@ -2766,7 +2766,7 @@ exports.strings = {
     "__desc__": "When you solved a level",
     "en_US": "Solved!!!\n:D",
     "bn_BD": "সমাধান হয়েছে!!!\n:D",
-    "hi_IN": "Solved!!!\\n:D",
+    "hi_IN": "Solved!!!\n:D",
     "bg": "Решено!!!\n:D",
     "fa": "حل شد!!!\n:D",
     "es_MX": "¡Resuelto!!!",
