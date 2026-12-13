@@ -358,7 +358,7 @@ class Sandbox {
     textArea.style.position = 'fixed';
     textArea.style.opacity = '0';
     document.body.appendChild(textArea);
-    textArea.focus();
+    util.focusWithoutScrolling(textArea);
     textArea.select();
     try {
       document.execCommand('copy');
