@@ -722,10 +722,25 @@ p.commandLine span.prompt {
   margin-left: 20px;
 }
 
+#commandLineBar {
+  position: relative;
+}
+
+/* The textarea that collects input stays inside the command line bar,
+   invisible. Browsers scroll a focused textarea into view as you type, so
+   keeping it off screen made the page around an embed jump. */
 #commandLineBar #commandTextField {
   position: absolute;
-  top: -1000px;
-  left: -1000px;
+  top: 0;
+  left: 0;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  border: 0;
+  opacity: 0;
+  resize: none;
+  overflow: hidden;
+  pointer-events: none;
 }
 
 #commandLineHistory {

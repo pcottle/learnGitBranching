@@ -8,6 +8,7 @@ var CommandLineActions = require('../actions/CommandLineActions');
 
 var log = require('../log');
 var keyboard = require('../util/keyboard');
+var util = require('../util');
 
 const allCommands = Object.keys(getAllCommands());
 // Lets push a few commands up in the suggestion order,
@@ -160,7 +161,7 @@ class CommandPromptView {
   }
 
   focus() {
-    this.$('#commandTextField').focus();
+    util.focusWithoutScrolling(this.$('#commandTextField')[0]);
     this.showCursor();
   }
 
@@ -451,7 +452,7 @@ class CommandPromptView {
     this.setTextField(value);
     var el = this.$('#commandTextField')[0];
     if (el) {
-      el.focus();
+      util.focusWithoutScrolling(el);
       el.selectionStart = el.selectionEnd = value.length;
       this.updatePrompt(el);
     }

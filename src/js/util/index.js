@@ -17,6 +17,15 @@ exports.isBrowser = function() {
   return inBrowser;
 };
 
+// The command line types into a textarea that is kept off screen. A plain
+// focus() scrolls toward it, and when the app is embedded in an <iframe>
+// that scrolls the page around the embed as well.
+exports.focusWithoutScrolling = function(el) {
+  if (el) {
+    el.focus({ preventScroll: true });
+  }
+};
+
 exports.splitTextCommand = function(value, func, context) {
   func = func.bind(context);
   commandLine.splitStatements(value).forEach(function(command, index) {

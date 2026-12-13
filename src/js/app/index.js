@@ -160,7 +160,7 @@ exports.getLocaleDirection = function(locale) {
 var initRootEvents = function(eventBaton) {
   // we always want to focus the text area to collect input
   var focusTextArea = function() {
-    $('#commandTextField').focus();
+    util.focusWithoutScrolling(document.getElementById('commandTextField'));
   };
   focusTextArea();
 
