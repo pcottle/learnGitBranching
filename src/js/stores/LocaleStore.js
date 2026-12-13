@@ -57,6 +57,7 @@ var headerLocaleMap = {
   'hu': 'hu_HU',
   'te-IN': 'te_IN',
   'hi-IN': 'hi_IN',
+  'hi': 'hi_IN',
   'bn-BD': 'bn_BD',
   'id-ID': 'id_ID',
 };

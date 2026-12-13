@@ -7,6 +7,7 @@ var sequenceInfo = {
   intro: {
     displayName: {
       'en_US': 'Introduction Sequence',
+      'hi_IN': "परिचय Sequence",
       'bn_BD': 'পরিচিতি পর্ব',
       'fa': 'سری مقدماتی',
       'de_DE': 'Einführung',
@@ -35,6 +36,7 @@ var sequenceInfo = {
     },
     about: {
       'en_US': 'A nicely paced introduction to the majority of git commands',
+      'hi_IN': "ज़्यादातर git commands से आराम-आराम से परिचय",
       'bn_BD': 'git-এর বেশিরভাগ কমান্ডের সঙ্গে সুন্দর গতিতে পরিচিত হওয়ার ধাপ',
       'fa': 'مقدمه‌ای با سرعت مناسب بر اکثر دستورات git',
       'de_DE': 'Eine gut abgestimmte Einführung in die wichtigsten Git-Befehle',
@@ -65,6 +67,7 @@ var sequenceInfo = {
   rampup: {
     displayName: {
       'en_US': 'Ramping Up',
+      'hi_IN': "रफ़्तार बढ़ाते हुए",
       'bn_BD': 'গতি বাড়ানো',
       'fa': 'افزایش مهارت',
       'de_DE': 'Eine Stufe höher',
@@ -93,6 +96,7 @@ var sequenceInfo = {
     },
     about: {
       'en_US': 'The next serving of 100% git awesomes-ness. Hope you\'re hungry',
+      'hi_IN': "100% git की ज़बरदस्त चीज़ों की अगली खुराक। उम्मीद है आपको भूख लगी है",
       'bn_BD': '১০০% git-এর মজার পরবর্তী পরিবেশন। আশা করি খিদে আছে',
       'fa': 'وعده بعدی از جذابیت‌های ۱۰۰٪ گیت. امیدوارم گرسنه باشید',
       'de_DE': 'Eine Portion Git-Wahnsinn zum Thema Navigation',
@@ -124,6 +128,7 @@ var sequenceInfo = {
     tab: 'remote',
     displayName: {
       'en_US': 'Push & Pull -- Git Remotes!',
+      'hi_IN': "Push और Pull -- Git Remotes!",
       'bn_BD': 'Push ও Pull -- Git Remote!',
       'fa': 'Push و Pull -- ریموت‌های Git!',
       'de_DE': 'Push & Pull -- Remote Repositories',
@@ -152,6 +157,7 @@ var sequenceInfo = {
     },
     about: {
       'en_US': 'Time to share your 1\'s and 0\'s kids; coding just got social',
+      'hi_IN': "अपने 1 और 0 share करने का वक्त आ गया; अब coding social हो गई",
       'bn_BD': 'বন্ধুরা, তোমাদের ১ আর ০ ভাগ করে নেওয়ার সময় এসেছে; কোডিং এখন সামাজিক হয়ে উঠেছে',
       'fa': 'وقت به اشتراک گذاشتن ۰ و ۱ هاست بچه‌ها؛ کدنویسی اجتماعی می‌شود',
       'fr_FR': 'Il est le temps de partager vos 1 et vos 0 les enfants, le code vient de devenir social.',
@@ -184,6 +190,7 @@ var sequenceInfo = {
     tab: 'remote',
     displayName: {
       'en_US': 'To Origin And Beyond -- Advanced Git Remotes!',
+      'hi_IN': "Origin और उससे आगे -- Advanced Git Remotes!",
       'bn_BD': 'Origin ও তার ওপারে -- উন্নত Git Remote!',
       'fa': 'به سوی Origin و فراتر از آن -- ریموت‌های پیشرفته Git!',
       'de_DE': 'Bis zum Origin und noch viel weiter -- Fortgeschrittene Remote Repositories',
@@ -212,6 +219,7 @@ var sequenceInfo = {
     },
     about: {
       'en_US': 'And you thought being a benevolent dictator would be fun...',
+      'hi_IN': "और आपको लगा था कि एक दयालु तानाशाह बनना मज़ेदार होगा...",
       'bn_BD': 'আর তুমি ভেবেছিলে উদার একনায়ক হওয়া মজার হবে...',
       'fa': 'و فکر می‌کردید که یک دیکتاتور خیرخواه بودن تفریح دارد...',
       'fr_FR': 'Et vous pensiez qu\'être un dictateur bienfaisant serait amusant...',
@@ -242,6 +250,7 @@ var sequenceInfo = {
   move: {
     displayName: {
       'en_US': 'Moving and Staging Work',
+      'hi_IN': "काम को Move और Stage करना",
       'bn_BD': 'কাজ সরানো ও Staging',
       'fa': 'جابجایی کارها',
       'de_DE': 'Code umherschieben',
@@ -270,6 +279,7 @@ var sequenceInfo = {
     },
     about: {
       'en_US': 'Move commits around and choose exactly which file changes belong together',
+      'hi_IN': "Commits को इधर-उधर करें और ठीक-ठीक चुनें कि कौन से file changes साथ में जाएँगे",
       'bn_BD': 'commit এদিক-ওদিক সরাও আর ঠিক করো কোন ফাইলের পরিবর্তনগুলো একসঙ্গে থাকবে',
       'fa': 'با تغییر درخت منبع راحت باشید :P',
       'de_DE': 'Gewöhn dich daran, den Git-Baum zu verändern',
@@ -300,6 +310,7 @@ var sequenceInfo = {
   mixed: {
     displayName: {
       'en_US': 'A Mixed Bag',
+      'hi_IN': "मिली-जुली चीज़ें",
       'bn_BD': 'মিশ্র ঝুড়ি',
       'fa': 'مجموعه‌ای درهم',
       'de_DE': 'Eine bunte Mischung',
@@ -328,6 +339,7 @@ var sequenceInfo = {
     },
     about: {
       'en_US': 'A mixed bag of Git techniques, tricks, and tips',
+      'hi_IN': "Git की तरह-तरह की techniques, tricks और tips",
       'bn_BD': 'Git-এর নানা কৌশল, ট্রিক ও পরামর্শের মিশ্র সংগ্রহ',
       'fa': 'مجموعه‌ای درهم از تکنیک‌ها، ترفندها و نکات Git',
       'de_DE': 'Eine bunte Mischung an Techniken, Tipps und Tricks',
@@ -358,6 +370,7 @@ var sequenceInfo = {
   advanced: {
     displayName: {
       'en_US': 'Advanced Topics',
+      'hi_IN': "Advanced Topics",
       'bn_BD': 'উন্নত বিষয়',
       'fa': 'مباحث پیشرفته',
       'de_DE': 'Themen für Fortgeschrittene',
@@ -386,6 +399,7 @@ var sequenceInfo = {
     },
     about: {
       'en_US': 'For the truly brave!',
+      'hi_IN': "सच में बहादुर लोगों के लिए!",
       'bn_BD': 'সত্যিকারের সাহসীদের জন্য!',
       'fa': 'برای شجاعان واقعی!',
       'de_DE': 'Nur für die Tapferen',
