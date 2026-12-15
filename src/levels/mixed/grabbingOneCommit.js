@@ -1,12 +1,5 @@
 exports.level = {
-  "compareOnlyMainHashAgnosticWithAsserts": true,
-  "goalAsserts": {
-    "main": [
-      function (data) {
-        return data.C4 > data.C1;
-      }
-    ]
-  },
+  "compareAllBranchesHashAgnostic": true,
   "disabledMap": {
     "git revert": true
   },
