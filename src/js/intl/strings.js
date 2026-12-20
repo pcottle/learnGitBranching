@@ -1,5 +1,6 @@
 exports.strings = {
   "certificate-title": {
+    "pl": "Certyfikat ukończenia",
     "__desc__": "Title of the modal window that shows the completion certificate",
     "en_US": "Certificate of Completion",
     "hi_IN": "पूर्णता प्रमाण पत्र",
@@ -13,6 +14,7 @@ exports.strings = {
     "ko": "수료증",
   },
   "certificate-headline": {
+    "pl": "Ukończono wszystkie poziomy!",
     "__desc__": "Headline inside the certificate modal, celebrating finishing every level",
     "en_US": "You finished every single level!",
     "hi_IN": "आपने हर एक level पूरा कर लिया!",
@@ -26,6 +28,7 @@ exports.strings = {
     "ko": "모든 레벨을 끝까지 해냈습니다!",
   },
   "certificate-subhead": {
+    "pl": "Wszystkie {levels} poziomów! Wpisz swoje imię i nazwisko i zachowaj certyfikat.",
     "__desc__": "Sub-headline inside the certificate modal. {levels} is the total number of levels",
     "en_US": "All {levels} of them. Put your name on it and take it with you.",
     "hi_IN": "पूरे {levels} levels। अपना नाम लिखिए और इसे साथ ले जाइए।",
@@ -39,6 +42,7 @@ exports.strings = {
     "ko": "{levels}개 레벨을 모두 마쳤어요. 이름을 적고 수료증을 간직하세요.",
   },
   "certificate-name-label": {
+    "pl": "Twoje imię i nazwisko",
     "__desc__": "Label for the text field where you type the name that appears on the certificate",
     "en_US": "Your name",
     "hi_IN": "आपका नाम",
@@ -52,6 +56,7 @@ exports.strings = {
     "ko": "이름",
   },
   "certificate-name-placeholder": {
+    "pl": "Wpisz tutaj swoje imię i nazwisko",
     "__desc__": "Placeholder for the certificate name text field",
     "en_US": "Type your name here",
     "hi_IN": "अपना नाम यहाँ लिखें",
@@ -65,6 +70,7 @@ exports.strings = {
     "ko": "여기에 이름을 입력하세요",
   },
   "certificate-copy": {
+    "pl": "Skopiuj obraz",
     "__desc__": "Button that copies the certificate image to the clipboard",
     "en_US": "Copy image",
     "hi_IN": "Image copy करें",
@@ -78,6 +84,7 @@ exports.strings = {
     "ko": "이미지 복사",
   },
   "certificate-copied": {
+    "pl": "Skopiowano! Wklej obraz, gdzie chcesz.",
     "__desc__": "Status message after the certificate image is copied to the clipboard",
     "en_US": "Copied! Paste it wherever you like.",
     "hi_IN": "Copy हो गया! जहाँ चाहें paste करें।",
@@ -91,6 +98,7 @@ exports.strings = {
     "ko": "복사했습니다! 원하는 곳에 붙여 넣으세요.",
   },
   "certificate-copy-failed": {
+    "pl": "Nie udało się skopiować obrazu. Spróbuj go pobrać.",
     "__desc__": "Status message when copying the certificate image to the clipboard fails",
     "en_US": "Copying failed. Try downloading it instead.",
     "hi_IN": "Copy नहीं हो पाया। इसकी जगह download करके देखें।",
@@ -104,6 +112,7 @@ exports.strings = {
     "ko": "복사하지 못했습니다. 대신 내려받아 보세요.",
   },
   "certificate-copy-unsupported": {
+    "pl": "Ta przeglądarka nie obsługuje kopiowania obrazów. Spróbuj pobrać obraz.",
     "__desc__": "Status message when the browser cannot copy images to the clipboard at all",
     "en_US": "This browser cannot copy images. Try downloading it instead.",
     "hi_IN": "यह browser images copy नहीं कर सकता। इसकी जगह download करके देखें।",
@@ -117,6 +126,7 @@ exports.strings = {
     "ko": "이 브라우저에서는 이미지를 복사할 수 없습니다. 대신 내려받아 보세요.",
   },
   "certificate-download": {
+    "pl": "Pobierz PNG",
     "__desc__": "Button that downloads the certificate as a PNG file",
     "en_US": "Download PNG",
     "hi_IN": "PNG download करें",
@@ -130,6 +140,7 @@ exports.strings = {
     "ko": "PNG 내려받기",
   },
   "certificate-downloaded": {
+    "pl": "Zapisano w folderze pobranych plików.",
     "__desc__": "Status message after the certificate PNG has been downloaded",
     "en_US": "Saved to your downloads.",
     "hi_IN": "आपके downloads में save हो गया।",
@@ -143,6 +154,7 @@ exports.strings = {
     "ko": "다운로드 폴더에 저장했습니다.",
   },
   "certificate-download-failed": {
+    "pl": "Nie udało się pobrać pliku, przepraszamy.",
     "__desc__": "Status message when downloading the certificate PNG fails",
     "en_US": "Download failed, sorry about that.",
     "hi_IN": "Download नहीं हो पाया, माफ़ कीजिए।",
@@ -156,6 +168,7 @@ exports.strings = {
     "ko": "죄송합니다. 내려받지 못했습니다.",
   },
   "certificate-close": {
+    "pl": "Zamknij",
     "__desc__": "Button that closes the completion certificate modal",
     "en_US": "Close",
     "hi_IN": "बंद करें",
@@ -169,6 +182,7 @@ exports.strings = {
     "ko": "닫기",
   },
   "certificate-cta": {
+    "pl": "🏆  Zobacz swój certyfikat",
     "__desc__": "Button in the level-complete dialog that opens the completion certificate",
     "en_US": "\ud83c\udfc6  View your certificate",
     "hi_IN": "🏆  अपना certificate देखें",
@@ -182,6 +196,7 @@ exports.strings = {
     "ko": "🏆  수료증 보기",
   },
   "certificate-share": {
+    "pl": "Podziel się sukcesem",
     "__desc__": "Heading above the social share buttons in the certificate modal",
     "en_US": "Share the news",
     "hi_IN": "सबको बताइए",
@@ -195,6 +210,7 @@ exports.strings = {
     "ko": "소식 공유하기",
   },
   "certificate-svg-title": {
+    "pl": "CERTYFIKAT UKOŃCZENIA",
     "__desc__": "Large title printed on the certificate itself. Shown in capital letters",
     "en_US": "CERTIFICATE OF COMPLETION",
     "hi_IN": "पूर्णता प्रमाण पत्र",
@@ -208,6 +224,7 @@ exports.strings = {
     "ko": "수료증",
   },
   "certificate-svg-name-placeholder": {
+    "pl": "TWOJE IMIĘ I NAZWISKO",
     "__desc__": "Faded placeholder printed on the certificate before a name is entered",
     "en_US": "YOUR NAME HERE",
     "hi_IN": "आपका नाम यहाँ",
@@ -221,6 +238,7 @@ exports.strings = {
     "ko": "이름을 적어 주세요",
   },
   "certificate-svg-achievement": {
+    "pl": "ukończył(a) wszystkie {levels} poziomów Learn Git Branching",
     "__desc__": "Line printed on the certificate below the name. {levels} is the total number of levels",
     "en_US": "has completed all {levels} levels of Learn Git Branching",
     "hi_IN": "ने Learn Git Branching के सभी {levels} levels पूरे कर लिए हैं",
@@ -234,6 +252,7 @@ exports.strings = {
     "ko": "위 사람은 Learn Git Branching의 {levels}개 레벨을 모두 마쳤습니다",
   },
   "certificate-svg-topics-label": {
+    "pl": "OMÓWIONE TEMATY",
     "__desc__": "Label above the compact list of Git topics on the certificate. Shown in capital letters",
     "en_US": "TOPICS COVERED",
     "hi_IN": "सीखे गए विषय",
@@ -247,6 +266,7 @@ exports.strings = {
     "ko": "학습한 내용",
   },
   "certificate-svg-topics-first": {
+    "pl": "Commit-y i gałęzie  •  Scalanie i rebase  •  Cherry-pick i odnośniki względne",
     "__desc__": "First row of the main Git concepts taught by Learn Git Branching",
     "en_US": "Commits & Branches  •  Merging & Rebasing  •  Cherry-pick & Relative Refs",
     "hi_IN": "Commits और Branches  •  Merging और Rebasing  •  Cherry-pick और Relative Refs",
@@ -260,6 +280,7 @@ exports.strings = {
     "ko": "커밋과 브랜치  •  병합과 리베이스  •  체리픽과 상대 참조",
   },
   "certificate-svg-topics-second": {
+    "pl": "Cofanie zmian  •  Tagi i historia  •  Fetch, pull i push",
     "__desc__": "Second row of the main Git concepts taught by Learn Git Branching",
     "en_US": "Undoing Changes  •  Tags & History  •  Fetch, Pull & Push",
     "hi_IN": "Changes को undo करना  •  Tags और History  •  Fetch, Pull और Push",
@@ -273,6 +294,7 @@ exports.strings = {
     "ko": "변경 되돌리기  •  태그와 기록  •  Fetch, Pull, Push",
   },
   "certificate-svg-issued": {
+    "pl": "DATA WYSTAWIENIA",
     "__desc__": "Label before the issue date in the certificate footer. Shown in capital letters",
     "en_US": "ISSUED",
     "hi_IN": "जारी किया गया",
@@ -707,6 +729,7 @@ exports.strings = {
     "id_ID": "Siap untuk commit! (seperti biasa di demo ini)"
   },
   "git-status-staged-header": {
+    "pl": "Zmiany przygotowane do commitu:",
     "__desc__": "git status header for changes that are staged (ready to commit)",
     "en_US": "Changes to be committed:",
     "bn_BD": "যে পরিবর্তনগুলো commit হবে:",
@@ -726,6 +749,7 @@ exports.strings = {
     "id_ID": "Perubahan yang siap di-commit:"
   },
   "git-status-unstaged-header": {
+    "pl": "Zmiany nieprzygotowane do commitu:",
     "__desc__": "git status header for modified files that are not yet staged",
     "en_US": "Changes not staged for commit:",
     "bn_BD": "Commit-এর জন্য stage করা হয়নি এমন পরিবর্তন:",
@@ -745,6 +769,7 @@ exports.strings = {
     "id_ID": "Perubahan yang belum di-stage untuk commit:"
   },
   "git-status-clean": {
+    "pl": "brak zmian do commitu, drzewo robocze czyste",
     "__desc__": "git status line when there is nothing to commit",
     "en_US": "nothing to commit, working tree clean",
     "bn_BD": "commit করার মতো কিছু নেই, working tree পরিষ্কার",
@@ -764,6 +789,7 @@ exports.strings = {
     "id_ID": "tidak ada yang perlu di-commit, working tree bersih"
   },
   "git-status-nothing-staged": {
+    "pl": "nie dodano zmian do commitu (najpierw dodaj je za pomocą \"git add <file>\")",
     "__desc__": "shown when git commit is run but nothing has been staged yet",
     "en_US": "no changes added to commit (stage them first with \"git add <file>\")",
     "bn_BD": "commit-এ কোনো পরিবর্তন যোগ করা হয়নি (আগে \"git add <file>\" দিয়ে stage করো)",
@@ -1390,6 +1416,7 @@ exports.strings = {
     "id_ID": "Tidak perlu menambahkan file di demo ini"
   },
   "git-error-switch-detach": {
+    "pl": "fatal: do przełączenia wymagana jest gałąź. '{ref}' nie jest gałęzią -- użyj 'git switch --detach {ref}' (lub '-d'), jeśli chcesz przejść do tego odnośnika i odłączyć HEAD.",
     "__desc__": "the error when the user tries to 'git switch' to a commit, tag or remote branch (which would detach HEAD) without passing -d / --detach",
     "en_US": "fatal: a branch is required to switch to. '{ref}' is not a branch -- use 'git switch --detach {ref}' (or '-d') if you want to check it out and detach HEAD.",
     "bn_BD": "fatal: switch করতে একটি branch প্রয়োজন। '{ref}' কোনো branch নয় -- এটি check out করে HEAD detach করতে চাইলে 'git switch --detach {ref}' (বা '-d') ব্যবহার করো।",
@@ -1977,6 +2004,7 @@ exports.strings = {
     "id_ID": "Nama tag \"{tag}\" tidak diperbolehkan!"
   },
   "option-requires-value": {
+    "pl": "Opcja \"{option}\" wymaga wartości!",
     "__desc__": "When the user gives an option that needs a value (like -m) but leaves the value out",
     "en_US": "The option \"{option}\" requires a value!",
     "hi_IN": "Option \"{option}\" के साथ एक value देनी ज़रूरी है!",
@@ -1985,6 +2013,7 @@ exports.strings = {
     "ko": "\"{option}\" 옵션에는 값이 필요합니다!",
   },
   "option-takes-no-value": {
+    "pl": "Opcja \"{option}\" nie przyjmuje wartości!",
     "__desc__": "When the user gives a value to an option that does not take one (like --force=yes)",
     "en_US": "The option \"{option}\" does not take a value!",
     "hi_IN": "Option \"{option}\" कोई value नहीं लेता!",
@@ -1993,6 +2022,7 @@ exports.strings = {
     "ko": "\"{option}\" 옵션은 값을 받지 않습니다!",
   },
   "command-unterminated-quote": {
+    "pl": "W tym poleceniu nie zamknięto cudzysłowu: {command}",
     "__desc__": "When the user opens a quote in a command but never closes it",
     "en_US": "This command has a quote that is never closed: {command}",
     "hi_IN": "इस command में एक quote खुला है जो कभी बंद नहीं हुआ: {command}",
@@ -2481,6 +2511,7 @@ exports.strings = {
     "id_ID": "Bagikan tree ini ke teman-temanmu! Mereka bisa memuatnya dengan \"import tree\""
   },
   "share-progress": {
+    "pl": "Podziel się swoimi postępami!",
     "__desc__": "Button label prompting user to share their level completion on social media",
     "en_US": "Share your progress!",
     "bn_BD": "তোমার অগ্রগতি শেয়ার করো!",
@@ -2497,6 +2528,7 @@ exports.strings = {
     "id_ID": "Bagikan progresmu!"
   },
   "share-progress-twitter": {
+    "pl": "X (Twitter)",
     "__desc__": "Button label to share level completion on Twitter / X",
     "en_US": "X (Twitter)",
     "bn_BD": "X (Twitter)",
@@ -2513,6 +2545,7 @@ exports.strings = {
     "id_ID": "X (Twitter)"
   },
   "share-progress-linkedin": {
+    "pl": "LinkedIn",
     "__desc__": "Button label to share level completion on LinkedIn",
     "en_US": "LinkedIn",
     "bn_BD": "LinkedIn",
@@ -2529,6 +2562,7 @@ exports.strings = {
     "id_ID": "LinkedIn"
   },
   "share-progress-facebook": {
+    "pl": "Facebook",
     "__desc__": "Button label to share level completion on Facebook",
     "en_US": "Facebook",
     "bn_BD": "Facebook",
@@ -2641,6 +2675,7 @@ exports.strings = {
     "id_ID": "Kamu sedang tidak berada di dalam level! Kamu berada di sandbox, mulai level dengan \"levels\""
   },
   "level-load-failed": {
+    "pl": "Nie udało się wczytać poziomu \"{id}\". Sprawdź połączenie i spróbuj ponownie.",
     "__desc__": "When a level's definition could not be loaded (e.g. a network failure)",
     "en_US": "Could not load level \"{id}\". Check your connection and try again.",
     "hi_IN": "Level \"{id}\" load नहीं हो पाया। अपना connection check करें और फिर से कोशिश करें।",
@@ -2654,6 +2689,7 @@ exports.strings = {
     "ko": "레벨 \"{id}\"을(를) 불러오지 못했습니다. 인터넷 연결을 확인하고 다시 시도하세요.",
   },
   "level-loading": {
+    "pl": "Wczytywanie poziomu \"{id}\"…",
     "__desc__": "Shown in the level picker while a selected level is loading",
     "en_US": "Loading level \"{id}\"\u2026",
     "hi_IN": "Level \"{id}\" load हो रहा है…",
@@ -2987,6 +3023,7 @@ exports.strings = {
     "id_ID": "Masukkan nama untuk level ini"
   },
   "no-solution-defined": {
+    "pl": "Dla tego poziomu nie ma rozwiązania do wyświetlenia!",
     "__desc__": "Shown when the user runs `show solution` but the current level has no solution defined to place in the command box",
     "en_US": "This level doesn't have a solution to show!",
     "bn_BD": "এই লেভেলের দেখানোর মতো কোনো সমাধান নেই!",
@@ -3647,6 +3684,7 @@ exports.strings = {
     "id_ID": " Level "
   },
   "close-window": {
+    "pl": "Zamknij okno",
     "__desc__": "Tooltip for the red control that closes a window.",
     "en_US": "Close window",
     "bn_BD": "উইন্ডো বন্ধ করো",
@@ -3666,6 +3704,7 @@ exports.strings = {
     "id_ID": "Tutup jendela"
   },
   "helper-bar-back": {
+    "pl": "Powrót",
     "__desc__": "Back label in the bottom helper bar sub-menus.",
     "en_US": "Back",
     "bn_BD": "পেছনে",
@@ -3908,6 +3947,7 @@ exports.strings = {
     "id_ID": "Interactive Rebase"
   },
   "main-helper-bar-commands": {
+    "pl": "Pokaż polecenia",
     "__desc__": "Tooltip for the button that shows the list of commands",
     "en_US": "Show commands",
     "bn_BD": "কমান্ডসমূহ দেখাও",
@@ -3923,6 +3963,7 @@ exports.strings = {
     "ko": "명령어 보기",
   },
   "main-helper-bar-languages": {
+    "pl": "Pokaż dostępne języki",
     "__desc__": "Tooltip for the button that shows the available languages",
     "en_US": "Show available languages",
     "bn_BD": "উপলব্ধ ভাষাগুলো দেখাও",
@@ -3938,6 +3979,7 @@ exports.strings = {
     "ko": "사용 가능한 언어 보기",
   },
   "main-helper-bar-threads": {
+    "pl": "Obserwuj mnie na Threads",
     "__desc__": "Tooltip for the link to the author's Threads profile",
     "en_US": "Follow me on Threads",
     "bn_BD": "Threads-এ আমাকে ফলো করো",
@@ -3953,6 +3995,7 @@ exports.strings = {
     "ko": "Threads에서 팔로우하기",
   },
   "command-helper-bar-export-progress": {
+    "pl": "Eksportuj postępy",
     "__desc__": "Export progress command label in the bottom command helper bar.",
     "fr_FR": "Exporter la progression",
     "en_US": "Export progress",
@@ -3966,6 +4009,7 @@ exports.strings = {
     "ko": "진행 상황 내보내기",
   },
   "command-helper-bar-import-progress": {
+    "pl": "Importuj postępy",
     "__desc__": "Import progress command label in the bottom command helper bar.",
     "fr_FR": "Importer la progression",
     "en_US": "Import progress",
@@ -3979,6 +4023,7 @@ exports.strings = {
     "ko": "진행 상황 가져오기",
   },
   "progress-export-copied": {
+    "pl": "Postępy skopiowano do schowka! Wklej je w bezpiecznym miejscu, aby zachować kopię. Aby je później przywrócić, wpisz `load` i wklej zapisany tekst.",
     "__desc__": "Shown in the terminal after the user exports their progress to the clipboard",
     "en_US": "Progress copied to clipboard! Paste it somewhere safe to back it up. To restore later, run `load` and paste it in.",
     "hi_IN": "Progress clipboard पर copy हो गई! Backup के लिए इसे कहीं सुरक्षित जगह paste कर लें। बाद में restore करने के लिए `load` चलाएँ और इसे paste करें।",
@@ -3992,6 +4037,7 @@ exports.strings = {
     "ko": "진행 상황을 클립보드에 복사했습니다! 백업할 수 있도록 안전한 곳에 붙여 넣어 두세요. 나중에 복원하려면 `load`를 실행하고 붙여 넣으면 됩니다.",
   },
   "progress-import-prompt": {
+    "pl": "Wklej poniżej tekst z zapisanymi postępami!",
     "__desc__": "Prompt shown above the text input when importing saved progress",
     "en_US": "Paste your saved progress text below!",
     "hi_IN": "अपनी save की हुई progress का text नीचे paste करें!",
@@ -4005,6 +4051,7 @@ exports.strings = {
     "ko": "저장해 둔 진행 상황 텍스트를 아래에 붙여 넣으세요!",
   },
   "progress-import-success": {
+    "pl": "Postępy zostały zaimportowane!",
     "__desc__": "Shown in the terminal after progress is successfully imported",
     "en_US": "Progress imported successfully!",
     "hi_IN": "Progress सफलतापूर्वक import हो गई!",
@@ -4018,6 +4065,7 @@ exports.strings = {
     "ko": "진행 상황을 가져왔습니다!",
   },
   "progress-import-error": {
+    "pl": "Nie udało się zaimportować postępów: {error}",
     "__desc__": "Shown in the terminal when importing progress fails",
     "en_US": "Could not import progress: {error}",
     "hi_IN": "Progress import नहीं हो पाई: {error}",
@@ -4031,6 +4079,7 @@ exports.strings = {
     "ko": "진행 상황을 가져오지 못했습니다: {error}",
   },
   "progress-export-copy-failed": {
+    "pl": "Nie udało się skopiować postępów do schowka: {error}",
     "__desc__": "Shown in the terminal when the progress could not be copied to the clipboard",
     "en_US": "Could not copy progress to the clipboard: {error}",
     "hi_IN": "Progress clipboard पर copy नहीं हो पाई: {error}",
@@ -4044,6 +4093,7 @@ exports.strings = {
     "ko": "진행 상황을 클립보드에 복사하지 못했습니다: {error}",
   },
   "git-error-bad-numeric-argument": {
+    "pl": "Nieprawidłowy parametr liczbowy: {arg}",
     "__desc__": "Error when a command argument that should be a number is not",
     "en_US": "Bad numeric argument: {arg}",
     "bn_BD": "ভুল সংখ্যাসূচক আর্গুমেন্ট: {arg}",
@@ -4059,6 +4109,7 @@ exports.strings = {
     "ko": "잘못된 숫자 인자입니다: {arg}",
   },
   "reset-solved-confirm": {
+    "pl": "Polecenie `reset solved` oznaczy wszystkie poziomy jako nierozwiązane. Ponieważ usuwa ono zapisane postępy, dodaj parametr --confirm, aby je wykonać.",
     "__desc__": "Warning shown when \"reset solved\" is run without --confirm",
     "en_US": "Reset solved will mark each level as not yet solved; because this is a destructive command, please pass in --confirm to execute",
     "bn_BD": "Reset solved প্রতিটি লেভেলকে এখনো সমাধান-না-হওয়া হিসেবে চিহ্নিত করবে; এটি একটি ধ্বংসাত্মক কমান্ড হওয়ায় চালাতে দয়া করে --confirm দাও",
@@ -4074,6 +4125,7 @@ exports.strings = {
     "ko": "reset solved는 모든 레벨을 아직 해결하지 않은 상태로 되돌립니다. 되돌릴 수 없는 명령이므로 실행하려면 --confirm을 함께 입력하세요.",
   },
   "sandbox-error-something-went-wrong": {
+    "pl": "Coś poszło nie tak: {error}",
     "__desc__": "Generic error when opening a level fails, {error} is the exception text",
     "en_US": "Something went wrong {error}",
     "bn_BD": "কিছু একটা ভুল হয়েছে {error}",
@@ -4089,6 +4141,7 @@ exports.strings = {
     "ko": "문제가 발생했습니다 {error}",
   },
   "sandbox-alias-set": {
+    "pl": "Ustawiono alias \"{alias}\" na \"{expansion}\"",
     "__desc__": "Confirmation that a command alias was created",
     "en_US": "Set alias \"{alias}\" to \"{expansion}\"",
     "bn_BD": "alias \"{alias}\" কে \"{expansion}\" হিসেবে সেট করা হয়েছে",
@@ -4104,6 +4157,7 @@ exports.strings = {
     "ko": "\"{alias}\" 별칭을 \"{expansion}\"(으)로 설정했습니다",
   },
   "sandbox-alias-removed": {
+    "pl": "Usunięto alias \"{alias}\"",
     "__desc__": "Confirmation that a command alias was removed",
     "en_US": "Removed alias \"{alias}\"",
     "bn_BD": "alias \"{alias}\" সরানো হয়েছে",
@@ -4119,6 +4173,7 @@ exports.strings = {
     "ko": "\"{alias}\" 별칭을 삭제했습니다",
   },
   "sandbox-rollup-done": {
+    "pl": "Polecenia zostały połączone!",
     "__desc__": "Confirmation that previous commands were combined into one",
     "en_US": "Commands combined!",
     "bn_BD": "কমান্ডগুলো একত্র করা হয়েছে!",
@@ -4134,6 +4189,7 @@ exports.strings = {
     "ko": "명령어를 하나로 합쳤습니다!",
   },
   "git-error-fetch-checked-out": {
+    "pl": "nie można wykonać `fetch` do {ref}, gdy aktualnie pracujesz na {ref}",
     "__desc__": "Error when fetching into the branch that is currently checked out",
     "en_US": "cannot fetch to {ref} when checked out on {ref}",
     "bn_BD": "{ref} checked out থাকা অবস্থায় {ref}-এ fetch করা যায় না",
@@ -4149,6 +4205,7 @@ exports.strings = {
     "ko": "{ref}에 체크아웃된 상태에서는 {ref}(으)로 fetch할 수 없습니다",
   },
   "git-error-not-a-branch": {
+    "pl": "{ref} nie jest gałęzią",
     "__desc__": "Error when a ref that must be a branch is not one",
     "en_US": "{ref} is not a branch",
     "bn_BD": "{ref} কোনো branch নয়",
@@ -4164,6 +4221,7 @@ exports.strings = {
     "ko": "{ref}은(는) 브랜치가 아닙니다",
   },
   "git-error-not-a-remote-branch": {
+    "pl": "{ref} nie jest zdalną gałęzią",
     "__desc__": "Error when a ref that must be a remote branch is not one",
     "en_US": "{ref} is not a remote branch",
     "bn_BD": "{ref} কোনো remote branch নয়",
@@ -4179,6 +4237,7 @@ exports.strings = {
     "ko": "{ref}은(는) 원격 브랜치가 아닙니다",
   },
   "git-error-not-a-remote": {
+    "pl": "{remote} nie jest zdalnym repozytorium w Twoim repozytorium! Spróbuj dodać origin do tego parametru",
     "__desc__": "Error when the named remote does not exist in the repository",
     "en_US": "{remote} is not a remote in your repository! try adding origin to that argument",
     "bn_BD": "{remote} তোমার repository-র কোনো remote নয়! ওই আর্গুমেন্টে origin যোগ করে দেখো",
@@ -4194,6 +4253,7 @@ exports.strings = {
     "ko": "{remote}은(는) 저장소에 있는 원격이 아닙니다! 인자에 origin을 붙여 보세요",
   },
   "git-error-branch-bang": {
+    "pl": "{branch} nie jest gałęzią!",
     "__desc__": "Error when the named branch does not exist",
     "en_US": "{branch} is not a branch!",
     "bn_BD": "{branch} কোনো branch নয়!",
@@ -4209,6 +4269,7 @@ exports.strings = {
     "ko": "{branch}은(는) 브랜치가 아닙니다!",
   },
   "git-error-not-remote-tracking": {
+    "pl": "Gałąź {branch} nie śledzi żadnej zdalnej gałęzi! Nie wiem, gdzie wykonać `push`",
     "__desc__": "Error when pushing a branch that tracks no remote branch",
     "en_US": "{branch} is not a remote tracking branch! I don't know where to push",
     "bn_BD": "{branch} কোনো remote tracking branch নয়! কোথায় push করব জানি না",
@@ -4224,6 +4285,7 @@ exports.strings = {
     "ko": "{branch}은(는) 원격 추적 브랜치가 아닙니다! 어디로 푸시해야 할지 모르겠습니다",
   },
   "git-error-pull-detached": {
+    "pl": "Nie można wykonać `git pull` w trybie odłączonego HEAD bez wskazania zdalnej gałęzi!",
     "__desc__": "Error when pulling in detached HEAD without naming a remote branch",
     "en_US": "Git pull can not be executed in detached HEAD mode if no remote branch specified!",
     "bn_BD": "কোনো remote branch নির্দিষ্ট না করলে detached HEAD মোডে git pull চালানো যায় না!",
@@ -4239,6 +4301,7 @@ exports.strings = {
     "ko": "원격 브랜치를 지정하지 않으면 분리된 HEAD 상태에서 git pull을 실행할 수 없습니다!",
   },
   "git-error-head-not-branch": {
+    "pl": "fatal: HEAD nie wskazuje na gałąź",
     "__desc__": "Error when HEAD is detached but a branch is required",
     "en_US": "fatal: HEAD does not point to a branch",
     "bn_BD": "fatal: HEAD কোনো branch-এর দিকে নির্দেশ করছে না",
@@ -4254,6 +4317,7 @@ exports.strings = {
     "ko": "fatal: HEAD가 브랜치를 가리키고 있지 않습니다",
   },
   "git-error-delete-no-refs": {
+    "pl": "Opcja --delete wymaga podania odnośników",
     "__desc__": "Error when push --delete is given no refs",
     "en_US": "--delete doesn't make sense without any refs",
     "bn_BD": "কোনো ref ছাড়া --delete অর্থহীন",
@@ -4269,6 +4333,7 @@ exports.strings = {
     "ko": "참조 없이 --delete를 쓰는 것은 의미가 없습니다",
   },
   "git-error-delete-plain-refs": {
+    "pl": "Opcja --delete przyjmuje tylko same nazwy docelowych odnośników",
     "__desc__": "Error when push --delete is given a source:destination refspec",
     "en_US": "--delete only accepts plain target ref names",
     "bn_BD": "--delete শুধু সাধারণ লক্ষ্য ref-এর নাম গ্রহণ করে",
@@ -4284,6 +4349,7 @@ exports.strings = {
     "ko": "--delete에는 대상 참조 이름만 쓸 수 있습니다",
   },
   "git-error-delete-nonexistent": {
+    "pl": "nie można usunąć gałęzi {branch}, ponieważ nie istnieje",
     "__desc__": "Error when deleting a branch that does not exist",
     "en_US": "cannot delete branch {branch} which doesn't exist",
     "bn_BD": "যে branch {branch} নেই তা মোছা যায় না",
@@ -4299,6 +4365,7 @@ exports.strings = {
     "ko": "존재하지 않는 브랜치 {branch}은(는) 삭제할 수 없습니다",
   },
   "git-error-describe-no-tags": {
+    "pl": "fatal: Nie znaleziono tagów, nie można niczego opisać.",
     "__desc__": "Error from git describe when the repository has no tags",
     "en_US": "fatal: No tags found, cannot describe anything.",
     "bn_BD": "fatal: কোনো tag পাওয়া যায়নি, বর্ণনা করার মতো কিছু নেই।",
@@ -4314,6 +4381,7 @@ exports.strings = {
     "ko": "fatal: 태그를 찾을 수 없어 describe할 대상이 없습니다.",
   },
   "git-error-no-tag-to-remove": {
+    "pl": "Nie znaleziono tagu, nie ma nic do usunięcia",
     "__desc__": "Error when removing a tag that does not exist",
     "en_US": "No tag found, nothing to remove",
     "bn_BD": "কোনো tag পাওয়া যায়নি, সরানোর মতো কিছু নেই",
@@ -4329,6 +4397,7 @@ exports.strings = {
     "ko": "태그가 없어 삭제할 것이 없습니다",
   },
   "git-error-nothing-to-clone": {
+    "pl": "Brak repozytorium do sklonowania!",
     "__desc__": "Error when cloning with no remote available",
     "en_US": "Nothing to clone from!",
     "bn_BD": "clone করার মতো কিছু নেই!",
@@ -4344,6 +4413,7 @@ exports.strings = {
     "ko": "복제할 대상이 없습니다!",
   },
   "git-warning-tracking": {
+    "pl": "lokalna gałąź \"{localBranch}\" została ustawiona tak, aby śledzić zdalną gałąź \"{remoteBranch}\"",
     "__desc__": "Warning shown when a local branch starts tracking a remote branch",
     "en_US": "local branch \"{localBranch}\" set to track remote branch \"{remoteBranch}\"",
     "bn_BD": "local branch \"{localBranch}\" কে remote branch \"{remoteBranch}\" track করতে সেট করা হয়েছে",
@@ -4359,6 +4429,7 @@ exports.strings = {
     "ko": "로컬 브랜치 \"{localBranch}\"이(가) 원격 브랜치 \"{remoteBranch}\"을(를) 추적하도록 설정되었습니다",
   },
   "git-error-push-tag-source": {
+    "pl": "Tagi nie mogą być używane jako źródła dla polecenia `push`",
     "__desc__": "Error when pushing a tag as the source of a refspec",
     "en_US": "Tags are not allowed as sources for pushing",
     "bn_BD": "push-এর সোর্স হিসেবে tag অনুমোদিত নয়",
@@ -4374,6 +4445,7 @@ exports.strings = {
     "ko": "태그는 push의 소스로 쓸 수 없습니다",
   },
   "git-error-delete-main-remote": {
+    "pl": "Nie możesz usunąć gałęzi main w zdalnym repozytorium!",
     "__desc__": "Error when deleting the main branch on the remote",
     "en_US": "You cannot delete main branch on remote!",
     "bn_BD": "তুমি remote-এর main branch মুছতে পারবে না!",
@@ -4389,6 +4461,7 @@ exports.strings = {
     "ko": "원격의 main 브랜치는 삭제할 수 없습니다!",
   },
   "git-error-commits-not-in-set": {
+    "pl": "Te commity nie istnieją w zbiorze!",
     "__desc__": "Error when named commits are not part of the given set",
     "en_US": "Hey those commits don't exist in the set!",
     "bn_BD": "আরে, ওই commit-গুলো সেটে নেই!",
@@ -4404,6 +4477,7 @@ exports.strings = {
     "ko": "저기요, 그 커밋들은 목록에 없습니다!",
   },
   "git-error-no-tags-upstream": {
+    "pl": "Fatal: nie znaleziono tagów w zdalnym repozytorium",
     "__desc__": "Error when fetching tags but the remote has none",
     "en_US": "Fatal: no tags found upstream",
     "bn_BD": "Fatal: upstream-এ কোনো tag পাওয়া যায়নি",
@@ -4419,6 +4493,7 @@ exports.strings = {
     "ko": "Fatal: 업스트림에서 태그를 찾을 수 없습니다",
   },
   "git-error-branch-rename-not-branch": {
+    "pl": "fatal: to nie jest gałąź: {branch}",
     "__desc__": "Error when renaming something that is not a branch",
     "en_US": "fatal: not a branch: {branch}",
     "bn_BD": "fatal: branch নয়: {branch}",
@@ -4434,6 +4509,7 @@ exports.strings = {
     "ko": "fatal: 브랜치가 아닙니다: {branch}",
   },
   "git-error-branch-rename-exists": {
+    "pl": "fatal: Gałąź o nazwie '{branch}' już istnieje.",
     "__desc__": "Error when renaming a branch to a name already taken",
     "en_US": "fatal: A branch named '{branch}' already exists.",
     "bn_BD": "fatal: '{branch}' নামে একটি branch ইতিমধ্যেই আছে।",
@@ -4449,6 +4525,7 @@ exports.strings = {
     "ko": "fatal: '{branch}'(이)라는 브랜치가 이미 있습니다.",
   },
   "hg-error-m-d-incompatible": {
+    "pl": "Opcje -m i -d są niezgodne",
     "__desc__": "Error when hg is given both -m and -d",
     "en_US": "-m and -d are incompatible",
     "bn_BD": "-m এবং -d সামঞ্জস্যপূর্ণ নয়",
@@ -4464,6 +4541,7 @@ exports.strings = {
     "ko": "-m과 -d는 함께 쓸 수 없습니다",
   },
   "hg-error-r-d-incompatible": {
+    "pl": "Opcja -r jest niezgodna z -d",
     "__desc__": "Error when hg is given both -r and -d",
     "en_US": "-r is incompatible with -d",
     "bn_BD": "-r এর সঙ্গে -d সামঞ্জস্যপূর্ণ নয়",
@@ -4479,6 +4557,7 @@ exports.strings = {
     "ko": "-r은 -d와 함께 쓸 수 없습니다",
   },
   "hg-error-r-m-incompatible": {
+    "pl": "Opcja -r jest niezgodna z -m",
     "__desc__": "Error when hg is given both -r and -m",
     "en_US": "-r is incompatible with -m",
     "bn_BD": "-r এর সঙ্গে -m সামঞ্জস্যপূর্ণ নয়",
@@ -4494,6 +4573,7 @@ exports.strings = {
     "ko": "-r은 -m과 함께 쓸 수 없습니다",
   },
   "sandbox-tree-link": {
+    "pl": "Oto link do aktualnego stanu drzewa: ",
     "__desc__": "Preamble for the shareable link to the current tree state",
     "en_US": "Here is a link to the current state of the tree: ",
     "bn_BD": "tree-র বর্তমান অবস্থার লিংক এখানে: ",
@@ -4509,6 +4589,7 @@ exports.strings = {
     "ko": "현재 트리 상태로 연결되는 링크입니다: ",
   },
   "sandbox-instructions-disabled": {
+    "pl": "Instrukcje poziomu zostały wyłączone",
     "__desc__": "Message shown when level instructions have been turned off",
     "en_US": "Level instructions disabled",
     "bn_BD": "লেভেলের নির্দেশনা নিষ্ক্রিয় করা হয়েছে",
@@ -4524,6 +4605,7 @@ exports.strings = {
     "ko": "레벨 안내를 껐습니다",
   },
   "sandbox-no-documentation": {
+    "pl": "Nie znaleziono dokumentacji dla \"{target}\". Wpisz `show commands`, aby wyświetlić wszystkie dostępne polecenia",
     "__desc__": "Error when `show` is asked about an unknown command",
     "en_US": "No documentation found for \"{target}\"; run `show commands` to see all available commands",
     "bn_BD": "\"{target}\"-এর কোনো ডকুমেন্টেশন পাওয়া যায়নি; সব উপলব্ধ কমান্ড দেখতে `show commands` চালাও",
@@ -4539,6 +4621,7 @@ exports.strings = {
     "ko": "\"{target}\"에 대한 설명을 찾을 수 없습니다. `show commands`를 실행하면 사용 가능한 모든 명령어를 볼 수 있습니다",
   },
   "check-this-out": {
+    "pl": "Zobacz to...",
     "__desc__": "Title of the modal shown when importing a level, importing progress or sharing a level",
     "en_US": "Check this out...",
     "hi_IN": "इसे देखिए...",
@@ -4551,6 +4634,7 @@ exports.strings = {
     "ko": "이것 좀 보세요...",
   },
   "command-description-commit": {
+    "pl": "Zapisz zmiany w repozytorium",
     "__desc__": "Description shown in the help dialog for the git commit command",
     "en_US": "Record changes to the repository",
     "hi_IN": "Repository में changes record करें",
@@ -4563,6 +4647,7 @@ exports.strings = {
     "ko": "저장소에 변경 사항 기록",
   },
   "command-description-cherrypick": {
+    "pl": "Zastosuj zmiany z istniejących commitów",
     "__desc__": "Description shown in the help dialog for the git cherrypick command",
     "en_US": "Apply changes from existing commits",
     "hi_IN": "मौजूदा commits के changes apply करें",
@@ -4575,6 +4660,7 @@ exports.strings = {
     "ko": "기존 커밋의 변경 사항 적용",
   },
   "command-description-gc": {
+    "pl": "Usuń zbędne pliki i zoptymalizuj repozytorium",
     "__desc__": "Description shown in the help dialog for the git gc command",
     "en_US": "Cleanup unnecessary files and optimize the repository",
     "hi_IN": "बेकार files साफ़ करें और repository को optimize करें",
@@ -4587,6 +4673,7 @@ exports.strings = {
     "ko": "불필요한 파일 정리 및 저장소 최적화",
   },
   "command-description-pull": {
+    "pl": "Pobierz zmiany z innego repozytorium lub gałęzi i zintegruj je",
     "__desc__": "Description shown in the help dialog for the git pull command",
     "en_US": "Fetch from and integrate with another repository or branch",
     "hi_IN": "दूसरी repository या branch से fetch करके उसे integrate करें",
@@ -4599,6 +4686,7 @@ exports.strings = {
     "ko": "다른 저장소나 브랜치에서 가져와 통합",
   },
   "command-description-clone": {
+    "pl": "Sklonuj repozytorium do nowego katalogu",
     "__desc__": "Description shown in the help dialog for the git clone command",
     "en_US": "Clone a repository into a new directory",
     "hi_IN": "किसी repository को नई directory में clone करें",
@@ -4611,6 +4699,7 @@ exports.strings = {
     "ko": "저장소를 새 디렉토리에 복제",
   },
   "command-description-fakeCreateRemote": {
+    "pl": "Utwórz symulowane zdalne repozytorium na podstawie bieżącego lokalnego repozytorium",
     "__desc__": "Description shown in the help dialog for the git fakeCreateRemote command",
     "en_US": "Create a fake remote repository from the current local repository",
     "hi_IN": "मौजूदा local repository से एक नकली remote repository बनाएँ",
@@ -4623,6 +4712,7 @@ exports.strings = {
     "ko": "현재 로컬 저장소로 가짜 원격 저장소 만들기",
   },
   "command-description-remote": {
+    "pl": "Zarządzaj śledzonymi repozytoriami",
     "__desc__": "Description shown in the help dialog for the git remote command",
     "en_US": "Manage set of tracked repositories",
     "hi_IN": "Track की जा रही repositories को manage करें",
@@ -4635,6 +4725,7 @@ exports.strings = {
     "ko": "추적하는 저장소 목록 관리",
   },
   "command-description-fetch": {
+    "pl": "Pobierz obiekty i odnośniki z innego repozytorium",
     "__desc__": "Description shown in the help dialog for the git fetch command",
     "en_US": "Download objects and refs from another repository",
     "hi_IN": "दूसरी repository से objects और refs download करें",
@@ -4647,6 +4738,7 @@ exports.strings = {
     "ko": "다른 저장소에서 오브젝트와 참조 내려받기",
   },
   "command-description-branch": {
+    "pl": "Wyświetl, utwórz lub usuń gałęzie",
     "__desc__": "Description shown in the help dialog for the git branch command",
     "en_US": "List, create, or delete branches",
     "hi_IN": "Branches की list देखें, बनाएँ या delete करें",
@@ -4659,6 +4751,7 @@ exports.strings = {
     "ko": "브랜치 목록 보기, 만들기, 삭제하기",
   },
   "command-description-add": {
+    "pl": "Dodaj zawartość plików do indeksu",
     "__desc__": "Description shown in the help dialog for the git add command",
     "en_US": "Add file contents to the staging area",
     "hi_IN": "File के contents को staging area में add करें",
@@ -4671,6 +4764,7 @@ exports.strings = {
     "ko": "파일 내용을 스테이징 영역에 추가",
   },
   "command-description-restore": {
+    "pl": "Przywróć pliki drzewa roboczego",
     "__desc__": "Description shown in the help dialog for the git restore command",
     "en_US": "Restore working tree files",
     "hi_IN": "Working tree की files को restore करें",
@@ -4683,6 +4777,7 @@ exports.strings = {
     "ko": "작업 트리 파일 복원",
   },
   "command-description-reset": {
+    "pl": "Przywróć bieżący HEAD do wskazanego stanu",
     "__desc__": "Description shown in the help dialog for the git reset command",
     "en_US": "Reset current HEAD to a specified state",
     "hi_IN": "मौजूदा HEAD को किसी तय state पर reset करें",
@@ -4695,6 +4790,7 @@ exports.strings = {
     "ko": "현재 HEAD를 지정한 상태로 재설정",
   },
   "command-description-revert": {
+    "pl": "Cofnij zmiany z istniejących commitów",
     "__desc__": "Description shown in the help dialog for the git revert command",
     "en_US": "Revert some existing commits",
     "hi_IN": "कुछ मौजूदा commits को revert करें",
@@ -4707,6 +4803,7 @@ exports.strings = {
     "ko": "기존 커밋 되돌리기",
   },
   "command-description-merge": {
+    "pl": "Połącz dwie lub więcej historii zmian",
     "__desc__": "Description shown in the help dialog for the git merge command",
     "en_US": "Join two or more development histories together",
     "hi_IN": "दो या ज़्यादा development histories को एक साथ जोड़ें",
@@ -4719,6 +4816,7 @@ exports.strings = {
     "ko": "두 개 이상의 개발 기록을 하나로 합치기",
   },
   "command-description-revlist": {
+    "pl": "Wyświetl commity osiągalne ze wskazanych commitów",
     "__desc__": "Description shown in the help dialog for the git revlist command",
     "en_US": "List commits reachable from specified commit(s)",
     "hi_IN": "दिए गए commit(s) से पहुँचे जा सकने वाले commits की list दिखाएँ",
@@ -4731,6 +4829,7 @@ exports.strings = {
     "ko": "지정한 커밋에서 도달할 수 있는 커밋 목록 보기",
   },
   "command-description-log": {
+    "pl": "Pokaż historię commitów",
     "__desc__": "Description shown in the help dialog for the git log command",
     "en_US": "Show commit logs",
     "hi_IN": "Commit logs दिखाएँ",
@@ -4743,6 +4842,7 @@ exports.strings = {
     "ko": "커밋 로그 보기",
   },
   "command-description-show": {
+    "pl": "Pokaż różne typy obiektów",
     "__desc__": "Description shown in the help dialog for the git show command",
     "en_US": "Show various types of objects",
     "hi_IN": "अलग-अलग तरह के objects दिखाएँ",
@@ -4755,6 +4855,7 @@ exports.strings = {
     "ko": "여러 종류의 오브젝트 보기",
   },
   "command-description-rebase": {
+    "pl": "Zastosuj ponownie commity na nowej podstawie",
     "__desc__": "Description shown in the help dialog for the git rebase command",
     "en_US": "Reapply commits on top of another base tip",
     "hi_IN": "Commits को किसी दूसरे base के ऊपर फिर से apply करें",
@@ -4767,6 +4868,7 @@ exports.strings = {
     "ko": "다른 기준 커밋 위에 커밋 다시 적용",
   },
   "command-description-status": {
+    "pl": "Pokaż stan drzewa roboczego",
     "__desc__": "Description shown in the help dialog for the git status command",
     "en_US": "Show the working tree status",
     "hi_IN": "Working tree की status दिखाएँ",
@@ -4779,6 +4881,7 @@ exports.strings = {
     "ko": "작업 트리 상태 보기",
   },
   "command-description-checkout": {
+    "pl": "Przełącz gałęzie lub przywróć pliki drzewa roboczego",
     "__desc__": "Description shown in the help dialog for the git checkout command",
     "en_US": "Switch branches or restore working tree files",
     "hi_IN": "Branches बदलें या working tree की files restore करें",
@@ -4791,6 +4894,7 @@ exports.strings = {
     "ko": "브랜치 전환 또는 작업 트리 파일 복원",
   },
   "command-description-push": {
+    "pl": "Zaktualizuj zdalne odnośniki wraz z powiązanymi obiektami",
     "__desc__": "Description shown in the help dialog for the git push command",
     "en_US": "Update remote refs along with associated objects",
     "hi_IN": "Remote refs को उनसे जुड़े objects के साथ update करें",
@@ -4803,6 +4907,7 @@ exports.strings = {
     "ko": "원격 참조와 관련 오브젝트 업데이트",
   },
   "command-description-describe": {
+    "pl": "Nadaj obiektowi czytelną nazwę",
     "__desc__": "Description shown in the help dialog for the git describe command",
     "en_US": "Give an object a human readable name",
     "hi_IN": "किसी object को इंसानों के पढ़ने लायक नाम दें",
@@ -4815,6 +4920,7 @@ exports.strings = {
     "ko": "오브젝트에 사람이 읽기 쉬운 이름 붙이기",
   },
   "command-description-tag": {
+    "pl": "Utwórz, wyświetl lub usuń odnośniki tagów",
     "__desc__": "Description shown in the help dialog for the git tag command",
     "en_US": "Create, list, or delete tag references",
     "hi_IN": "Tag references बनाएँ, list करें या delete करें",
@@ -4827,6 +4933,7 @@ exports.strings = {
     "ko": "태그 참조 목록 보기, 만들기, 삭제하기",
   },
   "command-description-switch": {
+    "pl": "Przełącz gałęzie",
     "__desc__": "Description shown in the help dialog for the git switch command",
     "en_US": "Switch branches",
     "hi_IN": "Branches बदलें",
