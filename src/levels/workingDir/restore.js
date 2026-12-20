@@ -23,7 +23,8 @@ exports.level = {
     "es_ES": "Deshacer con git restore",
     "es_AR": "Deshacer con git restore",
     "ja": "git restoreで変更を元に戻す",
-    "id_ID": "Membatalkan dengan git restore"
+    "id_ID": "Membatalkan dengan git restore",
+    "pl": "Cofanie zmian za pomocą git restore"
   },
   "hint": {
     "en_US": "Unstage with `git restore --staged secret.env`, throw away the experiment with `git restore experiment.js`, then `git commit`.",
@@ -45,7 +46,8 @@ exports.level = {
     "es_ES": "Quita `secret.env` de staging con `git restore --staged secret.env`, descarta el experimento con `git restore experiment.js`, y luego haz `git commit`.",
     "es_AR": "Quitá `secret.env` de staging con `git restore --staged secret.env`, descartá el experimento con `git restore experiment.js`, y luego hacé `git commit`.",
     "ja": "`git restore --staged secret.env`でステージングを解除し、`git restore experiment.js`で試しに行った変更を破棄してから、`git commit`を実行してください。",
-    "id_ID": "Unstage dengan `git restore --staged secret.env`, buang eksperimen dengan `git restore experiment.js`, lalu `git commit`."
+    "id_ID": "Unstage dengan `git restore --staged secret.env`, buang eksperimen dengan `git restore experiment.js`, lalu `git commit`.",
+    "pl": "Wycofaj zmiany z indeksu za pomocą `git restore --staged secret.env`, odrzuć eksperyment poleceniem `git restore experiment.js`, a następnie wykonaj `git commit`."
   },
   "startDialog": {
     "en_US": {
@@ -1217,6 +1219,66 @@ exports.level = {
               "* Commit sisanya: `git commit`",
               "",
               "Dengan begitu terciptalah satu commit yang bersih, hanya berisi perubahan yang memang ingin kamu simpan."
+            ]
+          }
+        }
+      ]
+    },
+    "pl": {
+      "childViews": [
+        {
+          "type": "ModalAlert",
+          "options": {
+            "markdowns": [
+              "## Cofanie zmian za pomocą `git restore`",
+              "",
+              "Każdemu zdarza się czasem trochę namieszać. Przypadkiem dodasz plik do indeksu albo rozpoczniesz eksperyment, którego zmiany wolisz odrzucić. `git restore` to nowoczesne polecenie stworzone właśnie do cofania zmian w katalogu roboczym i indeksie.",
+              "",
+              "Możesz go użyć na dwa sposoby:",
+              "",
+              "* `git restore --staged <file>`: **wycofaj zmiany z indeksu** (nie będą już przygotowane do commitu, ale pozostaną w pliku roboczym)",
+              "* `git restore <file>`: **odrzuć zmiany robocze** w pliku, przywracając jego stan z indeksu (uwaga, odrzucone zmiany zostaną utracone!)",
+              "",
+              "*(Te polecenia zastępują starsze sposoby: `git reset HEAD <file>` i `git checkout -- <file>`. Działanie jest takie samo, ale nazwy znacznie czytelniejsze.)*"
+            ]
+          }
+        },
+        {
+          "type": "ModalAlert",
+          "options": {
+            "markdowns": [
+              "Oto obecny stan Twoich zmian:",
+              "",
+              "```",
+              "Zmiany przygotowane do commitu:",
+              "```",
+              "```",
+              "  modified:   app.js",
+              "```",
+              "```",
+              "  modified:   secret.env",
+              "```",
+              "",
+              "```",
+              "Zmiany nieprzygotowane do commitu:",
+              "  modified:   experiment.js",
+              "```",
+              "",
+              "Chcesz zapisać w commicie zmiany w `app.js`, ale `secret.env` przypadkiem trafił do indeksu za wcześnie — jego zmiany mają znaleźć się w osobnym, późniejszym commicie. Zostawmy je więc na później. Z kolei zmiany w `experiment.js` nie przyniosły oczekiwanego efektu, więc odrzućmy je w całości."
+            ]
+          }
+        },
+        {
+          "type": "ModalAlert",
+          "options": {
+            "markdowns": [
+              "Uporządkuj zmiany, a następnie utwórz commit:",
+              "",
+              "* Wycofaj zmiany w poufnym pliku z indeksu: `git restore --staged secret.env`",
+              "* Odrzuć eksperyment: `git restore experiment.js`",
+              "* Zapisz pozostałe przygotowane zmiany: `git commit`",
+              "",
+              "W ten sposób powstanie jeden uporządkowany commit, zawierający tylko te zmiany, które chcesz zachować."
             ]
           }
         }

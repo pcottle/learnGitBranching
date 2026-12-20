@@ -27,6 +27,7 @@ exports.level = {
     ko: "스테이징 영역 (Staging Area)",
     ja: "ステージングエリア",
     id_ID: "Staging Area",
+    pl: "Indeks (staging area)",
   },
   hint: {
     es_AR:
@@ -70,6 +71,8 @@ exports.level = {
     ja:
       "`git add <file>`でファイルをステージングし、`git commit`でコミットしてください。これを各ファイルに対して1回ずつ、計2回行ってください。",
     id_ID: "Stage satu file dengan `git add <file>`, lalu simpan snapshot-nya dengan `git commit`. Lakukan dua kali, satu kali untuk tiap file.",
+    pl:
+      "Dodaj plik do indeksu za pomocą `git add <file>`, a następnie zapisz jego stan poleceniem `git commit`. Zrób to dwa razy, po jednym razie dla każdego pliku.",
   },
   startDialog: {
     en_US: {
@@ -1203,6 +1206,63 @@ exports.level = {
               "* `git add styles.css`, lalu `git commit`",
               "",
               "Nama file di samping tiap commit target menunjukkan persis ke mana tiap perubahan harus masuk. Dua commit yang rapi dan level ini beres!"
+            ],
+          },
+        },
+      ],
+    },
+    pl: {
+      childViews: [
+        {
+          type: "ModalAlert",
+          options: {
+            markdowns: [
+              "## Indeks (staging area)",
+              "",
+              "Do tej pory pomijaliśmy szczegóły tego, co tak naprawdę oznacza *utworzenie* commitu. Być może wiesz już, że commity reprezentują zmiany w zbiorze plików, ale trzeba jeszcze wybrać, *które* zmiany trafią do *którego* commitu.",
+              "",
+              "Git nie dodaje automatycznie wszystkich zmienionych plików do każdego commitu — to mogłoby się źle skończyć! W historii mogłaby znaleźć się zmiana, której nie chcesz utrwalać, albo nawet poufna informacja, na przykład klucz API, który mógłby trafić na GitHub razem z historią commitów.",
+              "",
+              "Dlatego zanim zmiana w pliku stanie się częścią commitu, trzeba ją wybrać. Git ma do tego trzy obszary: **katalog roboczy** (w którym edytujesz pliki), **indeks, czyli staging area** (miejsce na zmiany przygotowane do następnego commitu) oraz **repozytorium** (w którym przechowywana jest historia zmian).",
+              "",
+              "Za pomocą `git add` wybierasz *dokładnie to*, co ma trafić do danego commitu. Dzięki temu commity pozostają uporządkowane i nie musisz zapisywać wszystkich zmian naraz.",
+              "",
+              "*(Na tych poziomach będziemy pokazywać, które pliki należą do poszczególnych commitów.)*",
+            ],
+          },
+        },
+        {
+          type: "ModalAlert",
+          options: {
+            markdowns: [
+              "W każdej chwili możesz użyć `git status`, aby sprawdzić aktualny stan. Teraz pokazuje on dwa pliki, które zmodyfikowałeś, ale nie dodałeś jeszcze do indeksu:",
+              "",
+              "```",
+              "Zmiany nieprzygotowane do commitu:",
+              "```",
+              "```",
+              "  modified:   app.js",
+              "```",
+              "```",
+              "  modified:   styles.css",
+              "```",
+              "",
+              "Dodaj pojedynczy plik do indeksu za pomocą `git add app.js` albo wszystkie zmiany naraz za pomocą `git add .`. Gdy plik znajdzie się w indeksie, polecenie `git commit` zapisze jego przygotowany stan w historii.",
+              "",
+              "Masz pliki, których nie chcesz umieszczać w commitach, na przykład poufne dane, logi lub pliki powstające podczas budowania aplikacji? Wpisz je do pliku `.gitignore`, a Git będzie je pomijał, o ile nie są już śledzone.",
+            ],
+          },
+        },
+        {
+          type: "ModalAlert",
+          options: {
+            markdowns: [
+              "Twoja kolej! Dodawaj zmiany do indeksu i zapisuj je w commitach **po jednym pliku naraz**, aby każdy commit obejmował tylko wybraną zmianę:",
+              "",
+              "* `git add app.js`, a następnie `git commit`",
+              "* `git add styles.css`, a następnie `git commit`",
+              "",
+              "Nazwy plików obok commitów w drzewie celu pokazują dokładnie, gdzie powinna trafić każda zmiana. Dwa uporządkowane commity i poziom ukończony!",
             ],
           },
         },
