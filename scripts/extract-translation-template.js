@@ -92,6 +92,13 @@ function extractLevel(filePath) {
     };
   }
 
+  if (level.goalCheckReason && typeof level.goalCheckReason === 'object') {
+    entry.goalCheckReason = {
+      en_US: level.goalCheckReason.en_US || '',
+      [targetLocale]: level.goalCheckReason[targetLocale] || '',
+    };
+  }
+
   if (level.startDialog && typeof level.startDialog === 'object') {
     entry.startDialog = {
       en_US: level.startDialog.en_US || null,
