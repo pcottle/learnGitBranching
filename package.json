@@ -32,7 +32,7 @@
     "@originjs/vite-plugin-commonjs": "^1.0.3",
     "eslint": "^10.17.0",
     "globals": "^17.15.0",
-    "jasmine": "^4.6.0",
+    "jasmine": "^7.1.0",
     "nyc": "^18.0.0",
     "prompt": "^1.2.2",
     "vite": "^8.4.2",
