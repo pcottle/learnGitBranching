@@ -2861,7 +2861,6 @@ GitEngine.prototype.describe = function(ref) {
 
   var pQueue = [startCommit];
   var foundTag;
-  var numAway = [];
   while (pQueue.length) {
     var popped = pQueue.pop();
     var thisID = popped.get('id');
@@ -2869,8 +2868,6 @@ GitEngine.prototype.describe = function(ref) {
       foundTag = tagMap[thisID];
       break;
     }
-    // ok keep going
-    numAway.push(popped.get('id'));
 
     var parents = popped.get('parents');
     if (parents && parents.length) {
@@ -2885,7 +2882,14 @@ GitEngine.prototype.describe = function(ref) {
     });
   }
 
-  if (numAway.length === 0) {
+  // like git, count the commits reachable from the start commit that are
+  // not reachable from the tag (aka `git rev-list <tag>..<ref>`)
+  var tagUpstream = Graph.getUpstreamSet(this, foundTag);
+  var numAway = Object.keys(Graph.getUpstreamSet(this, startCommit)).filter(function(id) {
+    return !tagUpstream[id];
+  }).length;
+
+  if (numAway === 0) {
     throw new CommandResult({
       msg: foundTag
     });
@@ -2893,7 +2897,7 @@ GitEngine.prototype.describe = function(ref) {
 
   // then join
   throw new CommandResult({
-    msg: foundTag + '-' + numAway.length + '-g' + startCommit.get('id')
+    msg: foundTag + '-' + numAway + '-g' + startCommit.get('id')
   });
 };
 

@@ -625,6 +625,32 @@ describe('Git', function() {
     });
   });
 
+  describe('Describe', function() {
+    it('counts the commits on top of the tag', function() {
+      return runCommand('git tag v1 C1; git commit; git commit; git describe', function(commandMsg) {
+        expect(commandMsg).toBe('v1-2-gC3');
+      });
+    });
+
+    it('prints only the tag when the commit is tagged', function() {
+      return runCommand('git tag v1; git describe', function(commandMsg) {
+        expect(commandMsg).toBe('v1');
+      });
+    });
+
+    it('counts a commit reachable through both parents of a merge once', function() {
+      return runCommand('git tag v1 C0; git checkout -b side C1; git commit; git checkout main; git commit; git merge side; git describe', function(commandMsg) {
+        expect(commandMsg).toBe('v1-4-gC4');
+      });
+    });
+
+    it('counts merged commits that are not reachable from the tag', function() {
+      return runCommand('git checkout -b side C1; git commit; git checkout main; git commit; git tag v1 C3; git merge side; git describe', function(commandMsg) {
+        expect(commandMsg).toBe('v1-2-gC4');
+      });
+    });
+  });
+
   describe ('Git rebase onto', function () {
     it('rebase onto with two arguments', function() {
       return expectTreeAsync(
