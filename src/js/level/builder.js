@@ -8,6 +8,7 @@ var Errors = require('../util/errors');
 var Visualization = require('../visuals/visualization').Visualization;
 var ParseWaterfall = require('../level/parseWaterfall').ParseWaterfall;
 var Level = require('../level').Level;
+var getBuilderHelpLines = require('../level/builderHelp').getBuilderHelpLines;
 var LocaleStore = require('../stores/LocaleStore');
 var LevelStore = require('../stores/LevelStore');
 
@@ -133,7 +134,7 @@ class LevelBuilder extends Level {
   startOffCommand() {
     Main.getEventBaton().trigger(
       'commandSubmitted',
-      'echo :D'
+      'builder steps'
     );
   }
 
@@ -178,6 +179,11 @@ class LevelBuilder extends Level {
       [/^help$|^\?$/, function() {
         throw new Errors.CommandResult({
           msg: intl.str('help-vague-builder')
+        });
+      }],
+      [/^builder steps$/, function() {
+        throw new Errors.CommandResult({
+          msg: getBuilderHelpLines().join('\n')
         });
       }]
     ];
