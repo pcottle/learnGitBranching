@@ -1616,6 +1616,14 @@ exports.strings = {
     "az": "Fayl əlavə etmək / staging anlayışı yoxdur, ona görə bu seçim və ya əmr etibarsızdır!",
     "id_ID": "Tidak ada konsep menambahkan / staging file di sini, jadi opsi atau perintah itu tidak valid!"
   },
+  "git-error-revert-merge": {
+    "__desc__": "When the user tries to revert a merge commit without saying which parent to keep",
+    "en_US": "Commit {commit} is a merge but no -m option was given. Use `git revert -m 1 {commit}` to go back to its first parent"
+  },
+  "git-error-revert-no-parent": {
+    "__desc__": "When the user passes a parent number to git revert -m that the commit does not have",
+    "en_US": "Commit {commit} does not have parent {parent}"
+  },
   "git-revert-msg": {
     "__desc__": "Message for reverting git command",
     "en_US": "Reverting {oldCommit}: {oldMsg}",

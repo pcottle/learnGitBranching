@@ -639,10 +639,49 @@ var commandConfig = {
   revert: {
     regex: /^git +revert($|\s)/,
     descriptionKey: 'command-description-revert',
+    options: [
+      { names: ['-m', '--mainline'], args: 1 }
+    ],
     execute: function(engine, command) {
+      var commandOptions = command.getOptionsMap();
       var generalArgs = command.getGeneralArgs();
 
       command.validateArgBounds(generalArgs, 1, Number.MAX_VALUE);
+
+      var mainline = null;
+      if (commandOptions['-m']) {
+        command.validateArgBounds(commandOptions['-m'], 1, 1, '-m');
+        mainline = commandOptions['-m'][0];
+        if (!/^[1-9]\d*$/.test(mainline)) {
+          throw new GitError({
+            msg: intl.str('git-error-options')
+          });
+        }
+      }
+
+      // check every commit before we revert any of them
+      generalArgs.forEach(function(arg) {
+        var commit = engine.getCommitFromRef(arg);
+        // the root commit has no parents at all
+        var numParents = (commit.get('parents') || []).length;
+        if (mainline === null && numParents > 1) {
+          throw new GitError({
+            msg: intl.str(
+              'git-error-revert-merge',
+              { commit: commit.get('id') }
+            )
+          });
+        }
+        if (mainline !== null && Number(mainline) > numParents) {
+          throw new GitError({
+            msg: intl.str(
+              'git-error-revert-no-parent',
+              { commit: commit.get('id'), parent: mainline }
+            )
+          });
+        }
+      });
+
       engine.revert(generalArgs);
     }
   },
