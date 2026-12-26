@@ -48,7 +48,8 @@ var sandboxCommandDescriptions = {
   'objective': 'Show the objective of the current level',
   'start dialog': 'Replay the intro dialog of the current level',
   'help level': 'Show help for the current level',
-  'help builder': 'Show help for the level builder'
+  'help builder': 'Show help for the level builder',
+  'builder steps': 'List the level builder steps in the command history (level builder only)'
 };
 
 // Keep the certificate command as a local preview affordance without making
