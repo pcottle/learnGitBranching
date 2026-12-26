@@ -12,6 +12,7 @@ exports.strings = {
     "zh_TW": "榮譽證書",
     "id_ID": "Sertifikat Penyelesaian",
     "ko": "수료증",
+    "vi": "Chứng nhận hoàn thành",
   },
   "certificate-headline": {
     "pl": "Ukończono wszystkie poziomy!",
@@ -26,6 +27,7 @@ exports.strings = {
     "zh_TW": "你完成了所有關卡！",
     "id_ID": "Kamu berhasil menyelesaikan semua level!",
     "ko": "모든 레벨을 끝까지 해냈습니다!",
+    "vi": "Bạn đã vượt qua tất cả các cấp độ!",
   },
   "certificate-subhead": {
     "pl": "Wszystkie {levels} poziomów! Wpisz swoje imię i nazwisko i zachowaj certyfikat.",
@@ -40,6 +42,7 @@ exports.strings = {
     "zh_TW": "整整 {levels} 個關卡。簽下你的名字，收下它吧。",
     "id_ID": "Semua {levels} level tuntas! Tulis namamu di sini dan simpan sertifikatnya.",
     "ko": "{levels}개 레벨을 모두 마쳤어요. 이름을 적고 수료증을 간직하세요.",
+    "vi": "Đủ cả {levels} cấp độ. Hãy ghi tên bạn lên chứng nhận và mang về nhé.",
   },
   "certificate-name-label": {
     "pl": "Twoje imię i nazwisko",
@@ -54,6 +57,7 @@ exports.strings = {
     "zh_TW": "簽名",
     "id_ID": "Namamu",
     "ko": "이름",
+    "vi": "Tên của bạn",
   },
   "certificate-name-placeholder": {
     "pl": "Wpisz tutaj swoje imię i nazwisko",
@@ -68,6 +72,7 @@ exports.strings = {
     "zh_TW": "在此輸入你的名字",
     "id_ID": "Ketik namamu di sini",
     "ko": "여기에 이름을 입력하세요",
+    "vi": "Nhập tên của bạn vào đây",
   },
   "certificate-copy": {
     "pl": "Skopiuj obraz",
@@ -82,6 +87,7 @@ exports.strings = {
     "zh_TW": "複製圖片",
     "id_ID": "Salin gambar",
     "ko": "이미지 복사",
+    "vi": "Sao chép ảnh",
   },
   "certificate-copied": {
     "pl": "Skopiowano! Wklej obraz, gdzie chcesz.",
@@ -96,6 +102,7 @@ exports.strings = {
     "zh_TW": "已複製！快去貼上分享吧。",
     "id_ID": "Berhasil disalin! Tempelkan di mana pun kamu mau.",
     "ko": "복사했습니다! 원하는 곳에 붙여 넣으세요.",
+    "vi": "Đã sao chép! Bạn có thể dán vào bất cứ đâu.",
   },
   "certificate-copy-failed": {
     "pl": "Nie udało się skopiować obrazu. Spróbuj go pobrać.",
@@ -110,6 +117,7 @@ exports.strings = {
     "zh_TW": "複製失敗，請嘗試下載。",
     "id_ID": "Gagal menyalin. Coba unduh gambarnya saja.",
     "ko": "복사하지 못했습니다. 대신 내려받아 보세요.",
+    "vi": "Sao chép không thành công. Hãy thử tải ảnh xuống.",
   },
   "certificate-copy-unsupported": {
     "pl": "Ta przeglądarka nie obsługuje kopiowania obrazów. Spróbuj pobrać obraz.",
@@ -124,6 +132,7 @@ exports.strings = {
     "zh_TW": "目前瀏覽器不支援複製圖片，試試下載吧。",
     "id_ID": "Browser ini tidak mendukung penyalinan gambar. Coba unduh saja.",
     "ko": "이 브라우저에서는 이미지를 복사할 수 없습니다. 대신 내려받아 보세요.",
+    "vi": "Trình duyệt này không sao chép được ảnh. Hãy thử tải ảnh xuống.",
   },
   "certificate-download": {
     "pl": "Pobierz PNG",
@@ -138,6 +147,7 @@ exports.strings = {
     "zh_TW": "下載 PNG",
     "id_ID": "Unduh PNG",
     "ko": "PNG 내려받기",
+    "vi": "Tải ảnh PNG",
   },
   "certificate-downloaded": {
     "pl": "Zapisano w folderze pobranych plików.",
@@ -152,6 +162,7 @@ exports.strings = {
     "zh_TW": "已儲存到下載目錄。",
     "id_ID": "Tersimpan di folder unduhanmu.",
     "ko": "다운로드 폴더에 저장했습니다.",
+    "vi": "Đã lưu vào thư mục tải xuống của bạn.",
   },
   "certificate-download-failed": {
     "pl": "Nie udało się pobrać pliku, przepraszamy.",
@@ -166,6 +177,7 @@ exports.strings = {
     "zh_TW": "下載失敗，非常抱歉。",
     "id_ID": "Maaf, gagal mengunduh gambar.",
     "ko": "죄송합니다. 내려받지 못했습니다.",
+    "vi": "Rất tiếc, tải xuống không thành công.",
   },
   "certificate-close": {
     "pl": "Zamknij",
@@ -180,6 +192,7 @@ exports.strings = {
     "zh_TW": "關閉",
     "id_ID": "Tutup",
     "ko": "닫기",
+    "vi": "Đóng",
   },
   "certificate-cta": {
     "pl": "🏆  Zobacz swój certyfikat",
@@ -194,6 +207,7 @@ exports.strings = {
     "zh_TW": "🏆 領取你的榮譽證書",
     "id_ID": "🏆  Lihat sertifikatmu",
     "ko": "🏆  수료증 보기",
+    "vi": "🏆  Xem chứng nhận của bạn",
   },
   "certificate-share": {
     "pl": "Podziel się sukcesem",
@@ -208,6 +222,7 @@ exports.strings = {
     "zh_TW": "分享這個好消息",
     "id_ID": "Bagikan pencapaianmu",
     "ko": "소식 공유하기",
+    "vi": "Khoe với mọi người",
   },
   "certificate-svg-title": {
     "pl": "CERTYFIKAT UKOŃCZENIA",
@@ -222,6 +237,7 @@ exports.strings = {
     "zh_TW": "通關證書",
     "id_ID": "SERTIFIKAT PENYELESAIAN",
     "ko": "수료증",
+    "vi": "CHỨNG NHẬN HOÀN THÀNH",
   },
   "certificate-svg-name-placeholder": {
     "pl": "TWOJE IMIĘ I NAZWISKO",
@@ -236,6 +252,7 @@ exports.strings = {
     "zh_TW": "簽名",
     "id_ID": "NAMA KAMU DI SINI",
     "ko": "이름을 적어 주세요",
+    "vi": "TÊN CỦA BẠN",
   },
   "certificate-svg-achievement": {
     "pl": "ukończył(a) wszystkie {levels} poziomów Learn Git Branching",
@@ -250,6 +267,7 @@ exports.strings = {
     "zh_TW": "已完成 Learn Git Branching 所有關卡，共計 {levels} 個",
     "id_ID": "telah menyelesaikan semua {levels} level di Learn Git Branching",
     "ko": "위 사람은 Learn Git Branching의 {levels}개 레벨을 모두 마쳤습니다",
+    "vi": "đã hoàn thành cả {levels} cấp độ của Learn Git Branching",
   },
   "certificate-svg-topics-label": {
     "pl": "OMÓWIONE TEMATY",
@@ -264,6 +282,7 @@ exports.strings = {
     "zh_TW": "涵蓋主題",
     "id_ID": "TOPIK YANG DIPELAJARI",
     "ko": "학습한 내용",
+    "vi": "CÁC CHỦ ĐỀ ĐÃ HỌC",
   },
   "certificate-svg-topics-first": {
     "pl": "Commit-y i gałęzie  •  Scalanie i rebase  •  Cherry-pick i odnośniki względne",
@@ -278,6 +297,7 @@ exports.strings = {
     "zh_TW": "提交與分支  •  合併與變基  •  Cherry-pick 與相對引用",
     "id_ID": "Commit & Branch  •  Merge & Rebase  •  Cherry-pick & Relative Ref",
     "ko": "커밋과 브랜치  •  병합과 리베이스  •  체리픽과 상대 참조",
+    "vi": "Commit & Nhánh  •  Merge & Rebase  •  Cherry-pick & Tham chiếu tương đối",
   },
   "certificate-svg-topics-second": {
     "pl": "Cofanie zmian  •  Tagi i historia  •  Fetch, pull i push",
@@ -292,6 +312,7 @@ exports.strings = {
     "zh_TW": "撤銷改動  •  標籤與歷史  •  Fetch、Pull 與 Push",
     "id_ID": "Membatalkan Perubahan  •  Tag & Riwayat  •  Fetch, Pull & Push",
     "ko": "변경 되돌리기  •  태그와 기록  •  Fetch, Pull, Push",
+    "vi": "Hoàn tác thay đổi  •  Tag & Lịch sử  •  Fetch, Pull & Push",
   },
   "certificate-svg-issued": {
     "pl": "DATA WYSTAWIENIA",
@@ -306,6 +327,7 @@ exports.strings = {
     "zh_TW": "已簽發",
     "id_ID": "DITERBITKAN",
     "ko": "발급일",
+    "vi": "NGÀY CẤP",
   },
   "finish-dialog-finished": {
     "__desc__": "One of the lines in the next level dialog",
@@ -742,7 +764,7 @@ exports.strings = {
     "fr_FR": "Modifications qui seront validées :",
     "zh_CN": "将要提交的更改：",
     "tr_TR": "Commit edilecek değişiklikler:",
-    "vi": "Tiêu đề git status cho các thay đổi đã được staged (sẵn sàng commit)",
+    "vi": "Các thay đổi sẽ được commit:",
     "uk": "Зміни, підготовлені до коміту:",
     "es_AR": "Cambios a ser commiteados:",
     "ko": "커밋할 변경 사항:",
@@ -762,7 +784,7 @@ exports.strings = {
     "fr_FR": "Modifications qui ne seront pas validées :",
     "zh_CN": "尚未暂存以备提交的更改：",
     "tr_TR": "Commit için stage'lenmemiş değişiklikler:",
-    "vi": "Tiêu đề của git status dành cho các tệp đã sửa đổi nhưng chưa được đưa vào staging area",
+    "vi": "Các thay đổi chưa được đưa vào staging area:",
     "uk": "Зміни, не підготовлені до коміту:",
     "es_AR": "Cambios no preparados(staged) para commitear:",
     "ko": "커밋하도록 정하지 않은 변경 사항:",
@@ -1340,7 +1362,7 @@ exports.strings = {
     "ru_RU": "Коммит {commit} не содержит {match}",
     "uk": "Коміт {commit} не містить {match}",
     "ko": "커밋 {commit}은 {match}를 가지고 있지 않습니다.",
-    "vi": "Commit {commit} mà không có {match}",
+    "vi": "Commit {commit} không có {match}",
     "sl_SI": "Commit {commit} nima {match}",
     "pl": "Commit {commit} nie ma {match}",
     "it_IT": "Il commit {commit} non ha un {match}",
@@ -2011,6 +2033,7 @@ exports.strings = {
     "bn_BD": "\"{option}\" অপশনের জন্য একটি মান দিতে হবে!",
     "id_ID": "Opsi \"{option}\" membutuhkan sebuah nilai!",
     "ko": "\"{option}\" 옵션에는 값이 필요합니다!",
+    "vi": "Tùy chọn \"{option}\" cần có giá trị!",
   },
   "option-takes-no-value": {
     "pl": "Opcja \"{option}\" nie przyjmuje wartości!",
@@ -2020,6 +2043,7 @@ exports.strings = {
     "bn_BD": "\"{option}\" অপশন কোনো মান নেয় না!",
     "id_ID": "Opsi \"{option}\" tidak menerima nilai!",
     "ko": "\"{option}\" 옵션은 값을 받지 않습니다!",
+    "vi": "Tùy chọn \"{option}\" không nhận giá trị!",
   },
   "command-unterminated-quote": {
     "pl": "W tym poleceniu nie zamknięto cudzysłowu: {command}",
@@ -2029,6 +2053,7 @@ exports.strings = {
     "bn_BD": "এই কমান্ডে একটি উদ্ধৃতি-চিহ্ন (quote) খোলা হয়েছে কিন্তু কখনো বন্ধ করা হয়নি: {command}",
     "id_ID": "Perintah ini memiliki tanda kutip yang belum ditutup: {command}",
     "ko": "이 명령어에 닫히지 않은 따옴표가 있습니다: {command}",
+    "vi": "Lệnh này có dấu nháy chưa được đóng: {command}",
   },
   "option-not-supported": {
     "__desc__": "When the user specifies an option that is not supported by our demo",
@@ -2525,6 +2550,7 @@ exports.strings = {
     "zh_CN": "分享你的进度！",
     "es_AR": "Compartí tu progreso!",
     "ko": "진행 상황 공유하기!",
+    "vi": "Chia sẻ thành tích của bạn!",
     "id_ID": "Bagikan progresmu!"
   },
   "share-progress-twitter": {
@@ -2542,6 +2568,7 @@ exports.strings = {
     "es_AR": "X (Twitter)",
     "fr_FR": "X (Twitter)",
     "ko": "X (Twitter)",
+    "vi": "X (Twitter)",
     "id_ID": "X (Twitter)"
   },
   "share-progress-linkedin": {
@@ -2559,6 +2586,7 @@ exports.strings = {
     "es_AR": "LinkedIn",
     "fr_FR": "LinkedIn",
     "ko": "LinkedIn",
+    "vi": "LinkedIn",
     "id_ID": "LinkedIn"
   },
   "share-progress-facebook": {
@@ -2576,6 +2604,7 @@ exports.strings = {
     "es_AR": "Facebook",
     "fr_FR": "Facebook",
     "ko": "Facebook",
+    "vi": "Facebook",
     "id_ID": "Facebook"
   },
   "paste-json": {
@@ -2687,6 +2716,7 @@ exports.strings = {
     "zh_TW": "無法載入關卡 \"{id}\"。請檢查網路連線後重試。",
     "id_ID": "Gagal memuat level \"{id}\". Periksa koneksi kamu lalu coba lagi.",
     "ko": "레벨 \"{id}\"을(를) 불러오지 못했습니다. 인터넷 연결을 확인하고 다시 시도하세요.",
+    "vi": "Không thể tải cấp độ \"{id}\". Hãy kiểm tra kết nối mạng rồi thử lại.",
   },
   "level-loading": {
     "pl": "Wczytywanie poziomu \"{id}\"…",
@@ -2701,6 +2731,7 @@ exports.strings = {
     "zh_TW": "正在載入關卡 \"{id}\"…",
     "id_ID": "Memuat level \"{id}\"…",
     "ko": "레벨 \"{id}\" 불러오는 중…",
+    "vi": "Đang tải cấp độ \"{id}\"…",
   },
   "level-no-id": {
     "__desc__": "When you say an id but that level doesn't exist",
@@ -3697,7 +3728,7 @@ exports.strings = {
     "fr_FR": "Fermer la fenêtre",
     "zh_CN": "关闭窗口",
     "tr_TR": "Pencereyi kapat",
-    "vi": "Đóng cửa xổ",
+    "vi": "Đóng cửa sổ",
     "uk": "Закрити вікно",
     "es_AR": "Cerrar ventana",
     "ko": "창 닫기",
@@ -3961,6 +3992,7 @@ exports.strings = {
     "te_IN": "కమాండ్స్ చూపించు",
     "id_ID": "Tampilkan perintah",
     "ko": "명령어 보기",
+    "vi": "Hiển thị các lệnh",
   },
   "main-helper-bar-languages": {
     "pl": "Pokaż dostępne języki",
@@ -3977,6 +4009,7 @@ exports.strings = {
     "te_IN": "అందుబాటులో ఉన్న భాషలు చూపించు",
     "id_ID": "Tampilkan bahasa yang tersedia",
     "ko": "사용 가능한 언어 보기",
+    "vi": "Hiển thị các ngôn ngữ có sẵn",
   },
   "main-helper-bar-threads": {
     "pl": "Obserwuj mnie na Threads",
@@ -3993,6 +4026,7 @@ exports.strings = {
     "te_IN": "Threads లో నన్ను ఫాలో అవ్వండి",
     "id_ID": "Ikuti saya di Threads",
     "ko": "Threads에서 팔로우하기",
+    "vi": "Theo dõi tôi trên Threads",
   },
   "command-helper-bar-export-progress": {
     "pl": "Eksportuj postępy",
@@ -4007,6 +4041,7 @@ exports.strings = {
     "zh_TW": "匯出",
     "id_ID": "Ekspor progres",
     "ko": "진행 상황 내보내기",
+    "vi": "Xuất tiến độ",
   },
   "command-helper-bar-import-progress": {
     "pl": "Importuj postępy",
@@ -4021,6 +4056,7 @@ exports.strings = {
     "zh_TW": "匯入",
     "id_ID": "Impor progres",
     "ko": "진행 상황 가져오기",
+    "vi": "Nhập tiến độ",
   },
   "progress-export-copied": {
     "pl": "Postępy skopiowano do schowka! Wklej je w bezpiecznym miejscu, aby zachować kopię. Aby je później przywrócić, wpisz `load` i wklej zapisany tekst.",
@@ -4035,6 +4071,7 @@ exports.strings = {
     "zh_TW": "進度已複製到剪貼簿！請將其貼到安全的地方保存。恢復時執行 `load` 並貼上即可。",
     "id_ID": "Progres disalin ke clipboard! Tempel di tempat aman sebagai cadangan. Untuk memulihkan nanti, jalankan `load` lalu tempelkan isinya.",
     "ko": "진행 상황을 클립보드에 복사했습니다! 백업할 수 있도록 안전한 곳에 붙여 넣어 두세요. 나중에 복원하려면 `load`를 실행하고 붙여 넣으면 됩니다.",
+    "vi": "Đã sao chép tiến độ vào bộ nhớ tạm! Hãy dán vào một nơi an toàn để sao lưu. Khi cần khôi phục, hãy chạy `load` rồi dán vào.",
   },
   "progress-import-prompt": {
     "pl": "Wklej poniżej tekst z zapisanymi postępami!",
@@ -4049,6 +4086,7 @@ exports.strings = {
     "zh_TW": "請在下方貼上您保存的進度文字！",
     "id_ID": "Tempelkan teks progres tersimpanmu di bawah ini!",
     "ko": "저장해 둔 진행 상황 텍스트를 아래에 붙여 넣으세요!",
+    "vi": "Dán đoạn văn bản tiến độ đã lưu của bạn xuống bên dưới!",
   },
   "progress-import-success": {
     "pl": "Postępy zostały zaimportowane!",
@@ -4063,6 +4101,7 @@ exports.strings = {
     "zh_TW": "進度匯入成功！",
     "id_ID": "Progres berhasil diimpor!",
     "ko": "진행 상황을 가져왔습니다!",
+    "vi": "Đã nhập tiến độ thành công!",
   },
   "progress-import-error": {
     "pl": "Nie udało się zaimportować postępów: {error}",
@@ -4077,6 +4116,7 @@ exports.strings = {
     "zh_TW": "無法匯入進度：{error}",
     "id_ID": "Tidak dapat mengimpor progres: {error}",
     "ko": "진행 상황을 가져오지 못했습니다: {error}",
+    "vi": "Không thể nhập tiến độ: {error}",
   },
   "progress-export-copy-failed": {
     "pl": "Nie udało się skopiować postępów do schowka: {error}",
@@ -4091,6 +4131,7 @@ exports.strings = {
     "zh_TW": "無法將進度複製到剪貼簿：{error}",
     "id_ID": "Tidak dapat menyalin progres ke clipboard: {error}",
     "ko": "진행 상황을 클립보드에 복사하지 못했습니다: {error}",
+    "vi": "Không thể sao chép tiến độ vào bộ nhớ tạm: {error}",
   },
   "git-error-bad-numeric-argument": {
     "pl": "Nieprawidłowy parametr liczbowy: {arg}",
@@ -4107,6 +4148,7 @@ exports.strings = {
     "te_IN": "సంఖ్యా ఆర్గ్యుమెంట్ తప్పు: {arg}",
     "id_ID": "Argumen angka tidak valid: {arg}",
     "ko": "잘못된 숫자 인자입니다: {arg}",
+    "vi": "Tham số dạng số không hợp lệ: {arg}",
   },
   "reset-solved-confirm": {
     "pl": "Polecenie `reset solved` oznaczy wszystkie poziomy jako nierozwiązane. Ponieważ usuwa ono zapisane postępy, dodaj parametr --confirm, aby je wykonać.",
@@ -4123,6 +4165,7 @@ exports.strings = {
     "te_IN": "Reset solved చేస్తే ప్రతి స్థాయి ఇంకా solve చేయనిదిగా మారుతుంది; ఇది destructive కమాండ్ కాబట్టి, అమలు చేయడానికి --confirm ఇవ్వండి",
     "id_ID": "Reset solved akan menandai semua level sebagai belum selesai; karena perintah ini bersifat menghapus progres, tambahkan --confirm untuk menjalankannya",
     "ko": "reset solved는 모든 레벨을 아직 해결하지 않은 상태로 되돌립니다. 되돌릴 수 없는 명령이므로 실행하려면 --confirm을 함께 입력하세요.",
+    "vi": "Lệnh reset solved sẽ đánh dấu mọi cấp độ là chưa hoàn thành; vì lệnh này xóa dữ liệu nên hãy thêm --confirm để thực thi",
   },
   "sandbox-error-something-went-wrong": {
     "pl": "Coś poszło nie tak: {error}",
@@ -4139,6 +4182,7 @@ exports.strings = {
     "te_IN": "ఏదో తప్పు జరిగింది {error}",
     "id_ID": "Terjadi kesalahan {error}",
     "ko": "문제가 발생했습니다 {error}",
+    "vi": "Đã xảy ra lỗi {error}",
   },
   "sandbox-alias-set": {
     "pl": "Ustawiono alias \"{alias}\" na \"{expansion}\"",
@@ -4155,6 +4199,7 @@ exports.strings = {
     "te_IN": "alias \"{alias}\" ని \"{expansion}\" కి సెట్ చేశారు",
     "id_ID": "Alias \"{alias}\" diatur menjadi \"{expansion}\"",
     "ko": "\"{alias}\" 별칭을 \"{expansion}\"(으)로 설정했습니다",
+    "vi": "Đã đặt bí danh \"{alias}\" cho \"{expansion}\"",
   },
   "sandbox-alias-removed": {
     "pl": "Usunięto alias \"{alias}\"",
@@ -4171,6 +4216,7 @@ exports.strings = {
     "te_IN": "alias \"{alias}\" ని తీసేశారు",
     "id_ID": "Alias \"{alias}\" dihapus",
     "ko": "\"{alias}\" 별칭을 삭제했습니다",
+    "vi": "Đã xóa bí danh \"{alias}\"",
   },
   "sandbox-rollup-done": {
     "pl": "Polecenia zostały połączone!",
@@ -4187,6 +4233,7 @@ exports.strings = {
     "te_IN": "కమాండ్స్ కలిపేశారు!",
     "id_ID": "Perintah berhasil digabung!",
     "ko": "명령어를 하나로 합쳤습니다!",
+    "vi": "Đã gộp các lệnh!",
   },
   "git-error-fetch-checked-out": {
     "pl": "nie można wykonać `fetch` do {ref}, gdy aktualnie pracujesz na {ref}",
@@ -4203,6 +4250,7 @@ exports.strings = {
     "te_IN": "{ref} పై checkout లో ఉన్నప్పుడు {ref} కి fetch చేయలేరు",
     "id_ID": "tidak dapat melakukan fetch ke {ref} saat sedang berada di {ref}",
     "ko": "{ref}에 체크아웃된 상태에서는 {ref}(으)로 fetch할 수 없습니다",
+    "vi": "không thể fetch vào {ref} khi đang ở trên {ref}",
   },
   "git-error-not-a-branch": {
     "pl": "{ref} nie jest gałęzią",
@@ -4219,6 +4267,7 @@ exports.strings = {
     "te_IN": "{ref} ఒక branch కాదు",
     "id_ID": "{ref} bukan sebuah branch",
     "ko": "{ref}은(는) 브랜치가 아닙니다",
+    "vi": "{ref} không phải là nhánh",
   },
   "git-error-not-a-remote-branch": {
     "pl": "{ref} nie jest zdalną gałęzią",
@@ -4235,6 +4284,7 @@ exports.strings = {
     "te_IN": "{ref} ఒక రిమోట్ branch కాదు",
     "id_ID": "{ref} bukan sebuah remote branch",
     "ko": "{ref}은(는) 원격 브랜치가 아닙니다",
+    "vi": "{ref} không phải là nhánh từ xa",
   },
   "git-error-not-a-remote": {
     "pl": "{remote} nie jest zdalnym repozytorium w Twoim repozytorium! Spróbuj dodać origin do tego parametru",
@@ -4251,6 +4301,7 @@ exports.strings = {
     "te_IN": "{remote} మీ రిపోజిటరీలో రిమోట్ కాదు! ఆ ఆర్గ్యుమెంట్ కి origin జోడించి ట్రై చేయి",
     "id_ID": "{remote} bukan remote di repository kamu! coba tambahkan origin pada argumen itu",
     "ko": "{remote}은(는) 저장소에 있는 원격이 아닙니다! 인자에 origin을 붙여 보세요",
+    "vi": "{remote} không phải là kho từ xa nào trong kho của bạn! hãy thử thêm origin vào tham số đó",
   },
   "git-error-branch-bang": {
     "pl": "{branch} nie jest gałęzią!",
@@ -4267,6 +4318,7 @@ exports.strings = {
     "te_IN": "{branch} ఒక branch కాదు!",
     "id_ID": "{branch} bukan sebuah branch!",
     "ko": "{branch}은(는) 브랜치가 아닙니다!",
+    "vi": "{branch} không phải là nhánh!",
   },
   "git-error-not-remote-tracking": {
     "pl": "Gałąź {branch} nie śledzi żadnej zdalnej gałęzi! Nie wiem, gdzie wykonać `push`",
@@ -4283,6 +4335,7 @@ exports.strings = {
     "te_IN": "{branch} ఒక రిమోట్-ట్రాకింగ్ branch కాదు! ఎక్కడికి push చేయాలో తెలియడం లేదు",
     "id_ID": "{branch} bukan remote tracking branch! Saya tidak tahu harus push ke mana",
     "ko": "{branch}은(는) 원격 추적 브랜치가 아닙니다! 어디로 푸시해야 할지 모르겠습니다",
+    "vi": "{branch} không theo dõi nhánh từ xa nào! Tôi không biết phải push đi đâu",
   },
   "git-error-pull-detached": {
     "pl": "Nie można wykonać `git pull` w trybie odłączonego HEAD bez wskazania zdalnej gałęzi!",
@@ -4299,6 +4352,7 @@ exports.strings = {
     "te_IN": "రిమోట్ branch పేర్కొనకపోతే, detached HEAD మోడ్ లో `git pull` అమలు చేయలేరు!",
     "id_ID": "Git pull tidak bisa dijalankan dalam mode detached HEAD jika tidak ada remote branch yang ditentukan!",
     "ko": "원격 브랜치를 지정하지 않으면 분리된 HEAD 상태에서 git pull을 실행할 수 없습니다!",
+    "vi": "Không thể thực thi git pull khi HEAD bị tách rời nếu không chỉ định nhánh từ xa!",
   },
   "git-error-head-not-branch": {
     "pl": "fatal: HEAD nie wskazuje na gałąź",
@@ -4315,6 +4369,7 @@ exports.strings = {
     "te_IN": "fatal: HEAD ఒక branch ని పాయింట్ చేయడం లేదు",
     "id_ID": "fatal: HEAD tidak menunjuk ke sebuah branch",
     "ko": "fatal: HEAD가 브랜치를 가리키고 있지 않습니다",
+    "vi": "nghiêm trọng: HEAD không trỏ đến nhánh nào",
   },
   "git-error-delete-no-refs": {
     "pl": "Opcja --delete wymaga podania odnośników",
@@ -4331,6 +4386,7 @@ exports.strings = {
     "te_IN": "refs లేకుండా --delete అర్థం కాదు",
     "id_ID": "--delete tidak masuk akal tanpa menyebutkan ref apa pun",
     "ko": "참조 없이 --delete를 쓰는 것은 의미가 없습니다",
+    "vi": "--delete không có ý nghĩa nếu không có tham chiếu nào",
   },
   "git-error-delete-plain-refs": {
     "pl": "Opcja --delete przyjmuje tylko same nazwy docelowych odnośników",
@@ -4347,6 +4403,7 @@ exports.strings = {
     "te_IN": "--delete సింపుల్ target ref పేర్లను మాత్రమే అంగీకరిస్తుంది",
     "id_ID": "--delete hanya menerima nama target ref biasa",
     "ko": "--delete에는 대상 참조 이름만 쓸 수 있습니다",
+    "vi": "--delete chỉ chấp nhận tên tham chiếu đích đơn thuần",
   },
   "git-error-delete-nonexistent": {
     "pl": "nie można usunąć gałęzi {branch}, ponieważ nie istnieje",
@@ -4363,6 +4420,7 @@ exports.strings = {
     "te_IN": "ఉనికిలో లేని {branch} branch ని డిలీట్ చేయలేరు",
     "id_ID": "tidak dapat menghapus branch {branch} karena tidak ada",
     "ko": "존재하지 않는 브랜치 {branch}은(는) 삭제할 수 없습니다",
+    "vi": "không thể xóa nhánh {branch} vì nhánh này không tồn tại",
   },
   "git-error-describe-no-tags": {
     "pl": "fatal: Nie znaleziono tagów, nie można niczego opisać.",
@@ -4379,6 +4437,7 @@ exports.strings = {
     "te_IN": "fatal: ట్యాగ్లు ఏవీ కనబడలేదు, describe చేయడం సాధ్యం కాదు.",
     "id_ID": "fatal: Tidak ditemukan tag, tidak ada yang bisa dideskripsikan.",
     "ko": "fatal: 태그를 찾을 수 없어 describe할 대상이 없습니다.",
+    "vi": "nghiêm trọng: Không tìm thấy thẻ nào, không thể mô tả gì cả.",
   },
   "git-error-no-tag-to-remove": {
     "pl": "Nie znaleziono tagu, nie ma nic do usunięcia",
@@ -4395,6 +4454,7 @@ exports.strings = {
     "te_IN": "ట్యాగ్ కనబడలేదు, తీసేయడానికి ఏమీ లేదు",
     "id_ID": "Tidak ada tag yang ditemukan, tidak ada yang dihapus",
     "ko": "태그가 없어 삭제할 것이 없습니다",
+    "vi": "Không tìm thấy thẻ, không có gì để xóa",
   },
   "git-error-nothing-to-clone": {
     "pl": "Brak repozytorium do sklonowania!",
@@ -4411,6 +4471,7 @@ exports.strings = {
     "te_IN": "క్లోన్ చేయడానికి ఏమీ లేదు!",
     "id_ID": "Tidak ada remote yang bisa di-clone!",
     "ko": "복제할 대상이 없습니다!",
+    "vi": "Không có gì để nhân bản (clone)!",
   },
   "git-warning-tracking": {
     "pl": "lokalna gałąź \"{localBranch}\" została ustawiona tak, aby śledzić zdalną gałąź \"{remoteBranch}\"",
@@ -4427,6 +4488,7 @@ exports.strings = {
     "te_IN": "లోకల్ branch \"{localBranch}\" ఇప్పుడు రిమోట్ branch \"{remoteBranch}\" ని ట్రాక్ చేస్తుంది",
     "id_ID": "branch lokal \"{localBranch}\" diatur untuk melacak remote branch \"{remoteBranch}\"",
     "ko": "로컬 브랜치 \"{localBranch}\"이(가) 원격 브랜치 \"{remoteBranch}\"을(를) 추적하도록 설정되었습니다",
+    "vi": "nhánh cục bộ \"{localBranch}\" đã được đặt để theo dõi nhánh từ xa \"{remoteBranch}\"",
   },
   "git-error-push-tag-source": {
     "pl": "Tagi nie mogą być używane jako źródła dla polecenia `push`",
@@ -4443,6 +4505,7 @@ exports.strings = {
     "te_IN": "ట్యాగ్లను push చేయడానికి సోర్స్ గా అనుమతించరు",
     "id_ID": "Tag tidak diperbolehkan sebagai sumber untuk push",
     "ko": "태그는 push의 소스로 쓸 수 없습니다",
+    "vi": "Không được dùng thẻ làm nguồn khi push",
   },
   "git-error-delete-main-remote": {
     "pl": "Nie możesz usunąć gałęzi main w zdalnym repozytorium!",
@@ -4459,6 +4522,7 @@ exports.strings = {
     "te_IN": "రిమోట్ లోని main branch ని డిలీట్ చేయలేరు!",
     "id_ID": "Kamu tidak boleh menghapus branch main di remote!",
     "ko": "원격의 main 브랜치는 삭제할 수 없습니다!",
+    "vi": "Bạn không thể xóa nhánh main trên kho từ xa!",
   },
   "git-error-commits-not-in-set": {
     "pl": "Te commity nie istnieją w zbiorze!",
@@ -4475,6 +4539,7 @@ exports.strings = {
     "te_IN": "ఆ commits ఆ సెట్ లో లేవు!",
     "id_ID": "Hei, commit-commit tersebut tidak ada di dalam set!",
     "ko": "저기요, 그 커밋들은 목록에 없습니다!",
+    "vi": "Này, những commit đó không có trong tập hợp!",
   },
   "git-error-no-tags-upstream": {
     "pl": "Fatal: nie znaleziono tagów w zdalnym repozytorium",
@@ -4491,6 +4556,7 @@ exports.strings = {
     "te_IN": "Fatal: upstream లో ట్యాగ్లు ఏవీ కనబడలేదు",
     "id_ID": "Fatal: tidak ada tag yang ditemukan di upstream",
     "ko": "Fatal: 업스트림에서 태그를 찾을 수 없습니다",
+    "vi": "Nghiêm trọng: không tìm thấy thẻ nào trên kho từ xa",
   },
   "git-error-branch-rename-not-branch": {
     "pl": "fatal: to nie jest gałąź: {branch}",
@@ -4507,6 +4573,7 @@ exports.strings = {
     "te_IN": "fatal: అది branch కాదు: {branch}",
     "id_ID": "fatal: bukan sebuah branch: {branch}",
     "ko": "fatal: 브랜치가 아닙니다: {branch}",
+    "vi": "nghiêm trọng: không phải là nhánh: {branch}",
   },
   "git-error-branch-rename-exists": {
     "pl": "fatal: Gałąź o nazwie '{branch}' już istnieje.",
@@ -4523,6 +4590,7 @@ exports.strings = {
     "te_IN": "fatal: '{branch}' పేరుతో branch ఇప్పటికే ఉంది.",
     "id_ID": "fatal: Branch bernama '{branch}' sudah ada.",
     "ko": "fatal: '{branch}'(이)라는 브랜치가 이미 있습니다.",
+    "vi": "nghiêm trọng: Đã tồn tại nhánh có tên '{branch}'.",
   },
   "hg-error-m-d-incompatible": {
     "pl": "Opcje -m i -d są niezgodne",
@@ -4539,6 +4607,7 @@ exports.strings = {
     "te_IN": "-m మరియు -d ఒకదానితో ఒకటి కలిసి రావు",
     "id_ID": "-m dan -d tidak kompatibel",
     "ko": "-m과 -d는 함께 쓸 수 없습니다",
+    "vi": "Không thể dùng -m cùng với -d",
   },
   "hg-error-r-d-incompatible": {
     "pl": "Opcja -r jest niezgodna z -d",
@@ -4555,6 +4624,7 @@ exports.strings = {
     "te_IN": "-r మరియు -d కలిసి రావు",
     "id_ID": "-r tidak kompatibel dengan -d",
     "ko": "-r은 -d와 함께 쓸 수 없습니다",
+    "vi": "Không thể dùng -r cùng với -d",
   },
   "hg-error-r-m-incompatible": {
     "pl": "Opcja -r jest niezgodna z -m",
@@ -4571,6 +4641,7 @@ exports.strings = {
     "te_IN": "-r మరియు -m కలిసి రావు",
     "id_ID": "-r tidak kompatibel dengan -m",
     "ko": "-r은 -m과 함께 쓸 수 없습니다",
+    "vi": "Không thể dùng -r cùng với -m",
   },
   "sandbox-tree-link": {
     "pl": "Oto link do aktualnego stanu drzewa: ",
@@ -4587,6 +4658,7 @@ exports.strings = {
     "te_IN": "ట్రీ యొక్క ప్రస్తుత స్థితికి లింక్ ఇదిగో: ",
     "id_ID": "Ini tautan menuju kondisi tree saat ini: ",
     "ko": "현재 트리 상태로 연결되는 링크입니다: ",
+    "vi": "Đây là liên kết đến trạng thái hiện tại của cây: ",
   },
   "sandbox-instructions-disabled": {
     "pl": "Instrukcje poziomu zostały wyłączone",
@@ -4603,6 +4675,7 @@ exports.strings = {
     "te_IN": "స్థాయి సూచనలు ఆఫ్ చేయబడ్డాయి",
     "id_ID": "Instruksi level dinonaktifkan",
     "ko": "레벨 안내를 껐습니다",
+    "vi": "Đã tắt phần hướng dẫn của cấp độ",
   },
   "sandbox-no-documentation": {
     "pl": "Nie znaleziono dokumentacji dla \"{target}\". Wpisz `show commands`, aby wyświetlić wszystkie dostępne polecenia",
@@ -4619,6 +4692,7 @@ exports.strings = {
     "te_IN": "\"{target}\" కోసం డాక్యుమెంటేషన్ కనబడలేదు; అందుబాటులో ఉన్న కమాండ్స్ చూడాలంటే `show commands` రన్ చేయి",
     "id_ID": "Dokumentasi untuk \"{target}\" tidak ditemukan; jalankan `show commands` untuk melihat semua perintah yang tersedia",
     "ko": "\"{target}\"에 대한 설명을 찾을 수 없습니다. `show commands`를 실행하면 사용 가능한 모든 명령어를 볼 수 있습니다",
+    "vi": "Không tìm thấy tài liệu cho \"{target}\"; hãy chạy `show commands` để xem tất cả các lệnh có sẵn",
   },
   "check-this-out": {
     "pl": "Zobacz to...",
@@ -4632,6 +4706,7 @@ exports.strings = {
     "zh_TW": "請在此輸入",
     "id_ID": "Coba lihat ini...",
     "ko": "이것 좀 보세요...",
+    "vi": "Xem này...",
   },
   "command-description-commit": {
     "pl": "Zapisz zmiany w repozytorium",
@@ -4645,6 +4720,7 @@ exports.strings = {
     "zh_TW": "記錄對儲存庫的更改",
     "id_ID": "Mencatat perubahan ke repository",
     "ko": "저장소에 변경 사항 기록",
+    "vi": "Ghi lại các thay đổi vào kho lưu trữ",
   },
   "command-description-cherrypick": {
     "pl": "Zastosuj zmiany z istniejących commitów",
@@ -4658,6 +4734,7 @@ exports.strings = {
     "zh_TW": "套用既有提交中的變更",
     "id_ID": "Menerapkan perubahan dari commit yang sudah ada",
     "ko": "기존 커밋의 변경 사항 적용",
+    "vi": "Áp dụng thay đổi từ các commit có sẵn",
   },
   "command-description-gc": {
     "pl": "Usuń zbędne pliki i zoptymalizuj repozytorium",
@@ -4671,6 +4748,7 @@ exports.strings = {
     "zh_TW": "清理不必要的檔案並最佳化儲存庫",
     "id_ID": "Membersihkan file yang tidak diperlukan dan mengoptimalkan repository",
     "ko": "불필요한 파일 정리 및 저장소 최적화",
+    "vi": "Dọn dẹp các tệp không cần thiết và tối ưu kho lưu trữ",
   },
   "command-description-pull": {
     "pl": "Pobierz zmiany z innego repozytorium lub gałęzi i zintegruj je",
@@ -4684,6 +4762,7 @@ exports.strings = {
     "zh_TW": "從另一個儲存庫或分支擷取並整合",
     "id_ID": "Mengambil (fetch) dan menggabungkan perubahan dari repository atau branch lain",
     "ko": "다른 저장소나 브랜치에서 가져와 통합",
+    "vi": "Lấy về và tích hợp với một kho hoặc nhánh khác",
   },
   "command-description-clone": {
     "pl": "Sklonuj repozytorium do nowego katalogu",
@@ -4697,6 +4776,7 @@ exports.strings = {
     "zh_TW": "將儲存庫複製到一個新目錄",
     "id_ID": "Meng-clone repository ke dalam direktori baru",
     "ko": "저장소를 새 디렉토리에 복제",
+    "vi": "Nhân bản một kho lưu trữ vào thư mục mới",
   },
   "command-description-fakeCreateRemote": {
     "pl": "Utwórz symulowane zdalne repozytorium na podstawie bieżącego lokalnego repozytorium",
@@ -4710,6 +4790,7 @@ exports.strings = {
     "zh_TW": "基於目前的本機儲存庫建立一個模擬遠端儲存庫",
     "id_ID": "Membuat repository remote tiruan dari repository lokal saat ini",
     "ko": "현재 로컬 저장소로 가짜 원격 저장소 만들기",
+    "vi": "Tạo một kho từ xa giả lập từ kho cục bộ hiện tại",
   },
   "command-description-remote": {
     "pl": "Zarządzaj śledzonymi repozytoriami",
@@ -4723,6 +4804,7 @@ exports.strings = {
     "zh_TW": "管理已追蹤的儲存庫集合",
     "id_ID": "Mengelola daftar repository remote yang dilacak",
     "ko": "추적하는 저장소 목록 관리",
+    "vi": "Quản lý các kho lưu trữ được theo dõi",
   },
   "command-description-fetch": {
     "pl": "Pobierz obiekty i odnośniki z innego repozytorium",
@@ -4736,6 +4818,7 @@ exports.strings = {
     "zh_TW": "從另一個儲存庫下載物件與引用",
     "id_ID": "Mengunduh objek dan ref dari repository lain",
     "ko": "다른 저장소에서 오브젝트와 참조 내려받기",
+    "vi": "Tải các đối tượng và tham chiếu từ một kho khác",
   },
   "command-description-branch": {
     "pl": "Wyświetl, utwórz lub usuń gałęzie",
@@ -4749,6 +4832,7 @@ exports.strings = {
     "zh_TW": "列出、建立或刪除分支",
     "id_ID": "Menampilkan, membuat, atau menghapus branch",
     "ko": "브랜치 목록 보기, 만들기, 삭제하기",
+    "vi": "Liệt kê, tạo hoặc xóa nhánh",
   },
   "command-description-add": {
     "pl": "Dodaj zawartość plików do indeksu",
@@ -4762,6 +4846,7 @@ exports.strings = {
     "zh_TW": "將檔案內容加入暫存區",
     "id_ID": "Menambahkan isi perubahan file ke staging area",
     "ko": "파일 내용을 스테이징 영역에 추가",
+    "vi": "Thêm nội dung tệp vào staging area",
   },
   "command-description-restore": {
     "pl": "Przywróć pliki drzewa roboczego",
@@ -4775,6 +4860,7 @@ exports.strings = {
     "zh_TW": "還原工作樹檔案",
     "id_ID": "Memulihkan file pada working tree",
     "ko": "작업 트리 파일 복원",
+    "vi": "Khôi phục các tệp trong thư mục làm việc",
   },
   "command-description-reset": {
     "pl": "Przywróć bieżący HEAD do wskazanego stanu",
@@ -4788,6 +4874,7 @@ exports.strings = {
     "zh_TW": "將目前的 HEAD 重設為指定狀態",
     "id_ID": "Me-reset HEAD saat ini ke posisi tertentu",
     "ko": "현재 HEAD를 지정한 상태로 재설정",
+    "vi": "Đặt lại HEAD hiện tại về một trạng thái được chỉ định",
   },
   "command-description-revert": {
     "pl": "Cofnij zmiany z istniejących commitów",
@@ -4801,6 +4888,7 @@ exports.strings = {
     "zh_TW": "還原一些既有提交",
     "id_ID": "Membuat commit baru untuk membatalkan commit yang sudah ada",
     "ko": "기존 커밋 되돌리기",
+    "vi": "Hoàn tác một số commit có sẵn",
   },
   "command-description-merge": {
     "pl": "Połącz dwie lub więcej historii zmian",
@@ -4814,6 +4902,7 @@ exports.strings = {
     "zh_TW": "將兩個或多個開發歷史合併在一起",
     "id_ID": "Menggabungkan dua atau lebih riwayat pengembangan",
     "ko": "두 개 이상의 개발 기록을 하나로 합치기",
+    "vi": "Gộp hai hay nhiều lịch sử phát triển lại với nhau",
   },
   "command-description-revlist": {
     "pl": "Wyświetl commity osiągalne ze wskazanych commitów",
@@ -4827,6 +4916,7 @@ exports.strings = {
     "zh_TW": "列出從指定提交可達的提交",
     "id_ID": "Menampilkan daftar commit yang dapat dijangkau dari commit tertentu",
     "ko": "지정한 커밋에서 도달할 수 있는 커밋 목록 보기",
+    "vi": "Liệt kê các commit có thể đi tới từ (các) commit được chỉ định",
   },
   "command-description-log": {
     "pl": "Pokaż historię commitów",
@@ -4840,6 +4930,7 @@ exports.strings = {
     "zh_TW": "顯示提交日誌",
     "id_ID": "Menampilkan catatan riwayat commit",
     "ko": "커밋 로그 보기",
+    "vi": "Hiển thị lịch sử commit",
   },
   "command-description-show": {
     "pl": "Pokaż różne typy obiektów",
@@ -4853,6 +4944,7 @@ exports.strings = {
     "zh_TW": "顯示各種類型的物件",
     "id_ID": "Menampilkan berbagai jenis objek Git",
     "ko": "여러 종류의 오브젝트 보기",
+    "vi": "Hiển thị nhiều loại đối tượng khác nhau",
   },
   "command-description-rebase": {
     "pl": "Zastosuj ponownie commity na nowej podstawie",
@@ -4866,6 +4958,7 @@ exports.strings = {
     "zh_TW": "在另一個基線上重新套用提交",
     "id_ID": "Menerapkan ulang commit di atas basis commit lain",
     "ko": "다른 기준 커밋 위에 커밋 다시 적용",
+    "vi": "Áp dụng lại các commit lên trên một gốc khác",
   },
   "command-description-status": {
     "pl": "Pokaż stan drzewa roboczego",
@@ -4879,6 +4972,7 @@ exports.strings = {
     "zh_TW": "顯示工作樹狀態",
     "id_ID": "Menampilkan status working tree",
     "ko": "작업 트리 상태 보기",
+    "vi": "Hiển thị trạng thái của thư mục làm việc",
   },
   "command-description-checkout": {
     "pl": "Przełącz gałęzie lub przywróć pliki drzewa roboczego",
@@ -4892,6 +4986,7 @@ exports.strings = {
     "zh_TW": "切換分支或還原工作樹檔案",
     "id_ID": "Berpindah branch atau memulihkan file working tree",
     "ko": "브랜치 전환 또는 작업 트리 파일 복원",
+    "vi": "Chuyển nhánh hoặc khôi phục các tệp trong thư mục làm việc",
   },
   "command-description-push": {
     "pl": "Zaktualizuj zdalne odnośniki wraz z powiązanymi obiektami",
@@ -4905,6 +5000,7 @@ exports.strings = {
     "zh_TW": "更新遠端引用及相關物件",
     "id_ID": "Memperbarui ref di remote beserta objek terkait",
     "ko": "원격 참조와 관련 오브젝트 업데이트",
+    "vi": "Cập nhật các tham chiếu từ xa cùng những đối tượng liên quan",
   },
   "command-description-describe": {
     "pl": "Nadaj obiektowi czytelną nazwę",
@@ -4918,6 +5014,7 @@ exports.strings = {
     "zh_TW": "為物件指定一個人類可讀的名稱",
     "id_ID": "Memberikan nama yang mudah dibaca manusia untuk sebuah objek",
     "ko": "오브젝트에 사람이 읽기 쉬운 이름 붙이기",
+    "vi": "Đặt cho một đối tượng cái tên dễ đọc với con người",
   },
   "command-description-tag": {
     "pl": "Utwórz, wyświetl lub usuń odnośniki tagów",
@@ -4931,6 +5028,7 @@ exports.strings = {
     "zh_TW": "建立、列出或刪除標籤引用",
     "id_ID": "Membuat, menampilkan, atau menghapus referensi tag",
     "ko": "태그 참조 목록 보기, 만들기, 삭제하기",
+    "vi": "Tạo, liệt kê hoặc xóa thẻ",
   },
   "command-description-switch": {
     "pl": "Przełącz gałęzie",
@@ -4944,5 +5042,6 @@ exports.strings = {
     "zh_TW": "切換分支",
     "id_ID": "Berpindah branch",
     "ko": "브랜치 전환",
+    "vi": "Chuyển nhánh",
   },
 }

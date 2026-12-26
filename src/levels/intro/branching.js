@@ -1670,6 +1670,14 @@ exports.level = {
           "type": "ModalAlert",
           "options": {
             "markdowns": [
+              "Lưu ý: Nên dùng `git switch` khi chuyển nhánh. `git checkout` vẫn dùng được cho các bài hướng dẫn cũ và còn có thể khôi phục tệp."
+            ]
+          }
+        },
+        {
+          "type": "ModalAlert",
+          "options": {
+            "markdowns": [
               "Được rồi! Bạn đã sẵn sàng để tập rẽ nhánh rồi. Khi cửa sổ này đóng lại,",
               "tạo một nhánh mới tên là `bugFix` và chuyển sang nhánh đó.",
               "",
