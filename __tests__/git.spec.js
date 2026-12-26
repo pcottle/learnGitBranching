@@ -233,6 +233,42 @@ describe('Git', function() {
     );
   });
 
+  describe('Revert of a merge commit', function() {
+    var MERGE = 'git checkout -b side C1; git commit; git checkout main; git commit; git merge side; ';
+
+    it('needs -m', function() {
+      return runCommand(MERGE + 'git revert HEAD', function(commandMsg) {
+        expect(commandMsg).toEqual(intl.str('git-error-revert-merge', { commit: 'C4' }));
+      });
+    });
+
+    it('works with -m', function() {
+      return expectTreeAsync(
+        MERGE + 'git revert -m 1 HEAD',
+        '{"branches":{"main":{"target":"C4\'","id":"main"},"side":{"target":"C2","id":"side"}},"commits":{"C0":{"parents":[],"id":"C0","rootCommit":true},"C1":{"parents":["C0"],"id":"C1"},"C2":{"parents":["C1"],"id":"C2"},"C3":{"parents":["C1"],"id":"C3"},"C4":{"parents":["C3","C2"],"id":"C4"},"C4\'":{"parents":["C4"],"id":"C4\'"}},"HEAD":{"target":"main","id":"HEAD"}}'
+      );
+    });
+
+    it('rejects a parent the commit does not have', function() {
+      return runCommand(MERGE + 'git revert -m 3 HEAD', function(commandMsg) {
+        expect(commandMsg).toEqual(intl.str('git-error-revert-no-parent', { commit: 'C4', parent: '3' }));
+      });
+    });
+
+    it('rejects a parent that is not a number', function() {
+      return runCommand(MERGE + 'git revert -m main HEAD', function(commandMsg) {
+        expect(commandMsg).toEqual(intl.str('git-error-options'));
+      });
+    });
+
+    it('reverts nothing when one of the commits is a merge', function() {
+      return expectTreeAsync(
+        MERGE + 'git revert C3 C4',
+        '{"branches":{"main":{"target":"C4","id":"main"},"side":{"target":"C2","id":"side"}},"commits":{"C0":{"parents":[],"id":"C0","rootCommit":true},"C1":{"parents":["C0"],"id":"C1"},"C2":{"parents":["C1"],"id":"C2"},"C3":{"parents":["C1"],"id":"C3"},"C4":{"parents":["C3","C2"],"id":"C4"}},"HEAD":{"target":"main","id":"HEAD"}}'
+      );
+    });
+  });
+
   it('Merges', function() {
     return expectTreeAsync(
       'gc; git checkout -b side C1; gc; git merge main',
