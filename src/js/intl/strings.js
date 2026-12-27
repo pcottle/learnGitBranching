@@ -1616,12 +1616,17 @@ exports.strings = {
     "az": "Fayl əlavə etmək / staging anlayışı yoxdur, ona görə bu seçim və ya əmr etibarsızdır!",
     "id_ID": "Tidak ada konsep menambahkan / staging file di sini, jadi opsi atau perintah itu tidak valid!"
   },
+  "git-error-cherrypick-merge": {
+    "__desc__": "When cherry-picking a merge without selecting a mainline parent",
+    "en_US": "Commit {commit} is a merge. Use `git cherry-pick -m 1 {commit}` to replay its changes relative to the first parent",
+    "zh_CN": "提交 {commit} 是一个合并提交。使用 `git cherry-pick -m 1 {commit}` 可以应用它相对于第一个父提交的改动"
+  },
   "git-error-revert-merge": {
     "__desc__": "When the user tries to revert a merge commit without saying which parent to keep",
     "en_US": "Commit {commit} is a merge but no -m option was given. Use `git revert -m 1 {commit}` to go back to its first parent"
   },
   "git-error-revert-no-parent": {
-    "__desc__": "When the user passes a parent number to git revert -m that the commit does not have",
+    "__desc__": "When git revert or git cherry-pick selects a parent that the commit does not have",
     "en_US": "Commit {commit} does not have parent {parent}"
   },
   "git-revert-msg": {

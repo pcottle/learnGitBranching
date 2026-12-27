@@ -233,6 +233,49 @@ describe('Git', function() {
     );
   });
 
+  describe('Cherry-pick of a merge commit', function() {
+    var HeadlessGit = require('../src/js/git/headless').HeadlessGit;
+    var setup = 'git checkout -b side C1; git commit; git checkout main; git commit; ' +
+      'git merge side; git checkout -b target C1; ';
+
+    it('requires a mainline before picking any commit in the list', async function() {
+      var repo = new HeadlessGit();
+      await repo.sendCommand(setup + 'git cherry-pick C2 C4');
+      expect(repo.gitEngine.exportTree().branches.target.target).toBe('C1');
+      expect(repo.gitEngine.command.get('error').get('msg')).toBe(
+        intl.str('git-error-cherrypick-merge', { commit: 'C4' })
+      );
+    });
+
+    ['-m 1', '--mainline=2'].forEach(function(option) {
+      it('replays the merge as a single-parent commit with ' + option, async function() {
+        var repo = new HeadlessGit();
+        await repo.sendCommand(setup + 'git cherry-pick ' + option + ' C4');
+        var tree = repo.gitEngine.exportTree();
+        expect(tree.branches.target.target).toBe("C4'");
+        expect(tree.commits["C4'"].parents).toEqual(['C1']);
+      });
+    });
+
+    it('rejects a missing parent', function() {
+      return runCommand(setup + 'git cherry-pick -m 3 C4', function(message) {
+        expect(message).toEqual(intl.str('git-error-revert-no-parent', { commit: 'C4', parent: '3' }));
+      });
+    });
+
+    it('rejects zero as a mainline', function() {
+      return runCommand(setup + 'git cherry-pick -m 0 C4', function(message) {
+        expect(message).toEqual(intl.str('git-error-options'));
+      });
+    });
+
+    it('accepts -m 1 on an ordinary commit', async function() {
+      var repo = new HeadlessGit();
+      await repo.sendCommand(setup + 'git cherry-pick -m 1 C2');
+      expect(repo.gitEngine.exportTree().branches.target.target).toBe("C2'");
+    });
+  });
+
   describe('Revert of a merge commit', function() {
     var MERGE = 'git checkout -b side C1; git commit; git checkout main; git commit; git merge side; ';
 
