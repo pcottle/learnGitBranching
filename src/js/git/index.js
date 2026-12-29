@@ -1877,40 +1877,29 @@ GitEngine.prototype.doesRefExist = function(ref) {
 GitEngine.prototype.resolveStringRef = function(ref) {
   ref = this.crappyUnescape(ref);
 
-  if (this.refs[ref]) {
-    return this.refs[ref];
-  }
-  // Commit hashes like C4 are case insensitive
-  if (ref.match(/^c\d+'*/) && this.refs[ref.toUpperCase()]) {
-    return this.refs[ref.toUpperCase()];
+  // Try the longest name first. A simulated commit ID like C1'^4
+  // can itself contain a caret, even before a relative suffix.
+  var name = ref;
+  while (name) {
+    var id = /^c\d+(?:'+|'\^\d+)?$/.test(name) ? name.toUpperCase() : name;
+    if (Object.prototype.hasOwnProperty.call(this.refs, id)) {
+      var target = this.refs[id];
+      if (name === ref) {
+        return target;
+      }
+      return this.resolveRelativeRef(this.getCommitFromRef(target), ref.slice(name.length));
+    }
+
+    var suffix = /[~^]\d*$/.exec(name);
+    if (!suffix) {
+      break;
+    }
+    name = name.slice(0, suffix.index);
   }
 
-  // Attempt to split ref string into a reference and a string of ~ and ^ modifiers.
-  var startRef = null;
-  var relative = null;
-  var regex = /^([a-zA-Z0-9]+)(([~\^]\d*)*)$/;
-  var matches = regex.exec(ref);
-  if (matches) {
-    startRef = matches[1];
-    relative = matches[2];
-  } else {
-    throw new GitError({
-      msg: intl.str('git-error-exist', {ref: ref})
-    });
-  }
-
-  if (!this.refs[startRef]) {
-    throw new GitError({
-      msg: intl.str('git-error-exist', {ref: ref})
-    });
-  }
-  var commit = this.getCommitFromRef(startRef);
-
-  if (relative) {
-    commit = this.resolveRelativeRef( commit, relative );
-  }
-
-  return commit;
+  throw new GitError({
+    msg: intl.str('git-error-exist', {ref: ref})
+  });
 };
 
 GitEngine.prototype.getCommitFromRef = function(ref) {
