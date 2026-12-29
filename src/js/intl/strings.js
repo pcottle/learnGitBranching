@@ -1619,15 +1619,20 @@ exports.strings = {
   "git-error-cherrypick-merge": {
     "__desc__": "When cherry-picking a merge without selecting a mainline parent",
     "en_US": "Commit {commit} is a merge. Use `git cherry-pick -m 1 {commit}` to replay its changes relative to the first parent",
-    "zh_CN": "提交 {commit} 是一个合并提交。使用 `git cherry-pick -m 1 {commit}` 可以应用它相对于第一个父提交的改动"
+    "zh_CN": "提交 {commit} 是一个合并提交。使用 `git cherry-pick -m 1 {commit}` 可以应用它相对于第一个父提交的改动",
+    "zh_TW": "提交 {commit} 是合併提交。使用 `git cherry-pick -m 1 {commit}` 可以套用它相對於第一個父提交的變更"
   },
   "git-error-revert-merge": {
     "__desc__": "When the user tries to revert a merge commit without saying which parent to keep",
-    "en_US": "Commit {commit} is a merge but no -m option was given. Use `git revert -m 1 {commit}` to go back to its first parent"
+    "en_US": "Commit {commit} is a merge but no -m option was given. Use `git revert -m 1 {commit}` to go back to its first parent",
+    "zh_CN": "提交 {commit} 是合并提交，但你没有指定 -m 选项。使用 `git revert -m 1 {commit}` 可以撤销这次合并相对于第一个父提交的改动",
+    "zh_TW": "提交 {commit} 是合併提交，但你沒有指定 -m 選項。使用 `git revert -m 1 {commit}` 可以還原這次合併相對於第一個父提交的變更"
   },
   "git-error-revert-no-parent": {
     "__desc__": "When git revert or git cherry-pick selects a parent that the commit does not have",
-    "en_US": "Commit {commit} does not have parent {parent}"
+    "en_US": "Commit {commit} does not have parent {parent}",
+    "zh_CN": "提交 {commit} 没有第 {parent} 个父提交",
+    "zh_TW": "提交 {commit} 沒有第 {parent} 個父提交"
   },
   "git-revert-msg": {
     "__desc__": "Message for reverting git command",
@@ -2042,6 +2047,8 @@ exports.strings = {
     "pl": "Opcja \"{option}\" wymaga wartości!",
     "__desc__": "When the user gives an option that needs a value (like -m) but leaves the value out",
     "en_US": "The option \"{option}\" requires a value!",
+    "zh_CN": "选项“{option}”需要指定一个值",
+    "zh_TW": "選項「{option}」需要指定一個值",
     "hi_IN": "Option \"{option}\" के साथ एक value देनी ज़रूरी है!",
     "bn_BD": "\"{option}\" অপশনের জন্য একটি মান দিতে হবে!",
     "id_ID": "Opsi \"{option}\" membutuhkan sebuah nilai!",
@@ -2052,6 +2059,8 @@ exports.strings = {
     "pl": "Opcja \"{option}\" nie przyjmuje wartości!",
     "__desc__": "When the user gives a value to an option that does not take one (like --force=yes)",
     "en_US": "The option \"{option}\" does not take a value!",
+    "zh_CN": "选项“{option}”不接受参数值",
+    "zh_TW": "選項「{option}」不接受參數值",
     "hi_IN": "Option \"{option}\" कोई value नहीं लेता!",
     "bn_BD": "\"{option}\" অপশন কোনো মান নেয় না!",
     "id_ID": "Opsi \"{option}\" tidak menerima nilai!",
@@ -2062,6 +2071,8 @@ exports.strings = {
     "pl": "W tym poleceniu nie zamknięto cudzysłowu: {command}",
     "__desc__": "When the user opens a quote in a command but never closes it",
     "en_US": "This command has a quote that is never closed: {command}",
+    "zh_CN": "这条命令中有未闭合的引号：{command}",
+    "zh_TW": "這個指令中有未成對的引號：{command}",
     "hi_IN": "इस command में एक quote खुला है जो कभी बंद नहीं हुआ: {command}",
     "bn_BD": "এই কমান্ডে একটি উদ্ধৃতি-চিহ্ন (quote) খোলা হয়েছে কিন্তু কখনো বন্ধ করা হয়নি: {command}",
     "id_ID": "Perintah ini memiliki tanda kutip yang belum ditutup: {command}",
