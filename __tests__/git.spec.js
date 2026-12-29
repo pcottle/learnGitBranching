@@ -421,6 +421,27 @@ describe('Git', function() {
     );
   });
 
+  describe('Amending a merge commit', function() {
+    var HeadlessGit = require('../src/js/git/headless').HeadlessGit;
+    var MERGE = 'git checkout -b side C1; git commit; git checkout main; git commit; git merge side; ';
+
+    it('keeps both parents in order', async function() {
+      var repo = new HeadlessGit();
+      await repo.sendCommand(MERGE + 'git commit --amend');
+      var tree = repo.gitEngine.exportTree();
+      expect(tree.branches.main.target).toBe("C4'");
+      expect(tree.commits["C4'"].parents).toEqual(['C3', 'C2']);
+    });
+
+    it('keeps the merged commits in the history', async function() {
+      var repo = new HeadlessGit();
+      await repo.sendCommand(MERGE + 'git commit --amend; git commit --amend; git branch -d side; git gc');
+      var tree = repo.gitEngine.exportTree();
+      expect(Object.keys(tree.commits).sort()).toEqual(['C0', 'C1', 'C2', "C4''", 'C3'].sort());
+      expect(tree.commits["C4''"].parents).toEqual(['C3', 'C2']);
+    });
+  });
+
   it('Cherry picks', function() {
     return expectTreeAsync(
       'git checkout -b side C0; gc; git cherry-pick C11; git cherry-pick C1',
