@@ -8,7 +8,7 @@ var Errors = require('../util/errors');
 var Visualization = require('../visuals/visualization').Visualization;
 var ParseWaterfall = require('../level/parseWaterfall').ParseWaterfall;
 var Level = require('../level').Level;
-var getBuilderHelpLines = require('../level/builderHelp').getBuilderHelpLines;
+var { getBuilderHelpLines, getBuilderHint } = require('../level/builderHelp');
 var LocaleStore = require('../stores/LocaleStore');
 var LevelStore = require('../stores/LevelStore');
 
@@ -184,6 +184,11 @@ class LevelBuilder extends Level {
       [/^builder steps$/, function() {
         throw new Errors.CommandResult({
           msg: getBuilderHelpLines().join('\n')
+        });
+      }],
+      [/^hint$/, () => {
+        throw new Errors.CommandResult({
+          msg: getBuilderHint(this)
         });
       }]
     ];
