@@ -49,6 +49,7 @@ var sandboxCommandDescriptions = {
   'start dialog': 'Replay the intro dialog of the current level',
   'help level': 'Show help for the current level',
   'help builder': 'Show help for the level builder',
+  'hint': 'Show a hint for the current level or the next step in the level builder',
   'builder steps': 'List the level builder steps in the command history (level builder only)'
 };
 
