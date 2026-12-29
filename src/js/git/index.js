@@ -1764,17 +1764,21 @@ GitEngine.prototype.commit = function(options) {
     changedFiles = this.getStagedChanges().sort();
   }
 
-  var targetCommit = this.getCommitFromRef(this.HEAD);
+  var headCommit = this.getCommitFromRef(this.HEAD);
+  var parents = [headCommit];
   var id = null;
 
   // if we want to amend, go one above
   if (options.isAmend) {
-    targetCommit = this.resolveID('HEAD~1');
-    id = this.rebaseAltID(this.getCommitFromRef('HEAD').get('id'));
+    // the root commit has nothing above it, so this throws there
+    this.resolveID('HEAD~1');
+    // a merge commit stays a merge, so keep all of its parents
+    parents = headCommit.get('parents').slice();
+    id = this.rebaseAltID(headCommit.get('id'));
   }
 
   var commitOptions = changedFiles ? { changedFiles: changedFiles } : {};
-  var newCommit = this.makeCommit([targetCommit], id, commitOptions);
+  var newCommit = this.makeCommit(parents, id, commitOptions);
   if (this.getDetachedHead() && this.mode === 'git') {
     this.command.addWarning(intl.str('git-warning-detached'));
   }
