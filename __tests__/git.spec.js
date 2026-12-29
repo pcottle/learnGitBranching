@@ -81,6 +81,45 @@ describe('Git', function() {
     );
   });
 
+  describe('Relative refs', function() {
+    var HeadlessGit = require('../src/js/git/headless').HeadlessGit;
+
+    [
+      ['git branch feat/api; git commit', 'feat/api~1'],
+      ['git commit; git branch fix-1_a', 'fix-1_a~1^'],
+      ['git tag v1.0', 'v1.0^'],
+      ['git fakeCreateRemote', 'o/main~1'],
+      ['git commit --amend', "C1'^"],
+      ['git commit', 'c2~2'],
+      ['git commit --amend', "c1'^"],
+      [Array(4).fill('git commit --amend').join('; '), "C1'^4~1"]
+    ].forEach(function([setup, ref]) {
+      it('checks out the ancestor named by ' + ref, async function() {
+        var repo = new HeadlessGit();
+        await repo.sendCommand(setup + '; git checkout ' + ref);
+        expect(repo.gitEngine.exportTree().HEAD.target).toBe('C0');
+      });
+    });
+
+    it('prefers an exact commit ID containing a caret', async function() {
+      var repo = new HeadlessGit();
+      await repo.sendCommand('git commit --amend; '.repeat(4) + "git checkout C1'^4");
+      expect(repo.gitEngine.exportTree().HEAD.target).toBe("C1'^4");
+    });
+
+    it('rejects a malformed suffix on an existing branch', function() {
+      return runCommand('git branch fix-1; git checkout fix-1~1x', function(message) {
+        expect(message).toBe(intl.str('git-error-exist', { ref: 'fix-1~1x' }));
+      });
+    });
+
+    it('keeps branch names case sensitive even if they start like commit IDs', function() {
+      return runCommand('git branch C1-FIX; git checkout c1-fix~1', function(message) {
+        expect(message).toBe(intl.str('git-error-exist', { ref: 'c1-fix~1' }));
+      });
+    });
+  });
+
   describe('Switches', function() {
     it("to a commit with -d option", function () {
       return expectTreeAsync(
