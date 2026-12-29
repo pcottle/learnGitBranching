@@ -894,7 +894,7 @@ var commandConfig = {
 
         var validId = engine.validateBranchName(args[0]);
         engine.branch(validId, args[1]);
-        engine.checkout(validId);
+        engine.switchTo(validId);
         return;
       }
 
@@ -903,25 +903,18 @@ var commandConfig = {
         command.twoArgsImpliedHead(args, '-B');
 
         engine.forceBranch(args[0], args[1]);
-        engine.checkout(args[0]);
+        engine.switchTo(args[0]);
         return;
       }
 
       if (generalArgs.length === 1 && generalArgs[0] === '-') {
-        // get the heads last location
-        var lastPlace = engine.HEAD.get('lastLastTarget');
-        if (!lastPlace) {
-          throw new GitError({
-            msg: intl.str('git-result-nothing')
-          });
-        }
-        engine.HEAD.set('target', lastPlace);
+        engine.switchToPrevious();
         return;
       }
 
       command.validateArgBounds(generalArgs, 1, 1);
 
-      engine.checkout(engine.crappyUnescape(generalArgs[0]));
+      engine.switchTo(engine.crappyUnescape(generalArgs[0]));
     }
   },
 
@@ -1123,7 +1116,7 @@ var commandConfig = {
 
         let validId = engine.validateBranchName(args[0]);
         engine.branch(validId, args[1]);
-        engine.checkout(validId);
+        engine.switchTo(validId);
         return;
       }
       let fcOption = commandOptions['-C'];
@@ -1133,19 +1126,12 @@ var commandConfig = {
 
         let validId = engine.validateBranchName(args[0]);
         engine.forceBranch(validId, args[1]);
-        engine.checkout(validId);
+        engine.switchTo(validId);
         return;
       }
 
       if (generalArgs.length === 1 && generalArgs[0] === '-') {
-        // get the heads last location
-        var lastPlace = engine.HEAD.get('lastLastTarget');
-        if (!lastPlace) {
-          throw new GitError({
-            msg: intl.str('git-result-nothing')
-          });
-        }
-        engine.HEAD.set('target', lastPlace);
+        engine.switchToPrevious();
         return;
       }
 
@@ -1155,7 +1141,7 @@ var commandConfig = {
         command.validateArgBounds(generalArgs, 1, 1, '-d');
         // resolve down to a commit so that naming a branch (or tag) detaches
         // HEAD at that commit instead of attaching it to the branch
-        engine.checkout(
+        engine.switchTo(
           engine.getCommitFromRef(engine.crappyUnescape(generalArgs[0]))
         );
         return;
@@ -1174,7 +1160,7 @@ var commandConfig = {
         });
       }
 
-      engine.checkout(target);
+      engine.switchTo(target);
     }
   }
 };

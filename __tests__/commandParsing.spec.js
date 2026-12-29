@@ -294,6 +294,40 @@ describe('Command parsing', function() {
       });
     });
 
+    it('goes back with - to the last checkout, not the last place HEAD was', function() {
+      var diverged = 'git checkout -b side; git commit; git checkout main; ' +
+        'git commit; git checkout side; ';
+      return Promise.all([
+        [diverged + 'git rebase main', 'main'],
+        [diverged + 'git rebase main; git commit --amend', 'main'],
+        ['git checkout -b side; git checkout C1; git commit', 'side'],
+        ['git checkout -b side; git checkout C0; git commit; git switch main', 'C2'],
+        ['git checkout -b side; git checkout main; git checkout HEAD', 'side'],
+        ['git checkout -b side; git checkout main; git checkout main', 'main'],
+        ['git checkout -b side; git checkout C1; git checkout C1', 'side'],
+        ['git checkout -b side; git checkout HEAD~1', 'side'],
+        ['git fakeCreateRemote; git checkout -b side o/main; git commit; ' +
+          'git fakeTeamwork; git pull --rebase', 'main']
+      ].map(function(testCase) {
+        return expectSameTree(
+          testCase[0] + '; git checkout -',
+          testCase[0] + '; git checkout ' + testCase[1]
+        );
+      }));
+    });
+
+    it('does not go back with - to a branch that was deleted or renamed', function() {
+      return Promise.all([
+        'git checkout -b side; git checkout main; git branch -d side',
+        'git checkout -b side; git checkout main; git branch -m side other'
+      ].map(function(setup) {
+        return expectSameTree(
+          setup + '; git checkout -; git commit',
+          setup + '; git commit'
+        );
+      }));
+    });
+
     it('moves a branch with hg bookmark -r in either order', function() {
       return expectSameTree(
         'hg book -r C0 asd',
