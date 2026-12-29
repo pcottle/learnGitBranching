@@ -132,6 +132,16 @@ describe('Option parser', function() {
       expect(result.error.get('msg')).toContain('"--amend"');
     });
 
+    it('defaults a missing value only at the end of the command', function() {
+      var specs = OptionParser.normalizeOptions([
+        { names: ['--contains'], args: 1, defaultIfLast: 'HEAD' }, '-a'
+      ]);
+      var parse = words => OptionParser.parseArguments(specs, words);
+      expect(parse(['-a', '--contains']).options['--contains']).toEqual(['HEAD']);
+      expect(parse(['--contains', 'main']).options['--contains']).toEqual(['main']);
+      expect(parse(['--contains', '-a']).error).toBeTruthy();
+    });
+
     it('optionally takes a value', function() {
       expect(parse(['--maybe']).options['--maybe']).toEqual([]);
       expect(parse(['--maybe', 'x']).options['--maybe']).toEqual(['x']);

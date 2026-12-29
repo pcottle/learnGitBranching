@@ -39,6 +39,34 @@ describe('Git', function() {
     );
   });
 
+  describe('git branch --contains', function() {
+    var setup = 'git fakeCreateRemote; git branch behind C0; ';
+
+    [
+      ['--contains HEAD', '* main\n'],
+      ['--contains', '* main\n'],
+      ['-r --contains', 'o/main\n'],
+      ['-r --contains C1', 'o/main\n'],
+      ['--all --contains C1', '* main\no/main\n']
+    ].forEach(function(test) {
+      it('lists matching branches for ' + test[0], function() {
+        return runCommand(setup + 'git branch ' + test[0], function(message) {
+          expect(message).toBe(test[1]);
+        });
+      });
+    });
+
+    it('continues after a commit that only a tag points to', async function() {
+      var HeadlessGit = require('../src/js/git/headless').HeadlessGit;
+      var repo = new HeadlessGit();
+      await repo.sendCommand(
+        'git checkout C0; git commit; git tag saved; git checkout main; ' +
+        'git branch --contains saved; git branch next'
+      );
+      expect(repo.gitEngine.exportTree().branches.next.target).toBe('C1');
+    });
+  });
+
   it('handles branch -m rename of another branch', function() {
     return expectTreeAsync(
       'git branch banana C0; git branch -m banana apple',

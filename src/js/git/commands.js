@@ -56,6 +56,13 @@ var assertNotCheckedOut = function(engine, ref) {
   }
 };
 
+var branchesToList = function(engine, options) {
+  if (options['-a']) {
+    return engine.getBranches();
+  }
+  return options['-r'] ? engine.getRemoteBranches() : engine.getLocalBranches();
+};
+
 var assertIsBranch = function(engine, ref) {
   assertIsRef(engine, ref);
   var obj = engine.resolveID(ref);
@@ -497,7 +504,7 @@ var commandConfig = {
       { names: ['-a', '--all'] },
       { names: ['-r', '--remotes'] },
       { names: ['-u', '--set-upstream-to'], args: 1 },
-      { names: ['--contains'], args: 1 }
+      { names: ['--contains'], args: 1, defaultIfLast: 'HEAD' }
     ],
     execute: function(engine, command) {
       var commandOptions = command.getOptionsMap();
@@ -533,7 +540,13 @@ var commandConfig = {
       if (commandOptions['--contains']) {
         args = commandOptions['--contains'];
         command.validateArgBounds(args, 1, 1, '--contains');
-        engine.printBranchesWithout(args[0]);
+        var commit = engine.getCommitFromRef(args[0]);
+        var matches = branchesToList(engine, commandOptions).filter(branch =>
+          engine.isUpstreamOf(commit, branch.target)
+        );
+        if (matches.length) {
+          engine.printBranches(matches);
+        }
         return;
       }
 
@@ -573,15 +586,7 @@ var commandConfig = {
       }
 
       if (generalArgs.length === 0) {
-        var branches;
-        if (commandOptions['-a']) {
-          branches = engine.getBranches();
-        } else if (commandOptions['-r']) {
-          branches = engine.getRemoteBranches();
-        } else {
-          branches = engine.getLocalBranches();
-        }
-        engine.printBranches(branches);
+        engine.printBranches(branchesToList(engine, commandOptions));
         return;
       }
 

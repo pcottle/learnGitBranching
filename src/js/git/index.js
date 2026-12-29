@@ -914,17 +914,6 @@ GitEngine.prototype.getLocalBranches = function() {
   });
 };
 
-GitEngine.prototype.printBranchesWithout = function(without) {
-  var commitToBranches = this.getUpstreamBranchSet();
-  var commitID = this.getCommitFromRef(without).get('id');
-
-  var toPrint = commitToBranches[commitID].map(function (branchJSON) {
-    branchJSON.selected = this.HEAD.get('target').get('id') == branchJSON.id;
-    return branchJSON;
-  }, this);
-  this.printBranches(toPrint);
-};
-
 GitEngine.prototype.printBranches = function(branches) {
   var result = '';
   branches.forEach(branch => {
