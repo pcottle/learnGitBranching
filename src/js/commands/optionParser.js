@@ -29,6 +29,8 @@
  * (`git commit -m -a` is an error, not a commit with the message "-a"); a
  * value that starts with "-" can be attached instead (--message=-a, -m-a).
  * With `args: 1` a missing value is an error, with `args: '?'` it is not.
+ * `defaultIfLast` supplies a value only at the end of the command, as in
+ * `git branch -r --contains`. An option in place of the value is still an error.
  */
 var intl = require('../intl');
 var Errors = require('../util/errors');
@@ -64,7 +66,11 @@ function normalizeOptions(declared) {
       }
       seen[name] = true;
     });
-    return { names: spec.names.slice(), args: args };
+    var normalized = { names: spec.names.slice(), args: args };
+    if (spec.defaultIfLast !== undefined) {
+      normalized.defaultIfLast = spec.defaultIfLast;
+    }
+    return normalized;
   });
 }
 
@@ -129,6 +135,8 @@ function parseArguments(specs, words) {
       if (upcoming !== undefined && !looksLikeOption(upcoming)) {
         record(spec, [upcoming]);
         i++;
+      } else if (upcoming === undefined && spec.defaultIfLast !== undefined) {
+        record(spec, [spec.defaultIfLast]);
       } else if (spec.args === ARGS_OPTIONAL) {
         record(spec, []);
       } else {
