@@ -1,6 +1,7 @@
 var createDeferred = require('../util/promise').createDeferred;
 var React = require('react');
 var ReactDOM = require('react-dom');
+var _ = require('underscore');
 
 var util = require('../util');
 var Main = require('../app');
@@ -201,6 +202,17 @@ class Level extends Sandbox {
     });
   }
 
+  getGoalWindowText(onlyMain) {
+    var reason = intl.getGoalCheckReason(this.level);
+    if (!reason) {
+      return (onlyMain) ? intl.str('goal-only-main') : undefined;
+    }
+    var why = intl.str('goal-check-reason', { reason: _.escape(reason) });
+    return (onlyMain) ?
+      [intl.str('goal-only-main'), why].join('<br/><br/>') :
+      [why, intl.str('hide-goal')].join('<br/><br/>');
+  }
+
   initGoalVisualization() {
     var onlyMain = TreeCompare.onlyMainCompared(this.level);
     // first we make the goal visualization holder. it starts off at a size
@@ -210,7 +222,7 @@ class Level extends Sandbox {
       height: $(window).height()
     }) || {};
     this.goalCanvasHolder = new CanvasTerminalHolder({
-      text: (onlyMain) ? intl.str('goal-only-main') : undefined,
+      text: this.getGoalWindowText(onlyMain),
       parent: this,
       width: goalSize.width,
       height: goalSize.height

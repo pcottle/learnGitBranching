@@ -36,6 +36,12 @@ async function translateLevels(locale) {
             updated = true;
         }
 
+        // Translate goalCheckReason
+        if (level.goalCheckReason && level.goalCheckReason.en_US && !level.goalCheckReason[locale]) {
+            level.goalCheckReason[locale] = await translate(level.goalCheckReason.en_US, locale);
+            updated = true;
+        }
+
         // Translate startDialog
         if (level.startDialog && level.startDialog.en_US && !level.startDialog[locale]) {
             const translatedDialog = await translateDialog(level.startDialog.en_US, locale);
@@ -120,7 +126,7 @@ function getLevelTranslationStatus(locale, levelFiles) {
 
         if (levelData && levelData.level) {
             const level = levelData.level;
-            const fields = ['name', 'hint', 'startDialog'];
+            const fields = ['name', 'hint', 'goalCheckReason', 'startDialog'];
             fields.forEach(field => {
                 if (level[field] && level[field].en_US) {
                     total++;
@@ -176,6 +182,7 @@ function listLocales() {
             const level = levelData.level;
             if (level.name) Object.keys(level.name).forEach(locale => allLocales.add(locale));
             if (level.hint) Object.keys(level.hint).forEach(locale => allLocales.add(locale));
+            if (level.goalCheckReason) Object.keys(level.goalCheckReason).forEach(locale => allLocales.add(locale));
             if (level.startDialog) Object.keys(level.startDialog).forEach(locale => allLocales.add(locale));
         }
     }

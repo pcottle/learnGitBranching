@@ -148,6 +148,21 @@ exports.getHint = function(level) {
   return getIntlKey(level, 'hint');
 };
 
+/**
+ * Optional sentence explaining why a level is checked differently from
+ * "match the goal tree exactly". Returns undefined when the level has none.
+ */
+exports.getGoalCheckReason = function(level) {
+  var reasons = level && level.goalCheckReason;
+  if (!reasons) {
+    return undefined;
+  }
+  var locale = LocaleStore.getLocale();
+  return reasons[locale] ||
+    reasons[fallbackMap[locale]] ||
+    reasons[getDefaultLocale()];
+};
+
 exports.getName = function(level) {
   if (!getIntlKey(level, 'name')) {
     return getIntlKey(level, 'name', getDefaultLocale()) + ' -- ' + str('error-untranslated');

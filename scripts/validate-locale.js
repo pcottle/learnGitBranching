@@ -100,6 +100,13 @@ function checkLevelFile(filePath) {
     }
   }
 
+  // Check goalCheckReason (optional field)
+  if (level.goalCheckReason && typeof level.goalCheckReason === 'object') {
+    if (level.goalCheckReason[locale] === undefined) {
+      issues.push('missing goalCheckReason');
+    }
+  }
+
   // Check startDialog
   if (level.startDialog && typeof level.startDialog === 'object') {
     if (level.startDialog[locale] === undefined) {
