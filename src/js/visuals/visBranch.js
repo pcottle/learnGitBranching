@@ -4,18 +4,13 @@ var VisBase = require('../visuals/visBase').VisBase;
 var TreeCompare = require('../graph/treeCompare');
 
 // Accessible, high-contrast color palette (WCAG AA compliant)
-// Colors chosen for maximum distinguishability and accessibility
+// Colors chosen for maximum distinguishability and accessibility.
+// Must not contain any color from BRANCH_NAME_COLOR_MAP below, otherwise a
+// custom branch can look the same as e.g. main or develop.
 const BRANCH_COLOR_PALETTE = [
-  // Blue, Orange, Green, Red, Purple, Teal, Brown, Pink, Gray
-  '#0074D9', // Blue
   '#FF851B', // Orange
-  '#2ECC40', // Green
   '#FF4136', // Red
-  '#B10DC9', // Purple
-  '#39CCCC', // Teal
   '#8B4513', // Brown
-  '#F012BE', // Pink
-  // Additional high-contrast, accessible colors
   '#0055A4', // Deep Blue
   '#FFD700', // Gold (Yellow, high contrast on dark)
   '#228B22', // Forest Green
@@ -30,9 +25,7 @@ const BRANCH_COLOR_PALETTE = [
   '#8A2BE2', // Blue Violet
   '#556B2F', // Dark Olive Green
   '#FF6347', // Tomato
-  '#4682B4', // Steel Blue
   '#B22222', // Firebrick
-  '#00FF7F', // Spring Green
   '#483D8B', // Dark Slate Blue
 ];
 

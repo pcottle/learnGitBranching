@@ -27,6 +27,12 @@ describe('visBranch', function() {
       var color2 = VisBranch.randomHueString('my-branch');
       expect(color1).toEqual(color2);
     });
+
+    it('should never give a custom branch the color of a well-known branch', function() {
+      Object.values(VisBranch.BRANCH_NAME_COLOR_MAP).forEach(function(color) {
+        expect(VisBranch.BRANCH_COLOR_PALETTE).not.toContain(color);
+      });
+    });
   });
 
 });
