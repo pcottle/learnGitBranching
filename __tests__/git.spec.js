@@ -279,6 +279,67 @@ describe('Git', function() {
     );
   });
 
+  it('Interactive rebase without explicit order preserves base-to-tip order', function() {
+    return expectTreeAsync(
+      'gc;gc;git rebase -i C0 --interactive-test',
+      '{"branches":{"main":{"target":"C3\'","id":"main","remoteTrackingBranchID":null}},"commits":{"C0":{"parents":[],"id":"C0","rootCommit":true},"C1":{"parents":["C0"],"id":"C1"},"C2":{"parents":["C1"],"id":"C2"},"C3":{"parents":["C2"],"id":"C3"},"C1\'":{"parents":["C0"],"id":"C1\'"},"C2\'":{"parents":["C1\'"],"id":"C2\'"},"C3\'":{"parents":["C2\'"],"id":"C3\'"}},"tags":{},"HEAD":{"target":"main","id":"HEAD"}}'
+    );
+  });
+
+  it('Interactive rebase across a merge diamond matches git rebase without duplicates', async function() {
+    var HeadlessGit = require('../src/js/git/headless').HeadlessGit;
+    var setup = 'git commit; git checkout -b side; git commit; git checkout main; git commit; ' +
+      'git merge side; git checkout -b target C1; git commit; git checkout main';
+    var repo = new HeadlessGit();
+    await repo.sendCommand(setup);
+
+    var ids = repo.gitEngine.getInteractiveRebaseCommits('target', 'HEAD').map(function(c) {
+      return c.get('id');
+    });
+    expect(ids).toEqual(['C3', 'C4', 'C2']);
+
+    var interactiveRepo = new HeadlessGit();
+    await interactiveRepo.sendCommand(setup + '; git rebase -i target --interactive-test');
+    var normalRepo = new HeadlessGit();
+    await normalRepo.sendCommand(setup + '; git rebase target');
+    expect(JSON.parse(decodeURIComponent(interactiveRepo.gitEngine.printTree()))).toEqual(
+      JSON.parse(decodeURIComponent(normalRepo.gitEngine.printTree()))
+    );
+  });
+
+  it('Interactive rebase keeps children before parents when commit IDs are out of order', async function() {
+    var HeadlessGit = require('../src/js/git/headless').HeadlessGit;
+    var repo = new HeadlessGit();
+    await repo.sendCommand(
+      'gc; gc; gc; git checkout -b one C1; git cherry-pick C4; git cherry-pick C2; ' +
+      'git checkout -b other C4\'; git commit; git merge one'
+    );
+
+    var ids = repo.gitEngine.getInteractiveRebaseCommits('C1', 'HEAD').map(function(c) {
+      return c.get('id');
+    });
+    expect(ids).toEqual(['C2\'', 'C5', 'C4\'']);
+  });
+
+  it('Interactive rebase completes quickly on a deep ladder of merges', async function() {
+    var HeadlessGit = require('../src/js/git/headless').HeadlessGit;
+    var cmds = [];
+    for (var i = 0; i < 25; i++) {
+      cmds.push('git checkout -b b' + i + ' HEAD');
+      cmds.push('git commit');
+      cmds.push('git checkout main');
+      cmds.push('git commit');
+      cmds.push('git merge b' + i);
+    }
+    var repo = new HeadlessGit();
+    await repo.sendCommand(cmds.join('; '));
+
+    var commits = repo.gitEngine.getInteractiveRebaseCommits('C0', 'HEAD');
+    var ids = commits.map(function(c) { return c.get('id'); });
+    expect(ids.length).toBe(51);
+    expect(new Set(ids).size).toBe(51);
+  });
+
   it('Rebases reordered commits in their new order', function() {
     return expectTreeAsync(
       'gc;gc;gc;gc;git branch one C1;git branch two C1;git branch three C1;git rebase C2 three;git checkout one;git cherry-pick C4 C3 C2; git checkout two; git cherry-pick C5; git rebase two one',
@@ -815,6 +876,46 @@ describe('Git', function() {
       return runCommand('git checkout -b side C1; git commit; git checkout main; git commit; git tag v1 C3; git merge side; git describe', function(commandMsg) {
         expect(commandMsg).toBe('v1-2-gC4');
       });
+    });
+
+    it('prefers the higher-ID tag across a merge diamond', function() {
+      return runCommand(
+        'git checkout -b side C1; git commit; git tag v1; git checkout main; git commit; git tag v2; git merge side; git describe',
+        function(commandMsg) {
+          expect(commandMsg).toBe('v2-2-gC4');
+        }
+      );
+    });
+
+    it('completes quickly on a deep ladder of merges', async function() {
+      var HeadlessGit = require('../src/js/git/headless').HeadlessGit;
+      var cmds = [];
+      for (var i = 0; i < 25; i++) {
+        cmds.push('git checkout -b b' + i + ' HEAD');
+        cmds.push('git commit');
+        cmds.push('git checkout main');
+        cmds.push('git commit');
+        cmds.push('git merge b' + i);
+      }
+      var repo = new HeadlessGit();
+      await repo.sendCommand(cmds.join('; '));
+
+      var noTagMsg;
+      try {
+        repo.gitEngine.describe('HEAD');
+      } catch (e) {
+        noTagMsg = e.getMsg();
+      }
+      expect(noTagMsg).toBe('Fatal: no tags found upstream');
+
+      await repo.sendCommand('git tag v1 C0');
+      var taggedMsg;
+      try {
+        repo.gitEngine.describe('HEAD');
+      } catch (e) {
+        taggedMsg = e.getMsg();
+      }
+      expect(taggedMsg).toBe('v1-76-gC76');
     });
   });
 

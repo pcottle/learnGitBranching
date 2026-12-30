@@ -2387,22 +2387,7 @@ GitEngine.prototype.getUpstreamDiffFromSet = function(stopSet, location) {
 
 GitEngine.prototype.getInteractiveRebaseCommits = function(targetSource, currentLocation) {
   var stopSet = Graph.getUpstreamSet(this, targetSource);
-  var toRebaseRough = [];
-
-  // standard BFS
-  var pQueue = [this.getCommitFromRef(currentLocation)];
-
-  while (pQueue.length) {
-    var popped = pQueue.pop();
-
-    if (stopSet[popped.get('id')]) {
-      continue;
-    }
-
-    toRebaseRough.push(popped);
-    pQueue = pQueue.concat(popped.get('parents'));
-    pQueue.sort(this.dateSortFunc);
-  }
+  var toRebaseRough = Graph.bfsFromLocationWithSet(this, currentLocation, stopSet);
 
   // throw out merge's real fast and see if we have anything to do
   var toRebase = [];
@@ -2436,8 +2421,8 @@ GitEngine.prototype.rebaseInteractiveTest = function(targetSource, currentLocati
   var rebaseOrder;
   if (options['interactiveTest'].length === 0) {
     // If no commits were explicitly specified for the rebase, act like the user didn't change anything
-    // in the rebase dialog and hit confirm
-    rebaseOrder = toRebase;
+    // in the rebase dialog and hit confirm (InteractiveRebaseView reverses toRebase to base-to-tip order)
+    rebaseOrder = toRebase.slice().reverse();
   } else {
     // Get the list and order of commits specified
     var idsToRebase = options['interactiveTest'][0].split(',');
@@ -2867,6 +2852,8 @@ GitEngine.prototype.describe = function(ref) {
   });
 
   var pQueue = [startCommit];
+  var queued = {};
+  queued[startCommit.get('id')] = true;
   var foundTag;
   while (pQueue.length) {
     var popped = pQueue.pop();
@@ -2878,8 +2865,18 @@ GitEngine.prototype.describe = function(ref) {
 
     var parents = popped.get('parents');
     if (parents && parents.length) {
-      pQueue = pQueue.concat(parents);
-      pQueue.sort(this.dateSortFunc);
+      var added = false;
+      parents.forEach(function(parent) {
+        var parentID = parent.get('id');
+        if (!queued[parentID]) {
+          queued[parentID] = true;
+          pQueue.push(parent);
+          added = true;
+        }
+      });
+      if (added) {
+        pQueue.sort(this.dateSortFunc);
+      }
     }
   }
 
