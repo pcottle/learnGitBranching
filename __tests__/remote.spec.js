@@ -1,5 +1,7 @@
 var base = require('./base');
 var intl = require('../src/js/intl');
+var HeadlessGit = require('../src/js/git/headless').HeadlessGit;
+var TreeCompare = require('../src/js/graph/treeCompare');
 var expectTreeAsync = base.expectTreeAsync;
 var runCommand = base.runCommand;
 
@@ -263,6 +265,90 @@ describe('Git Remotes', function() {
       'git fakeCreateRemote; git switch -t -c foo o/main; git commit; go main; git push origin foo',
       '{"branches":{"main":{"target":"C1","id":"main","remoteTrackingBranchID":"o/main"},"o/main":{"target":"C2","id":"o/main","remoteTrackingBranchID":null},"foo":{"target":"C2","id":"foo","remoteTrackingBranchID":"o/main"}},"commits":{"C0":{"parents":[],"id":"C0","rootCommit":true},"C1":{"parents":["C0"],"id":"C1"},"C2":{"parents":["C1"],"id":"C2"}},"HEAD":{"target":"main","id":"HEAD"},"originTree":{"branches":{"main":{"target":"C2","id":"main","remoteTrackingBranchID":null}},"commits":{"C0":{"parents":[],"id":"C0","rootCommit":true},"C1":{"parents":["C0"],"id":"C1"},"C2":{"parents":["C1"],"id":"C2"}},"HEAD":{"target":"main","id":"HEAD"}}}'
     );
+  });
+
+  describe('git push -u', function() {
+    var pushAndExport = async function(command) {
+      var headless = new HeadlessGit();
+      var commands = await new Promise(function(resolve) {
+        headless.sendCommand(command, { resolve: resolve });
+      });
+      var tree = headless.gitEngine.exportTree();
+      return {
+        error: commands[commands.length - 1].get('error'),
+        result: commands[commands.length - 1].get('result'),
+        upstream: tree.branches.foo.remoteTrackingBranchID,
+        local: tree.branches,
+        origin: tree.originTree.branches
+      };
+    };
+
+    var setup = 'git fakeCreateRemote; git checkout -b foo; git commit; ';
+    [
+      ['tracks a new remote branch', 'git push -u origin foo', 'foo'],
+      ['accepts --set-upstream', 'git push --set-upstream origin foo:main', 'main'],
+      ['tracks the destination of a refspec', 'git push -u origin foo:main', 'main'],
+      ['tracks for the branch HEAD is on', 'git push -u origin HEAD:main', 'main'],
+      ['combines with --force', 'git fakeTeamwork; git push -uf origin foo:main', 'main'],
+      ['replaces existing tracking', 'git branch -u o/main; git push -u origin foo', 'foo']
+    ].forEach(function(test) {
+      it(test[0], async function() {
+        var state = await pushAndExport(setup + test[1]);
+        expect(state.error).toBeFalsy();
+        expect(state.upstream).toBe('o/' + test[2]);
+        expect(state.origin[test[2]].target).toBe(state.local.foo.target);
+        expect(state.local['o/' + test[2]].target).toBe(state.local.foo.target);
+      });
+    });
+
+    it('leaves main on the remote alone when replacing tracking', async function() {
+      var state = await pushAndExport(setup + 'git branch -u o/main; git push -u origin foo');
+      expect(state.origin.main.target).toBe('C1');
+    });
+
+    ['-u', '-u --force'].forEach(function(flags) {
+      it('sets the upstream with ' + flags + ' when there is nothing to push', async function() {
+        var state = await pushAndExport(
+          setup + 'git push origin foo:bar; git push ' + flags + ' origin foo:bar'
+        );
+        expect(state.error).toBeFalsy();
+        expect(state.result).toBe(intl.str('git-error-origin-fetch-uptodate'));
+        expect(state.upstream).toBe('o/bar');
+      });
+    });
+
+    it('does not say up to date when it creates a remote branch without new commits', async function() {
+      var state = await pushAndExport('git fakeCreateRemote; git checkout -b foo; git push -u origin foo');
+      expect(state.error).toBeFalsy();
+      expect(state.result).toBeFalsy();
+      expect(state.upstream).toBe('o/foo');
+      expect(state.origin.foo.target).toBe('C1');
+    });
+
+    it('does not set the upstream when the push is rejected', async function() {
+      var state = await pushAndExport(setup + 'git fakeTeamwork; git push -u origin foo:main');
+      expect(state.error.get('msg')).toBe(intl.str('git-error-origin-push-no-ff'));
+      expect(state.upstream).toBeFalsy();
+    });
+
+    ['git push -u origin foo~0:bar', 'git checkout C2; git push -u origin HEAD:bar'].forEach(function(command) {
+      it('does not set an upstream for a commit: ' + command, async function() {
+        var state = await pushAndExport(setup + command);
+        expect(state.error).toBeFalsy();
+        expect(state.origin.bar.target).toBe('C2');
+        expect(state.upstream).toBeFalsy();
+      });
+    });
+
+    it('solves the remote tracking level', async function() {
+      var level = require('../src/levels/remote/tracking').level;
+      var headless = new HeadlessGit();
+      headless.gitEngine.loadTreeFromString(level.startTree);
+      await headless.sendCommand(
+        'git checkout -b side; git commit; git pull --rebase origin main; git push -u origin side:main'
+      );
+      expect(TreeCompare.dispatchFromLevel(level, headless.gitEngine.printTree())).toBe(true);
+    });
   });
 
   it('will push to a new remote branch if tracking was previously set up but remote branch was merged on origin', function() {
