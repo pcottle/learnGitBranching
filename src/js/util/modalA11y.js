@@ -44,8 +44,19 @@ function setBackgroundInert(bodyChildren, inert) {
   });
 }
 
+// True while some other modal view is still on screen, so hiding one dialog
+// does not make the page behind a stacked dialog reachable again.
+function hasOtherShownModal(bodyChildren, modalEl) {
+  return Array.from(bodyChildren || []).some(function(child) {
+    return child !== modalEl &&
+      isModalView(child) &&
+      child.classList.contains('show');
+  });
+}
+
 module.exports = {
   setModalHidden: setModalHidden,
   setModalShown: setModalShown,
-  setBackgroundInert: setBackgroundInert
+  setBackgroundInert: setBackgroundInert,
+  hasOtherShownModal: hasOtherShownModal
 };

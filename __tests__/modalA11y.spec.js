@@ -74,6 +74,17 @@ describe('modal accessibility', function() {
     expect(sibling.hasAttribute('inert')).toBe(false);
   });
 
+  it('reports whether another modal is still shown', function() {
+    var hiding = fakeEl(['modalView', 'show']);
+    var stillShown = fakeEl(['modalView', 'show']);
+    var sibling = fakeEl(['box']);
+
+    expect(modalA11y.hasOtherShownModal([hiding, stillShown, sibling], hiding))
+      .toBe(true);
+    expect(modalA11y.hasOtherShownModal([hiding, sibling], hiding))
+      .toBe(false);
+  });
+
   it('keeps a hidden modal inert across a hide/show/hide cycle', function() {
     var modal = fakeEl(['modalView']);
 

@@ -301,7 +301,9 @@ class ModalView {
       modalA11y.setModalShown(this.el);
       this.stealKeyboard();
     } else {
-      modalA11y.setBackgroundInert(document.body.children, false);
+      if (!modalA11y.hasOtherShownModal(document.body.children, this.el)) {
+        modalA11y.setBackgroundInert(document.body.children, false);
+      }
       modalA11y.setModalHidden(this.el);
       this.releaseKeyboard();
     }
