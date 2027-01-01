@@ -231,10 +231,14 @@ class ModalView {
     this.className = 'modalView box horizontal center transitionOpacityLinear';
     this.el = document.createElement(this.tagName);
     this.el.className = this.className;
+    // the dialog element itself takes focus when a closing child dialog has
+    // no opener left to return to (see restoreFocus)
+    this.el.setAttribute('tabindex', '-1');
     this.$el = $(this.el);
     this.template = _.template($('#modal-view-template').html());
 
     this.shown = false;
+    this.opener = null;
     this.render();
     // the modal starts hidden (opacity 0); keep it out of the accessibility
     // tree and the tab order until show() flips it on (issue #960)
@@ -274,6 +278,9 @@ class ModalView {
   onKeyUp(e) { e.preventDefault(); }
 
   show() {
+    if (!this.shown) {
+      this.opener = modalA11y.getOpener();
+    }
     this.toggleZ(true);
     process.nextTick(function() {
       this.toggleShow(true);
@@ -285,6 +292,7 @@ class ModalView {
     setTimeout(function() {
       if (!this.shown) {
         this.toggleZ(false);
+        modalA11y.setModalHidden(this.el);
       }
     }.bind(this), this.getAnimationTime());
   }
@@ -304,8 +312,10 @@ class ModalView {
       if (!modalA11y.hasOtherShownModal(document.body.children, this.el)) {
         modalA11y.setBackgroundInert(document.body.children, false);
       }
-      modalA11y.setModalHidden(this.el);
+      modalA11y.setModalClosing(this.el);
       this.releaseKeyboard();
+      modalA11y.restoreFocus(this.opener, document.body.children, this.el);
+      this.opener = null;
     }
 
     this.shown = value;
