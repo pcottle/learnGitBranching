@@ -1215,7 +1215,8 @@ GitEngine.prototype.push = function(options) {
     });
   }
 
-  if (!this.origin.doesRefExist(options.destination)) {
+  var isNewOnOrigin = !this.origin.doesRefExist(options.destination);
+  if (isNewOnOrigin) {
     this.makeBranchOnOriginAndTrack(
       options.destination,
       this.getCommitFromRef(sourceBranch)
@@ -1240,6 +1241,20 @@ GitEngine.prototype.push = function(options) {
     );
   }
 
+  // like git, only a local branch (or HEAD on one) can get an upstream
+  var branchToTrack = options.setUpstream && this.getOneBeforeCommit(options.source);
+  if (branchToTrack &&
+      (branchToTrack.get('type') !== 'branch' || branchToTrack.getIsRemote())) {
+    branchToTrack = null;
+  }
+  var setUpstreamIfNeeded = function() {
+    var remoteBranch = this.resolveID(ORIGIN_PREFIX + options.destination);
+    if (branchToTrack &&
+        branchToTrack.getRemoteTrackingBranchID() !== remoteBranch.get('id')) {
+      this.setLocalToTrackRemote(branchToTrack, remoteBranch);
+    }
+  }.bind(this);
+
   var commitsToMake = this.getTargetGraphDifference(
     this.origin,
     this,
@@ -1250,6 +1265,15 @@ GitEngine.prototype.push = function(options) {
     }
   );
   if (!commitsToMake.length) {
+    if (options.setUpstream && (!options.force ||
+        this.getCommitFromRef(sourceBranch).id === this.getCommitFromRef(branchOnRemote).id)) {
+      // no commits to push, but -u still sets the upstream
+      setUpstreamIfNeeded();
+      if (!isNewOnOrigin) {
+        this.command.setResult(intl.str('git-error-origin-fetch-uptodate'));
+      }
+      return;
+    }
     if (!options.force) {
       // We are already up to date, and we can't be deleting
       // either since we don't have --force
@@ -1327,6 +1351,7 @@ GitEngine.prototype.push = function(options) {
   chain = chain.then(function() {
     var localCommit = this.getCommitFromRef(sourceLocation);
     this.setTargetLocation(this.resolveID(ORIGIN_PREFIX + options.destination), localCommit);
+    setUpstreamIfNeeded();
     return this.animationFactory.playRefreshAnimation(this.gitVisuals);
   }.bind(this));
 

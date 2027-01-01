@@ -923,7 +923,8 @@ var commandConfig = {
     descriptionKey: 'command-description-push',
     options: [
       { names: ['--force', '-f'] },
-      { names: ['--delete', '-d'] }
+      { names: ['--delete', '-d'] },
+      { names: ['-u', '--set-upstream'] }
     ],
     execute: function(engine, command) {
       if (!engine.hasOrigin()) {
@@ -939,6 +940,7 @@ var commandConfig = {
       var commandOptions = command.getOptionsMap();
       var force = !!commandOptions['--force'];
       var isDelete = !!commandOptions['--delete'];
+      var setUpstream = !!commandOptions['-u'];
 
       // git push is pretty complex in terms of
       // the arguments it wants as well... get ready!
@@ -993,8 +995,10 @@ var commandConfig = {
         source = sourceObj.get('id');
 
         // HOWEVER we push to either the remote tracking branch we have
-        // OR a new named branch if we aren't tracking anything
-        if (sourceObj.getRemoteTrackingBranchID &&
+        // OR a new named branch if we aren't tracking anything. With -u and a
+        // branch name the current tracking is about to be replaced, so skip it
+        if (!(setUpstream && firstArg) &&
+            sourceObj.getRemoteTrackingBranchID &&
             sourceObj.getRemoteTrackingBranchID()) {
           assertBranchIsRemoteTracking(engine, source);
           var remoteBranch = sourceObj.getRemoteTrackingBranchID();
@@ -1012,7 +1016,8 @@ var commandConfig = {
         // are always, always strings. very important :D
         destination: destination,
         source: source,
-        force: force
+        force: force,
+        setUpstream: setUpstream
       });
     }
   },
