@@ -1265,7 +1265,7 @@ GitEngine.prototype.push = function(options) {
     }
   );
   if (!commitsToMake.length) {
-    if (branchToTrack && (!options.force ||
+    if (options.setUpstream && (!options.force ||
         this.getCommitFromRef(sourceBranch).id === this.getCommitFromRef(branchOnRemote).id)) {
       // no commits to push, but -u still sets the upstream
       setUpstreamIfNeeded();
