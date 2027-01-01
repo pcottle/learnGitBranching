@@ -10,6 +10,7 @@ var debounce = require('../util/debounce');
 var throttle = require('../util/throttle');
 var { createEvents } = require('../util/eventEmitter');
 var sharing = require('../util/sharing');
+var modalA11y = require('../util/modalA11y');
 
 // ModalTerminal uses .draggable(); load it here rather than relying on
 // rebaseView.js, which is only required lazily when `git rebase -i` runs.
@@ -235,6 +236,9 @@ class ModalView {
 
     this.shown = false;
     this.render();
+    // the modal starts hidden (opacity 0); keep it out of the accessibility
+    // tree and the tab order until show() flips it on (issue #960)
+    modalA11y.setModalHidden(this.el);
   }
 
   $(selector) {
@@ -293,16 +297,12 @@ class ModalView {
     if (this.shown === value) { return; }
 
     if (value) {
-      Array.from(document.body.children).forEach(function(child) {
-        if (child.classList.contains('modalView')) return;
-        if (!child.hasAttribute('inert')) child.setAttribute('inert', '');
-      });
+      modalA11y.setBackgroundInert(document.body.children, true);
+      modalA11y.setModalShown(this.el);
       this.stealKeyboard();
     } else {
-      Array.from(document.body.children).forEach(function(child) {
-        if (child.classList.contains('modalView')) return;
-        if (child.hasAttribute('inert')) child.removeAttribute('inert');
-      });
+      modalA11y.setBackgroundInert(document.body.children, false);
+      modalA11y.setModalHidden(this.el);
       this.releaseKeyboard();
     }
 
