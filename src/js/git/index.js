@@ -3111,7 +3111,8 @@ GitEngine.prototype.addFiles = function(paths) {
 // git restore: undo working-dir / staging changes without touching history
 GitEngine.prototype.restoreFiles = function(paths, options) {
   options = options || {};
-  var targets = (paths && paths.length) ? paths : Object.keys(this.workingChanges);
+  var targets = (paths && paths.length && paths.indexOf('.') === -1) ?
+    paths : Object.keys(this.workingChanges);
   targets.forEach(function(path) {
     if (this.workingChanges[path] === undefined) {
       return;
