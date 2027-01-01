@@ -1611,20 +1611,7 @@ GitEngine.prototype.pullFinishWithRebase = function(
       return this.animationFactory.playRefreshAnimation(this.gitVisuals);
     }
 
-    try {
-      return this.rebase(remoteBranch, localBranch, pendingFetch);
-    } catch (err) {
-      this.filterError(err);
-      if (err.getMsg() !== intl.str('git-error-rebase-none')) {
-        throw err;
-      }
-      this.setTargetLocation(
-        localBranch,
-        this.getCommitFromRef(remoteBranch)
-      );
-      this.checkout(localBranch);
-      return this.animationFactory.playRefreshAnimation(this.gitVisuals);
-    }
+    return this.rebase(remoteBranch, localBranch, pendingFetch);
   }.bind(this));
   chain = chain.catch(catchShortCircuit);
 
@@ -2587,9 +2574,8 @@ GitEngine.prototype.rebaseFinish = function(
 
   var toRebase = this.filterRebaseCommits(toRebaseRough, stopSet, options);
   if (!toRebase.length) {
-    throw new GitError({
-      msg: intl.str('git-error-rebase-none')
-    });
+    // like git, still move to the target when there is nothing left to replay
+    this.command.setResult(intl.str('git-error-rebase-none'));
   }
 
   chain = this.animationFactory.highlightEachWithPromise(
