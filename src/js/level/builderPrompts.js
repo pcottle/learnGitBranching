@@ -25,8 +25,13 @@ function shouldAskForStartDialog(options, startDialogObj) {
   return !options.noPrompts && startDialogObj === undefined;
 }
 
+function shouldShowStartDialog(options, startDialog) {
+  return Boolean(startDialog) && !(options && options.noPrompts);
+}
+
 module.exports = {
   parseBuilderFlags: parseBuilderFlags,
   shouldAskForHint: shouldAskForHint,
-  shouldAskForStartDialog: shouldAskForStartDialog
+  shouldAskForStartDialog: shouldAskForStartDialog,
+  shouldShowStartDialog: shouldShowStartDialog
 };

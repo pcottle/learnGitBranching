@@ -1,4 +1,4 @@
-var { parseBuilderFlags, shouldAskForHint, shouldAskForStartDialog } =
+var { parseBuilderFlags, shouldAskForHint, shouldAskForStartDialog, shouldShowStartDialog } =
   require('../src/js/level/builderPrompts');
 var SandboxCommands = require('../src/js/sandbox/commands');
 
@@ -41,5 +41,13 @@ describe('Level builder options', function() {
     expect(shouldAskForStartDialog({ noPrompts: false }, undefined)).toBe(true);
     expect(shouldAskForStartDialog({ noPrompts: false }, {})).toBe(false);
     expect(shouldAskForStartDialog({ noPrompts: true }, undefined)).toBe(false);
+  });
+
+  it('does not open a stored start dialog with --noPrompts', function() {
+    var startDialog = { en_US: { childViews: [] } };
+    expect(shouldShowStartDialog({ noPrompts: false }, startDialog)).toBe(true);
+    expect(shouldShowStartDialog({}, startDialog)).toBe(true);
+    expect(shouldShowStartDialog({ noPrompts: true }, startDialog)).toBe(false);
+    expect(shouldShowStartDialog({ noPrompts: true }, undefined)).toBe(false);
   });
 });

@@ -32,6 +32,7 @@ var TreeCompare = require('../graph/treeCompare');
 // waterfall / tests without loading the level's React views
 var regexMap = require('./levelRegexMap').regexMap;
 var undoBookkeeping = require('./undoBookkeeping');
+var { shouldShowStartDialog } = require('./builderPrompts');
 
 var parse = util.genParseCommand(regexMap, 'processLevelCommand');
 
@@ -81,7 +82,7 @@ class Level extends Sandbox {
       return;
     }
 
-    if (this.level.startDialog && !this.testOption('noIntroDialog')) {
+    if (shouldShowStartDialog(this.options, this.level.startDialog) && !this.testOption('noIntroDialog')) {
       new MultiView(Object.assign(
         {},
         intl.getStartDialog(this.level),
