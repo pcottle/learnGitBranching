@@ -13,6 +13,7 @@ var DisabledMap = require('../level/disabledMap').DisabledMap;
 var Command = require('../models/commandModel').Command;
 var GitShim = require('../git/gitShim').GitShim;
 var LevelActions = require('../actions/LevelActions');
+var { parseBuilderFlags } = require('../level/builderPrompts');
 var LevelStore = require('../stores/LevelStore');
 
 var Views = require('../views');
@@ -296,10 +297,12 @@ class Sandbox {
     }
     loadEdited.then(function() {
       appLoading.hideAppLoading();
+      var flags = parseBuilderFlags(regexResults[2]);
       self.levelBuilder = new LevelBuilder({
         deferred: whenBuilderOpen,
         editLevel: toEdit,
-        skipIntro: command.attributes.rawStr.indexOf('skipIntro') !== -1,
+        skipIntro: flags.skipIntro,
+        noPrompts: flags.noPrompts,
       });
     }).catch(function(err) {
       appLoading.hideAppLoading();
