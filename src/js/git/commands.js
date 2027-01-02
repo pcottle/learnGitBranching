@@ -615,6 +615,9 @@ var commandConfig = {
       // '.', -A and -u all mean "stage everything"
       var stageAll = !!commandOptions['-A'] || !!commandOptions['-u'] ||
         generalArgs.indexOf('.') !== -1;
+      if (!stageAll) {
+        command.validateArgBounds(generalArgs, 1);
+      }
       engine.addFiles(stageAll ? null : generalArgs);
     }
   },
@@ -634,6 +637,7 @@ var commandConfig = {
       }
       var commandOptions = command.getOptionsMap();
       var generalArgs = command.getGeneralArgs();
+      command.validateArgBounds(generalArgs, 1);
       var staged = !!commandOptions['--staged'];
       engine.restoreFiles(generalArgs, { staged: staged });
     }
