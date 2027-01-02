@@ -9,6 +9,7 @@ var Visualization = require('../visuals/visualization').Visualization;
 var ParseWaterfall = require('../level/parseWaterfall').ParseWaterfall;
 var Level = require('../level').Level;
 var { getBuilderHelpLines, getBuilderHint } = require('../level/builderHelp');
+var { shouldAskForHint, shouldAskForStartDialog } = require('../level/builderPrompts');
 var LocaleStore = require('../stores/LocaleStore');
 var LevelStore = require('../stores/LevelStore');
 
@@ -46,7 +47,7 @@ class LevelBuilder extends Level {
     this.options = options;
 
     var locale = LocaleStore.getLocale();
-    if (!options.skipIntro) {
+    if (!options.skipIntro && !options.noPrompts) {
       options.level.startDialog = {};
       options.level.startDialog[locale] = {
         childViews: intl.getDialog(require('../dialogs/levelBuilder')),
@@ -309,28 +310,32 @@ class LevelBuilder extends Level {
     var chain = Promise.resolve();
 
     if (this.level.hint === undefined) {
-      var askForHintDeferred = createDeferred();
-      chain = chain.then(function() {
-        return askForHintDeferred.promise;
-      });
-
-      // ask for a hint if there is none
-      var askForHintView = new ConfirmCancelTerminal({
-        markdowns: [
-          intl.str('want-hint')
-        ]
-      });
-      askForHintView.getPromise()
-      .then(this.defineHint.bind(this))
-      .catch(function() {
+      if (!shouldAskForHint(this.options, this.level)) {
         this.level.hint = {'en_US': ''};
-      }.bind(this))
-      .then(function() {
-        askForHintDeferred.resolve();
-      });
+      } else {
+        var askForHintDeferred = createDeferred();
+        chain = chain.then(function() {
+          return askForHintDeferred.promise;
+        });
+
+        // ask for a hint if there is none
+        var askForHintView = new ConfirmCancelTerminal({
+          markdowns: [
+            intl.str('want-hint')
+          ]
+        });
+        askForHintView.getPromise()
+        .then(this.defineHint.bind(this))
+        .catch(function() {
+          this.level.hint = {'en_US': ''};
+        }.bind(this))
+        .then(function() {
+          askForHintDeferred.resolve();
+        });
+      }
     }
 
-    if (this.startDialogObj === undefined) {
+    if (shouldAskForStartDialog(this.options, this.startDialogObj)) {
       var askForStartDeferred = createDeferred();
       chain = chain.then(function() {
         return askForStartDeferred.promise;
